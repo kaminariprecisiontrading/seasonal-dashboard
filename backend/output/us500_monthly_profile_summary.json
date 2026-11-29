@@ -56,8 +56,8 @@
       "Early_Resolution": 1
     },
     "Volatile Reversal Month": {
-      "Late_Push": 8,
-      "Early_Resolution": 4,
+      "Late_Push": 9,
+      "Early_Resolution": 3,
       "Fade_Risk": 3
     },
     "Trend Month (Up)": {
@@ -92,8 +92,8 @@
       "Same_Week": 1
     },
     "Volatile Reversal Month": {
-      "Spread": 11,
-      "Same_Week": 3,
+      "Spread": 12,
+      "Same_Week": 2,
       "Adjacent": 1
     },
     "Trend Month (Up)": {
@@ -140,19 +140,19 @@
       "median": 2145.0
     },
     "Volatile Reversal Month": {
-      "mean": 4283.3,
-      "median": 4231.0
+      "mean": 4558.6,
+      "median": 4758.0
     }
   },
   "week_of_month_pair_distribution": {
     "n_months": 195,
-    "same_week_n": 9,
-    "same_week_pct": 4.62,
+    "same_week_n": 8,
+    "same_week_pct": 4.1,
     "pairs": {
       "1": {
         "1": {
-          "n": 5,
-          "pct": 2.56
+          "n": 4,
+          "pct": 2.05
         },
         "2": {
           "n": 5,
@@ -195,8 +195,8 @@
       },
       "3": {
         "1": {
-          "n": 14,
-          "pct": 7.18
+          "n": 15,
+          "pct": 7.69
         },
         "2": {
           "n": 5,

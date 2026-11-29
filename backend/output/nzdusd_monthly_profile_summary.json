@@ -4,8 +4,8 @@
   "n_insufficient_history_months": 9,
   "profile_distribution": {
     "Normal Month": {
-      "n": 175,
-      "pct": 58.14
+      "n": 176,
+      "pct": 58.47
     },
     "Compression Month": {
       "n": 54,
@@ -32,13 +32,13 @@
       "pct": 1.99
     },
     "Quiet Drift Month (Down)": {
-      "n": 2,
-      "pct": 0.66
+      "n": 1,
+      "pct": 0.33
     }
   },
   "extreme_timing_by_profile": {
     "Normal Month": {
-      "Late_Push": 119,
+      "Late_Push": 120,
       "Fade_Risk": 21,
       "Late_Resolution": 21,
       "Early_Resolution": 14
@@ -74,13 +74,12 @@
       "Late_Resolution": 2
     },
     "Quiet Drift Month (Down)": {
-      "Late_Resolution": 1,
-      "Early_Resolution": 1
+      "Late_Resolution": 1
     }
   },
   "extreme_spread_by_profile": {
     "Normal Month": {
-      "Spread": 150,
+      "Spread": 151,
       "Adjacent": 25
     },
     "Compression Month": {
@@ -108,7 +107,7 @@
       "Adjacent": 2
     },
     "Quiet Drift Month (Down)": {
-      "Adjacent": 2
+      "Adjacent": 1
     }
   },
   "avg_range_pips_by_profile": {
@@ -117,12 +116,12 @@
       "median": 215.4
     },
     "Normal Month": {
-      "mean": 348.2,
-      "median": 329.0
+      "mean": 347.5,
+      "median": 328.7
     },
     "Quiet Drift Month (Down)": {
-      "mean": 170.9,
-      "median": 170.9
+      "mean": 204.6,
+      "median": 204.6
     },
     "Quiet Drift Month (Up)": {
       "mean": 210.1,
@@ -174,8 +173,8 @@
       },
       "2": {
         "1": {
-          "n": 20,
-          "pct": 6.45
+          "n": 19,
+          "pct": 6.13
         },
         "2": {
           "n": 0,
@@ -218,8 +217,8 @@
       },
       "4": {
         "1": {
-          "n": 29,
-          "pct": 9.35
+          "n": 30,
+          "pct": 9.68
         },
         "2": {
           "n": 17,

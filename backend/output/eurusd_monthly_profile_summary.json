@@ -38,10 +38,10 @@
   },
   "extreme_timing_by_profile": {
     "Normal Month": {
-      "Late_Push": 150,
+      "Late_Push": 151,
       "Fade_Risk": 32,
       "Late_Resolution": 23,
-      "Early_Resolution": 17
+      "Early_Resolution": 16
     },
     "Compression Month": {
       "Late_Push": 29,
@@ -80,8 +80,8 @@
   },
   "extreme_spread_by_profile": {
     "Normal Month": {
-      "Spread": 186,
-      "Adjacent": 30,
+      "Spread": 187,
+      "Adjacent": 29,
       "Same_Week": 6
     },
     "Compression Month": {
@@ -118,7 +118,7 @@
       "median": 276.8
     },
     "Normal Month": {
-      "mean": 461.3,
+      "mean": 461.9,
       "median": 436.0
     },
     "Quiet Drift Month (Down)": {
@@ -175,8 +175,8 @@
       },
       "2": {
         "1": {
-          "n": 13,
-          "pct": 3.2
+          "n": 12,
+          "pct": 2.96
         },
         "2": {
           "n": 2,
@@ -219,8 +219,8 @@
       },
       "4": {
         "1": {
-          "n": 48,
-          "pct": 11.82
+          "n": 49,
+          "pct": 12.07
         },
         "2": {
           "n": 24,
