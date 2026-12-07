@@ -4,25 +4,25 @@ const BRENT_DATA = {
   "stats": {
     "asset": "BRENT",
     "unit": "points",
-    "as_of": "2026-11-27",
-    "n_days": 2845,
-    "n_weeks": 576,
-    "n_months": 134,
+    "as_of": "2026-12-04",
+    "n_days": 2850,
+    "n_weeks": 577,
+    "n_months": 135,
     "n_years": 12,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 2845,
-          "mean": 223.6,
+          "n": 2850,
+          "mean": 223.8,
           "median": 177.0,
-          "std": 173.3,
+          "std": 173.2,
           "min": 44.0,
           "max": 3562.0,
           "mode_binned": {
             "bin_low": 103.6,
             "bin_high": 125.2,
             "count": 346,
-            "pct_of_n": 12.2
+            "pct_of_n": 12.1
           },
           "mode_raw": {
             "value": 128.0,
@@ -36,24 +36,24 @@ const BRENT_DATA = {
           "p25": 127.0,
           "p50": 177.0,
           "p75": 258.0,
-          "p80": 291.0,
+          "p80": 291.2,
           "p90": 399.0,
-          "p95": 513.8,
+          "p95": 513.5,
           "compression_threshold_pips": 118.0,
-          "expansion_threshold_pips": 291.0
+          "expansion_threshold_pips": 291.2
         },
         "5y": {
           "n": 1290,
-          "mean": 289.8,
-          "median": 227.0,
-          "std": 220.4,
+          "mean": 289.1,
+          "median": 226.5,
+          "std": 220.1,
           "min": 57.0,
           "max": 3562.0,
           "mode_binned": {
-            "bin_low": 134.8,
-            "bin_high": 163.2,
-            "count": 161,
-            "pct_of_n": 12.5
+            "bin_low": 134.7,
+            "bin_high": 162.9,
+            "count": 157,
+            "pct_of_n": 12.2
           },
           "mode_raw": {
             "value": 159.0,
@@ -65,26 +65,26 @@ const BRENT_DATA = {
           "p10": 123.0,
           "p20": 147.0,
           "p25": 159.0,
-          "p50": 227.0,
-          "p75": 352.0,
-          "p80": 390.0,
-          "p90": 513.1,
-          "p95": 673.6,
+          "p50": 226.5,
+          "p75": 351.2,
+          "p80": 388.0,
+          "p90": 510.3,
+          "p95": 671.1,
           "compression_threshold_pips": 147.0,
-          "expansion_threshold_pips": 390.0
+          "expansion_threshold_pips": 388.0
         },
         "1y": {
           "n": 259,
-          "mean": 407.7,
-          "median": 340.0,
-          "std": 323.4,
+          "mean": 411.7,
+          "median": 341.0,
+          "std": 321.1,
           "min": 66.0,
           "max": 3562.0,
           "mode_binned": {
-            "bin_low": 290.5,
-            "bin_high": 326.2,
-            "count": 26,
-            "pct_of_n": 10.0
+            "bin_low": 293.9,
+            "bin_high": 329.4,
+            "count": 29,
+            "pct_of_n": 11.2
           },
           "mode_raw": {
             "value": 112.0,
@@ -92,30 +92,30 @@ const BRENT_DATA = {
             "pct_of_n": 1.2,
             "n_values_tied": 4
           },
-          "p05": 111.9,
-          "p10": 134.4,
-          "p20": 188.8,
-          "p25": 211.5,
-          "p50": 340.0,
+          "p05": 116.5,
+          "p10": 140.8,
+          "p20": 193.0,
+          "p25": 221.0,
+          "p50": 341.0,
           "p75": 496.5,
           "p80": 530.4,
           "p90": 702.4,
           "p95": 826.2,
-          "compression_threshold_pips": 188.8,
+          "compression_threshold_pips": 193.0,
           "expansion_threshold_pips": 530.4
         },
         "3mo": {
-          "n": 67,
-          "mean": 420.2,
-          "median": 383.0,
-          "std": 174.4,
-          "min": 146.0,
+          "n": 66,
+          "mean": 420.3,
+          "median": 378.0,
+          "std": 175.7,
+          "min": 190.0,
           "max": 1151.0,
           "mode_binned": {
-            "bin_low": 319.3,
-            "bin_high": 345.7,
-            "count": 8,
-            "pct_of_n": 11.9
+            "bin_low": 318.5,
+            "bin_high": 345.4,
+            "count": 10,
+            "pct_of_n": 15.2
           },
           "mode_raw": {
             "value": 267.0,
@@ -123,26 +123,26 @@ const BRENT_DATA = {
             "pct_of_n": 3.0,
             "n_values_tied": 2
           },
-          "p05": 213.7,
-          "p10": 245.2,
-          "p20": 292.6,
-          "p25": 300.0,
-          "p50": 383.0,
-          "p75": 495.0,
-          "p80": 505.4,
-          "p90": 617.4,
-          "p95": 741.8,
-          "compression_threshold_pips": 292.6,
-          "expansion_threshold_pips": 505.4
+          "p05": 211.0,
+          "p10": 235.0,
+          "p20": 292.0,
+          "p25": 299.5,
+          "p50": 378.0,
+          "p75": 495.5,
+          "p80": 506.0,
+          "p90": 621.0,
+          "p95": 748.5,
+          "compression_threshold_pips": 292.0,
+          "expansion_threshold_pips": 506.0
         }
       },
       "latest_adr": {
-        "ADR_5": 354.2,
-        "ADR_14": 342.7,
-        "ADR_20": 459.6,
+        "ADR_5": 307.8,
+        "ADR_14": 317.4,
+        "ADR_20": 355.9,
         "fixed_multiple_thresholds": {
-          "compression_pips": 321.7,
-          "expansion_pips": 597.5,
+          "compression_pips": 249.1,
+          "expansion_pips": 462.7,
           "based_on": "ADR_20"
         }
       }
@@ -150,10 +150,10 @@ const BRENT_DATA = {
     "weekly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 576,
-          "mean": 511.1,
-          "median": 409.5,
-          "std": 358.1,
+          "n": 577,
+          "mean": 511.3,
+          "median": 411.0,
+          "std": 357.8,
           "min": 120.0,
           "max": 3829.0,
           "mode_binned": {
@@ -172,19 +172,19 @@ const BRENT_DATA = {
           "p10": 235.0,
           "p20": 277.0,
           "p25": 298.0,
-          "p50": 409.5,
+          "p50": 411.0,
           "p75": 586.0,
-          "p80": 663.0,
-          "p90": 916.0,
-          "p95": 1192.0,
+          "p80": 663.8,
+          "p90": 915.0,
+          "p95": 1191.8,
           "compression_threshold_pips": 277.0,
-          "expansion_threshold_pips": 663.0
+          "expansion_threshold_pips": 663.8
         },
         "5y": {
           "n": 261,
-          "mean": 664.2,
+          "mean": 662.9,
           "median": 537.0,
-          "std": 452.7,
+          "std": 452.1,
           "min": 168.0,
           "max": 3829.0,
           "mode_binned": {
@@ -204,25 +204,25 @@ const BRENT_DATA = {
           "p20": 336.0,
           "p25": 376.0,
           "p50": 537.0,
-          "p75": 813.0,
-          "p80": 932.0,
+          "p75": 808.0,
+          "p80": 931.0,
           "p90": 1219.0,
           "p95": 1425.0,
           "compression_threshold_pips": 336.0,
-          "expansion_threshold_pips": 932.0
+          "expansion_threshold_pips": 931.0
         },
         "1y": {
           "n": 53,
-          "mean": 953.5,
+          "mean": 961.7,
           "median": 813.0,
-          "std": 653.0,
+          "std": 646.5,
           "min": 186.0,
           "max": 3829.0,
           "mode_binned": {
-            "bin_low": 746.4,
-            "bin_high": 833.3,
-            "count": 6,
-            "pct_of_n": 11.3
+            "bin_low": 761.9,
+            "bin_high": 847.7,
+            "count": 7,
+            "pct_of_n": 13.2
           },
           "mode_raw": {
             "value": 750.0,
@@ -230,47 +230,47 @@ const BRENT_DATA = {
             "pct_of_n": 3.8,
             "n_values_tied": 1
           },
-          "p05": 225.0,
-          "p10": 290.0,
-          "p20": 442.2,
-          "p25": 509.0,
+          "p05": 247.2,
+          "p10": 338.0,
+          "p20": 458.6,
+          "p25": 546.0,
           "p50": 813.0,
           "p75": 1176.0,
           "p80": 1287.8,
           "p90": 1848.4,
           "p95": 1963.0,
-          "compression_threshold_pips": 442.2,
+          "compression_threshold_pips": 458.6,
           "expansion_threshold_pips": 1287.8
         },
         "3mo": {
           "n": 14,
-          "mean": 927.7,
+          "mean": 922.0,
           "median": 839.0,
-          "std": 331.8,
+          "std": 335.8,
           "min": 509.0,
           "max": 1857.0,
           "mode_binned": {
-            "bin_low": 710.2,
-            "bin_high": 753.9,
+            "bin_low": 834.5,
+            "bin_high": 878.6,
             "count": 3,
             "pct_of_n": 21.4
           },
           "mode_raw": {
-            "value": 750.0,
-            "count": 2,
-            "pct_of_n": 14.3,
-            "n_values_tied": 1
+            "value": 509.0,
+            "count": 1,
+            "pct_of_n": 7.1,
+            "n_values_tied": 14
           },
-          "p05": 622.8,
-          "p10": 700.5,
-          "p20": 745.6,
-          "p25": 750.0,
+          "p05": 613.6,
+          "p10": 674.2,
+          "p20": 717.0,
+          "p25": 741.8,
           "p50": 839.0,
           "p75": 1042.2,
           "p80": 1078.6,
           "p90": 1237.3,
           "p95": 1496.9,
-          "compression_threshold_pips": 745.6,
+          "compression_threshold_pips": 717.0,
           "expansion_threshold_pips": 1078.6
         }
       }
@@ -278,17 +278,17 @@ const BRENT_DATA = {
     "monthly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 134,
-          "mean": 1067.9,
-          "median": 824.5,
-          "std": 692.6,
+          "n": 135,
+          "mean": 1065.0,
+          "median": 824.0,
+          "std": 690.9,
           "min": 243.0,
           "max": 4363.0,
           "mode_binned": {
-            "bin_low": 646.3,
-            "bin_high": 762.3,
-            "count": 24,
-            "pct_of_n": 17.9
+            "bin_low": 646.8,
+            "bin_high": 762.6,
+            "count": 25,
+            "pct_of_n": 18.5
           },
           "mode_raw": {
             "value": 772.0,
@@ -296,30 +296,30 @@ const BRENT_DATA = {
             "pct_of_n": 1.5,
             "n_values_tied": 2
           },
-          "p05": 414.4,
-          "p10": 512.0,
-          "p20": 614.0,
-          "p25": 659.0,
-          "p50": 824.5,
-          "p75": 1256.8,
-          "p80": 1432.2,
-          "p90": 1806.0,
-          "p95": 2733.2,
-          "compression_threshold_pips": 614.0,
-          "expansion_threshold_pips": 1432.2
+          "p05": 415.1,
+          "p10": 515.0,
+          "p20": 615.0,
+          "p25": 661.0,
+          "p50": 824.0,
+          "p75": 1239.5,
+          "p80": 1430.6,
+          "p90": 1798.0,
+          "p95": 2731.6,
+          "compression_threshold_pips": 615.0,
+          "expansion_threshold_pips": 1430.6
         },
         "5y": {
-          "n": 60,
-          "mean": 1333.7,
-          "median": 1056.5,
-          "std": 846.0,
+          "n": 61,
+          "mean": 1322.8,
+          "median": 1013.0,
+          "std": 843.2,
           "min": 406.0,
           "max": 4363.0,
           "mode_binned": {
-            "bin_low": 555.1,
-            "bin_high": 675.5,
-            "count": 9,
-            "pct_of_n": 15.0
+            "bin_low": 558.0,
+            "bin_high": 677.4,
+            "count": 10,
+            "pct_of_n": 16.4
           },
           "mode_raw": {
             "value": 772.0,
@@ -327,39 +327,39 @@ const BRENT_DATA = {
             "pct_of_n": 3.3,
             "n_values_tied": 1
           },
-          "p05": 555.1,
-          "p10": 584.8,
-          "p20": 679.4,
-          "p25": 712.2,
-          "p50": 1056.5,
-          "p75": 1658.8,
-          "p80": 1755.6,
-          "p90": 2725.2,
-          "p95": 2962.9,
-          "compression_threshold_pips": 679.4,
-          "expansion_threshold_pips": 1755.6
+          "p05": 558.0,
+          "p10": 587.0,
+          "p20": 670.0,
+          "p25": 710.0,
+          "p50": 1013.0,
+          "p75": 1655.0,
+          "p80": 1737.0,
+          "p90": 2722.0,
+          "p95": 2945.0,
+          "compression_threshold_pips": 670.0,
+          "expansion_threshold_pips": 1737.0
         },
         "1y": {
           "n": 13,
-          "mean": 2069.0,
+          "mean": 2088.3,
           "median": 1830.0,
-          "std": 1186.4,
-          "min": 419.0,
+          "std": 1159.1,
+          "min": 562.0,
           "max": 4363.0,
           "mode_binned": {
-            "bin_low": 2599.6,
-            "bin_high": 2760.8,
-            "count": 2,
-            "pct_of_n": 15.4
+            "bin_low": 2642.3,
+            "bin_high": 2797.4,
+            "count": 3,
+            "pct_of_n": 23.1
           },
           "mode_raw": {
-            "value": 419.0,
+            "value": 562.0,
             "count": 1,
             "pct_of_n": 7.7,
             "n_values_tied": 13
           },
-          "p05": 504.8,
-          "p10": 614.6,
+          "p05": 626.8,
+          "p10": 701.0,
           "p20": 935.0,
           "p25": 1100.0,
           "p50": 1830.0,
@@ -372,33 +372,33 @@ const BRENT_DATA = {
         },
         "3mo": {
           "n": 4,
-          "mean": 1958.8,
+          "mean": 1739.8,
           "median": 1783.5,
-          "std": 522.4,
-          "min": 1546.0,
+          "std": 840.1,
+          "min": 670.0,
           "max": 2722.0,
           "mode_binned": {
-            "bin_low": 1726.7,
-            "bin_high": 1777.4,
+            "bin_low": 1709.1,
+            "bin_high": 1797.0,
             "count": 1,
             "pct_of_n": 25.0
           },
           "mode_raw": {
-            "value": 1546.0,
+            "value": 670.0,
             "count": 1,
             "pct_of_n": 25.0,
             "n_values_tied": 4
           },
-          "p05": 1574.7,
-          "p10": 1603.3,
-          "p20": 1660.6,
-          "p25": 1689.2,
+          "p05": 830.0,
+          "p10": 990.1,
+          "p20": 1310.2,
+          "p25": 1470.2,
           "p50": 1783.5,
           "p75": 2053.0,
           "p80": 2186.8,
           "p90": 2454.4,
           "p95": 2588.2,
-          "compression_threshold_pips": 1660.6,
+          "compression_threshold_pips": 1310.2,
           "expansion_threshold_pips": 2186.8
         }
       }
@@ -437,18 +437,18 @@ const BRENT_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2717,
-          "mode_bucket_start_utc": "18:00",
-          "mode_bucket_end_utc": "18:30",
+          "n": 2722,
+          "mode_bucket_start_utc": "01:00",
+          "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 5.5,
           "circular_mean_utc": "15:43",
           "circular_median_utc": "15:55",
-          "concentration_R": 0.255,
+          "concentration_R": 0.254,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
               "count": 114,
-              "pct": 4.2
+              "pct": 4.19
             },
             {
               "bucket_start_utc": "00:30",
@@ -457,13 +457,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 147,
-              "pct": 5.41
+              "count": 149,
+              "pct": 5.47
             },
             {
               "bucket_start_utc": "01:30",
               "count": 48,
-              "pct": 1.77
+              "pct": 1.76
             },
             {
               "bucket_start_utc": "02:00",
@@ -483,7 +483,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "03:30",
               "count": 17,
-              "pct": 0.63
+              "pct": 0.62
             },
             {
               "bucket_start_utc": "04:00",
@@ -512,13 +512,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 34,
-              "pct": 1.25
+              "count": 35,
+              "pct": 1.29
             },
             {
               "bucket_start_utc": "07:00",
               "count": 63,
-              "pct": 2.32
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "07:30",
@@ -538,7 +538,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "09:00",
               "count": 69,
-              "pct": 2.54
+              "pct": 2.53
             },
             {
               "bucket_start_utc": "09:30",
@@ -558,17 +558,17 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "11:00",
               "count": 45,
-              "pct": 1.66
+              "pct": 1.65
             },
             {
               "bucket_start_utc": "11:30",
               "count": 39,
-              "pct": 1.44
+              "pct": 1.43
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 52,
-              "pct": 1.91
+              "count": 53,
+              "pct": 1.95
             },
             {
               "bucket_start_utc": "12:30",
@@ -578,27 +578,27 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "13:00",
               "count": 92,
-              "pct": 3.39
+              "pct": 3.38
             },
             {
               "bucket_start_utc": "13:30",
               "count": 88,
-              "pct": 3.24
+              "pct": 3.23
             },
             {
               "bucket_start_utc": "14:00",
               "count": 106,
-              "pct": 3.9
+              "pct": 3.89
             },
             {
               "bucket_start_utc": "14:30",
               "count": 104,
-              "pct": 3.83
+              "pct": 3.82
             },
             {
               "bucket_start_utc": "15:00",
               "count": 139,
-              "pct": 5.12
+              "pct": 5.11
             },
             {
               "bucket_start_utc": "15:30",
@@ -608,37 +608,37 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "16:00",
               "count": 97,
-              "pct": 3.57
+              "pct": 3.56
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 73,
-              "pct": 2.69
+              "count": 74,
+              "pct": 2.72
             },
             {
               "bucket_start_utc": "17:00",
               "count": 82,
-              "pct": 3.02
+              "pct": 3.01
             },
             {
               "bucket_start_utc": "17:30",
               "count": 76,
-              "pct": 2.8
+              "pct": 2.79
             },
             {
               "bucket_start_utc": "18:00",
               "count": 149,
-              "pct": 5.48
+              "pct": 5.47
             },
             {
               "bucket_start_utc": "18:30",
               "count": 67,
-              "pct": 2.47
+              "pct": 2.46
             },
             {
               "bucket_start_utc": "19:00",
               "count": 86,
-              "pct": 3.17
+              "pct": 3.16
             },
             {
               "bucket_start_utc": "19:30",
@@ -648,12 +648,12 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "20:00",
               "count": 64,
-              "pct": 2.36
+              "pct": 2.35
             },
             {
               "bucket_start_utc": "20:30",
               "count": 98,
-              "pct": 3.61
+              "pct": 3.6
             },
             {
               "bucket_start_utc": "21:00",
@@ -691,10 +691,10 @@ const BRENT_DATA = {
           "n": 1290,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 5.7,
-          "circular_mean_utc": "16:01",
-          "circular_median_utc": "16:15",
-          "concentration_R": 0.255,
+          "mode_bucket_pct_of_days": 5.8,
+          "circular_mean_utc": "16:02",
+          "circular_median_utc": "16:20",
+          "concentration_R": 0.253,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -708,8 +708,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 74,
-              "pct": 5.74
+              "count": 75,
+              "pct": 5.81
             },
             {
               "bucket_start_utc": "01:30",
@@ -763,8 +763,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 18,
-              "pct": 1.4
+              "count": 19,
+              "pct": 1.47
             },
             {
               "bucket_start_utc": "07:00",
@@ -793,8 +793,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "09:30",
-              "count": 23,
-              "pct": 1.78
+              "count": 22,
+              "pct": 1.71
             },
             {
               "bucket_start_utc": "10:00",
@@ -803,8 +803,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 25,
-              "pct": 1.94
+              "count": 24,
+              "pct": 1.86
             },
             {
               "bucket_start_utc": "11:00",
@@ -818,8 +818,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 19,
-              "pct": 1.47
+              "count": 20,
+              "pct": 1.55
             },
             {
               "bucket_start_utc": "12:30",
@@ -833,8 +833,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 54,
-              "pct": 4.19
+              "count": 53,
+              "pct": 4.11
             },
             {
               "bucket_start_utc": "14:00",
@@ -843,8 +843,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 44,
-              "pct": 3.41
+              "count": 43,
+              "pct": 3.33
             },
             {
               "bucket_start_utc": "15:00",
@@ -863,8 +863,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 53,
-              "pct": 4.11
+              "count": 54,
+              "pct": 4.19
             },
             {
               "bucket_start_utc": "17:00",
@@ -943,9 +943,9 @@ const BRENT_DATA = {
           "mode_bucket_start_utc": "20:30",
           "mode_bucket_end_utc": "21:00",
           "mode_bucket_pct_of_days": 5.8,
-          "circular_mean_utc": "17:29",
+          "circular_mean_utc": "17:32",
           "circular_median_utc": "17:15",
-          "concentration_R": 0.169,
+          "concentration_R": 0.165,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -959,8 +959,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 13,
-              "pct": 5.02
+              "count": 14,
+              "pct": 5.41
             },
             {
               "bucket_start_utc": "01:30",
@@ -1009,13 +1009,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 8,
-              "pct": 3.09
+              "count": 7,
+              "pct": 2.7
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 3,
-              "pct": 1.16
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "07:00",
@@ -1049,8 +1049,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.16
             },
             {
               "bucket_start_utc": "10:30",
@@ -1069,8 +1069,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 5,
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "12:30",
@@ -1129,8 +1129,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 12,
-              "pct": 4.63
+              "count": 11,
+              "pct": 4.25
             },
             {
               "bucket_start_utc": "18:30",
@@ -1190,18 +1190,18 @@ const BRENT_DATA = {
           ]
         },
         "3mo": {
-          "n": 67,
+          "n": 66,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 7.5,
-          "circular_mean_utc": "17:16",
-          "circular_median_utc": "16:00",
-          "concentration_R": 0.226,
+          "mode_bucket_pct_of_days": 9.1,
+          "circular_mean_utc": "17:41",
+          "circular_median_utc": "16:30",
+          "concentration_R": 0.208,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "00:30",
@@ -1210,13 +1210,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 5,
-              "pct": 7.46
+              "count": 6,
+              "pct": 9.09
             },
             {
               "bucket_start_utc": "01:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "02:00",
@@ -1236,12 +1236,12 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "03:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "04:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "04:30",
@@ -1256,7 +1256,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "05:30",
               "count": 4,
-              "pct": 5.97
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "06:00",
@@ -1265,13 +1265,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "07:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "07:30",
@@ -1281,12 +1281,12 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "08:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "08:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:00",
@@ -1300,73 +1300,73 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "11:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "11:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "12:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "13:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "13:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "14:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "14:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "15:00",
               "count": 5,
-              "pct": 7.46
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "15:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "16:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 2,
-              "pct": 2.99
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "17:00",
@@ -1376,22 +1376,22 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "17:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "18:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "19:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "19:30",
@@ -1400,13 +1400,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 5,
-              "pct": 7.46
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "20:30",
               "count": 4,
-              "pct": 5.97
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "21:00",
@@ -1416,7 +1416,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "21:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "22:00",
@@ -1443,16 +1443,16 @@ const BRENT_DATA = {
       },
       "session_distribution": {
         "New_York": {
-          "n": 842,
+          "n": 843,
           "pct": 31.0
         },
         "London_NY_Overlap": {
-          "n": 691,
+          "n": 692,
           "pct": 25.4
         },
         "Asian": {
-          "n": 582,
-          "pct": 21.4
+          "n": 585,
+          "pct": 21.5
         },
         "London": {
           "n": 437,
@@ -1471,10 +1471,10 @@ const BRENT_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2717,
+          "n": 2722,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 5.6,
+          "mode_bucket_pct_of_days": 5.7,
           "circular_mean_utc": "14:59",
           "circular_median_utc": "15:30",
           "concentration_R": 0.23,
@@ -1482,7 +1482,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "00:00",
               "count": 113,
-              "pct": 4.16
+              "pct": 4.15
             },
             {
               "bucket_start_utc": "00:30",
@@ -1491,13 +1491,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 153,
-              "pct": 5.63
+              "count": 154,
+              "pct": 5.66
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 57,
-              "pct": 2.1
+              "count": 58,
+              "pct": 2.13
             },
             {
               "bucket_start_utc": "02:00",
@@ -1517,7 +1517,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "03:30",
               "count": 20,
-              "pct": 0.74
+              "pct": 0.73
             },
             {
               "bucket_start_utc": "04:00",
@@ -1532,7 +1532,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "05:00",
               "count": 20,
-              "pct": 0.74
+              "pct": 0.73
             },
             {
               "bucket_start_utc": "05:30",
@@ -1547,7 +1547,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "06:30",
               "count": 20,
-              "pct": 0.74
+              "pct": 0.73
             },
             {
               "bucket_start_utc": "07:00",
@@ -1557,12 +1557,12 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "07:30",
               "count": 60,
-              "pct": 2.21
+              "pct": 2.2
             },
             {
               "bucket_start_utc": "08:00",
               "count": 107,
-              "pct": 3.94
+              "pct": 3.93
             },
             {
               "bucket_start_utc": "08:30",
@@ -1572,12 +1572,12 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "09:00",
               "count": 82,
-              "pct": 3.02
+              "pct": 3.01
             },
             {
               "bucket_start_utc": "09:30",
               "count": 51,
-              "pct": 1.88
+              "pct": 1.87
             },
             {
               "bucket_start_utc": "10:00",
@@ -1592,7 +1592,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "11:00",
               "count": 39,
-              "pct": 1.44
+              "pct": 1.43
             },
             {
               "bucket_start_utc": "11:30",
@@ -1602,7 +1602,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "12:00",
               "count": 60,
-              "pct": 2.21
+              "pct": 2.2
             },
             {
               "bucket_start_utc": "12:30",
@@ -1612,7 +1612,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "13:00",
               "count": 100,
-              "pct": 3.68
+              "pct": 3.67
             },
             {
               "bucket_start_utc": "13:30",
@@ -1631,18 +1631,18 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 118,
-              "pct": 4.34
+              "count": 119,
+              "pct": 4.37
             },
             {
               "bucket_start_utc": "15:30",
               "count": 94,
-              "pct": 3.46
+              "pct": 3.45
             },
             {
               "bucket_start_utc": "16:00",
               "count": 104,
-              "pct": 3.83
+              "pct": 3.82
             },
             {
               "bucket_start_utc": "16:30",
@@ -1651,18 +1651,18 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 79,
-              "pct": 2.91
+              "count": 80,
+              "pct": 2.94
             },
             {
               "bucket_start_utc": "17:30",
               "count": 60,
-              "pct": 2.21
+              "pct": 2.2
             },
             {
               "bucket_start_utc": "18:00",
               "count": 134,
-              "pct": 4.93
+              "pct": 4.92
             },
             {
               "bucket_start_utc": "18:30",
@@ -1686,13 +1686,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 64,
-              "pct": 2.36
+              "count": 65,
+              "pct": 2.39
             },
             {
               "bucket_start_utc": "21:00",
               "count": 23,
-              "pct": 0.85
+              "pct": 0.84
             },
             {
               "bucket_start_utc": "21:30",
@@ -1712,7 +1712,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "23:00",
               "count": 14,
-              "pct": 0.52
+              "pct": 0.51
             },
             {
               "bucket_start_utc": "23:30",
@@ -1725,10 +1725,10 @@ const BRENT_DATA = {
           "n": 1290,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 6.2,
-          "circular_mean_utc": "14:38",
+          "mode_bucket_pct_of_days": 6.3,
+          "circular_mean_utc": "14:37",
           "circular_median_utc": "15:20",
-          "concentration_R": 0.236,
+          "concentration_R": 0.235,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1742,13 +1742,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 80,
-              "pct": 6.2
+              "count": 81,
+              "pct": 6.28
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 27,
-              "pct": 2.09
+              "count": 28,
+              "pct": 2.17
             },
             {
               "bucket_start_utc": "02:00",
@@ -1872,8 +1872,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 55,
-              "pct": 4.26
+              "count": 54,
+              "pct": 4.19
             },
             {
               "bucket_start_utc": "14:30",
@@ -1882,8 +1882,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 46,
-              "pct": 3.57
+              "count": 47,
+              "pct": 3.64
             },
             {
               "bucket_start_utc": "15:30",
@@ -1902,8 +1902,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 35,
-              "pct": 2.71
+              "count": 36,
+              "pct": 2.79
             },
             {
               "bucket_start_utc": "17:30",
@@ -1912,8 +1912,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 65,
-              "pct": 5.04
+              "count": 64,
+              "pct": 4.96
             },
             {
               "bucket_start_utc": "18:30",
@@ -1927,18 +1927,18 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 28,
-              "pct": 2.17
+              "count": 27,
+              "pct": 2.09
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 16,
-              "pct": 1.24
+              "count": 14,
+              "pct": 1.09
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 22,
-              "pct": 1.71
+              "count": 23,
+              "pct": 1.78
             },
             {
               "bucket_start_utc": "21:00",
@@ -1976,10 +1976,10 @@ const BRENT_DATA = {
           "n": 259,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 8.1,
-          "circular_mean_utc": "13:12",
-          "circular_median_utc": "15:00",
-          "concentration_R": 0.147,
+          "mode_bucket_pct_of_days": 8.5,
+          "circular_mean_utc": "13:28",
+          "circular_median_utc": "15:20",
+          "concentration_R": 0.138,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1993,13 +1993,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 21,
-              "pct": 8.11
+              "count": 22,
+              "pct": 8.49
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 5,
-              "pct": 1.93
+              "count": 6,
+              "pct": 2.32
             },
             {
               "bucket_start_utc": "02:00",
@@ -2008,8 +2008,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "02:30",
-              "count": 5,
-              "pct": 1.93
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "03:00",
@@ -2018,8 +2018,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "03:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 1,
+              "pct": 0.39
             },
             {
               "bucket_start_utc": "04:00",
@@ -2118,23 +2118,23 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 10,
-              "pct": 3.86
+              "count": 9,
+              "pct": 3.47
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 5,
-              "pct": 1.93
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 7,
-              "pct": 2.7
+              "count": 6,
+              "pct": 2.32
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 6,
-              "pct": 2.32
+              "count": 7,
+              "pct": 2.7
             },
             {
               "bucket_start_utc": "15:30",
@@ -2153,8 +2153,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 5,
-              "pct": 1.93
+              "count": 6,
+              "pct": 2.32
             },
             {
               "bucket_start_utc": "17:30",
@@ -2188,8 +2188,8 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 5,
-              "pct": 1.93
+              "count": 6,
+              "pct": 2.32
             },
             {
               "bucket_start_utc": "21:00",
@@ -2224,43 +2224,43 @@ const BRENT_DATA = {
           ]
         },
         "3mo": {
-          "n": 67,
+          "n": 66,
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 6.0,
-          "circular_mean_utc": "10:51",
-          "circular_median_utc": "09:45",
-          "concentration_R": 0.173,
+          "mode_bucket_pct_of_days": 7.6,
+          "circular_mean_utc": "12:35",
+          "circular_median_utc": "10:05",
+          "concentration_R": 0.124,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "00:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 4,
-              "pct": 5.97
+              "count": 5,
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "02:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "02:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "03:00",
@@ -2270,7 +2270,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "03:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "04:00",
@@ -2280,7 +2280,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "04:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "05:00",
@@ -2289,13 +2289,13 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "05:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "06:30",
@@ -2304,43 +2304,43 @@ const BRENT_DATA = {
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "07:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "08:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "08:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "09:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "09:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "10:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "10:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "11:00",
@@ -2350,97 +2350,97 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "11:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 1,
-              "pct": 1.49
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "12:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "13:30",
               "count": 4,
-              "pct": 5.97
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "14:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "14:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "15:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "16:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "16:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "17:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "18:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "18:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "19:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "19:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "20:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:00",
@@ -2450,7 +2450,7 @@ const BRENT_DATA = {
             {
               "bucket_start_utc": "21:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "22:00",
@@ -2477,16 +2477,16 @@ const BRENT_DATA = {
       },
       "session_distribution": {
         "New_York": {
-          "n": 731,
+          "n": 733,
           "pct": 26.9
         },
         "London_NY_Overlap": {
-          "n": 719,
+          "n": 720,
           "pct": 26.5
         },
         "Asian": {
-          "n": 618,
-          "pct": 22.7
+          "n": 620,
+          "pct": 22.8
         },
         "London": {
           "n": 468,
@@ -2503,14 +2503,14 @@ const BRENT_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 2717,
-      "same_session_n": 150,
-      "same_session_pct": 5.52,
+      "n_days": 2722,
+      "same_session_n": 151,
+      "same_session_pct": 5.55,
       "pairs": {
         "Asian": {
           "Asian": {
-            "n": 19,
-            "pct": 0.7
+            "n": 20,
+            "pct": 0.73
           },
           "Asian_London_Overlap": {
             "n": 2,
@@ -2522,11 +2522,11 @@ const BRENT_DATA = {
           },
           "London_NY_Overlap": {
             "n": 210,
-            "pct": 7.73
+            "pct": 7.71
           },
           "New_York": {
-            "n": 307,
-            "pct": 11.3
+            "n": 308,
+            "pct": 11.32
           },
           "Other": {
             "n": 22,
@@ -2548,11 +2548,11 @@ const BRENT_DATA = {
           },
           "London_NY_Overlap": {
             "n": 39,
-            "pct": 1.44
+            "pct": 1.43
           },
           "New_York": {
             "n": 61,
-            "pct": 2.25
+            "pct": 2.24
           },
           "Other": {
             "n": 2,
@@ -2562,7 +2562,7 @@ const BRENT_DATA = {
         "London": {
           "Asian": {
             "n": 66,
-            "pct": 2.43
+            "pct": 2.42
           },
           "Asian_London_Overlap": {
             "n": 8,
@@ -2570,41 +2570,41 @@ const BRENT_DATA = {
           },
           "London": {
             "n": 17,
-            "pct": 0.63
+            "pct": 0.62
           },
           "London_NY_Overlap": {
             "n": 115,
-            "pct": 4.23
+            "pct": 4.22
           },
           "New_York": {
             "n": 245,
-            "pct": 9.02
+            "pct": 9.0
           },
           "Other": {
             "n": 17,
-            "pct": 0.63
+            "pct": 0.62
           }
         },
         "London_NY_Overlap": {
           "Asian": {
-            "n": 229,
-            "pct": 8.43
+            "n": 230,
+            "pct": 8.45
           },
           "Asian_London_Overlap": {
             "n": 45,
-            "pct": 1.66
+            "pct": 1.65
           },
           "London": {
             "n": 152,
-            "pct": 5.59
+            "pct": 5.58
           },
           "London_NY_Overlap": {
             "n": 92,
-            "pct": 3.39
+            "pct": 3.38
           },
           "New_York": {
             "n": 193,
-            "pct": 7.1
+            "pct": 7.09
           },
           "Other": {
             "n": 8,
@@ -2613,8 +2613,8 @@ const BRENT_DATA = {
         },
         "New_York": {
           "Asian": {
-            "n": 249,
-            "pct": 9.16
+            "n": 250,
+            "pct": 9.18
           },
           "Asian_London_Overlap": {
             "n": 50,
@@ -2622,11 +2622,11 @@ const BRENT_DATA = {
           },
           "London": {
             "n": 189,
-            "pct": 6.96
+            "pct": 6.94
           },
           "London_NY_Overlap": {
-            "n": 214,
-            "pct": 7.88
+            "n": 215,
+            "pct": 7.9
           },
           "New_York": {
             "n": 21,
@@ -2666,7 +2666,7 @@ const BRENT_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 2717,
+      "n_days": 2722,
       "same_hour_n": 15,
       "same_hour_pct": 0.55,
       "pairs": {
@@ -2729,7 +2729,7 @@ const BRENT_DATA = {
           },
           "14": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "15": {
             "n": 13,
@@ -2794,8 +2794,8 @@ const BRENT_DATA = {
             "pct": 0.04
           },
           "6": {
-            "n": 0,
-            "pct": 0.0
+            "n": 1,
+            "pct": 0.04
           },
           "7": {
             "n": 1,
@@ -2834,8 +2834,8 @@ const BRENT_DATA = {
             "pct": 1.14
           },
           "16": {
-            "n": 22,
-            "pct": 0.81
+            "n": 23,
+            "pct": 0.84
           },
           "17": {
             "n": 22,
@@ -2843,7 +2843,7 @@ const BRENT_DATA = {
           },
           "18": {
             "n": 23,
-            "pct": 0.85
+            "pct": 0.84
           },
           "19": {
             "n": 18,
@@ -3415,7 +3415,7 @@ const BRENT_DATA = {
           },
           "14": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "15": {
             "n": 13,
@@ -3509,11 +3509,11 @@ const BRENT_DATA = {
           },
           "13": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "14": {
             "n": 23,
-            "pct": 0.85
+            "pct": 0.84
           },
           "15": {
             "n": 18,
@@ -3521,7 +3521,7 @@ const BRENT_DATA = {
           },
           "16": {
             "n": 23,
-            "pct": 0.85
+            "pct": 0.84
           },
           "17": {
             "n": 18,
@@ -3537,7 +3537,7 @@ const BRENT_DATA = {
           },
           "20": {
             "n": 17,
-            "pct": 0.63
+            "pct": 0.62
           },
           "21": {
             "n": 5,
@@ -3627,7 +3627,7 @@ const BRENT_DATA = {
           },
           "18": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "19": {
             "n": 16,
@@ -4023,7 +4023,7 @@ const BRENT_DATA = {
           },
           "19": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "20": {
             "n": 8,
@@ -4077,11 +4077,11 @@ const BRENT_DATA = {
           },
           "8": {
             "n": 23,
-            "pct": 0.85
+            "pct": 0.84
           },
           "9": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "10": {
             "n": 6,
@@ -4146,8 +4146,8 @@ const BRENT_DATA = {
             "pct": 0.59
           },
           "1": {
-            "n": 25,
-            "pct": 0.92
+            "n": 26,
+            "pct": 0.96
           },
           "2": {
             "n": 9,
@@ -4171,11 +4171,11 @@ const BRENT_DATA = {
           },
           "7": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "8": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "9": {
             "n": 18,
@@ -4241,7 +4241,7 @@ const BRENT_DATA = {
         "16": {
           "0": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "1": {
             "n": 25,
@@ -4277,7 +4277,7 @@ const BRENT_DATA = {
           },
           "9": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "10": {
             "n": 9,
@@ -4386,8 +4386,8 @@ const BRENT_DATA = {
             "pct": 0.26
           },
           "12": {
-            "n": 6,
-            "pct": 0.22
+            "n": 7,
+            "pct": 0.26
           },
           "13": {
             "n": 16,
@@ -4437,11 +4437,11 @@ const BRENT_DATA = {
         "18": {
           "0": {
             "n": 20,
-            "pct": 0.74
+            "pct": 0.73
           },
           "1": {
             "n": 23,
-            "pct": 0.85
+            "pct": 0.84
           },
           "2": {
             "n": 7,
@@ -4465,11 +4465,11 @@ const BRENT_DATA = {
           },
           "7": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "8": {
             "n": 14,
-            "pct": 0.52
+            "pct": 0.51
           },
           "9": {
             "n": 12,
@@ -4636,8 +4636,8 @@ const BRENT_DATA = {
             "pct": 0.26
           },
           "1": {
-            "n": 8,
-            "pct": 0.29
+            "n": 9,
+            "pct": 0.33
           },
           "2": {
             "n": 6,
@@ -5026,10 +5026,10 @@ const BRENT_DATA = {
     },
     "nfp_profile": {
       "nfp_fridays": {
-        "n": 122,
-        "mean_range_pips": 234.9,
+        "n": 123,
+        "mean_range_pips": 235.6,
         "median_range_pips": 191.0,
-        "extreme_in_release_window_pct": 27.9
+        "extreme_in_release_window_pct": 27.6
       },
       "other_fridays": {
         "n": 414,
@@ -5037,7 +5037,7 @@ const BRENT_DATA = {
         "median_range_pips": 170.0,
         "extreme_in_release_window_pct": 24.2
       },
-      "all_days_mean_range_pips": 225.9,
+      "all_days_mean_range_pips": 226.1,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
@@ -5046,24 +5046,24 @@ const BRENT_DATA = {
       "Monday": 165,
       "Thursday": 97,
       "Tuesday": 82,
-      "Wednesday": 67
+      "Wednesday": 68
     },
     "weekly_low_day": {
       "Monday": 180,
-      "Friday": 119,
+      "Friday": 120,
       "Thursday": 99,
       "Wednesday": 90,
       "Tuesday": 88
     },
     "monthly_high_week_of_month": {
-      "1": 43,
+      "1": 44,
       "2": 23,
       "3": 15,
       "4": 29,
       "5": 24
     },
     "monthly_low_week_of_month": {
-      "1": 62,
+      "1": 63,
       "2": 22,
       "3": 18,
       "4": 21,
@@ -5114,29 +5114,29 @@ const BRENT_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 2786,
+    "n_labeled_days": 2791,
     "n_data_gap_days": 1,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 1591,
-        "pct": 57.11
+        "n": 1595,
+        "pct": 57.15
       },
       "Compression Day": {
-        "n": 473,
+        "n": 474,
         "pct": 16.98
       },
       "Volatile Day": {
         "n": 304,
-        "pct": 10.91
+        "pct": 10.89
       },
       "Volatile Reversal Day": {
         "n": 113,
-        "pct": 4.06
+        "pct": 4.05
       },
       "Trend Day (Up)": {
         "n": 110,
-        "pct": 3.95
+        "pct": 3.94
       },
       "Trend Day (Down)": {
         "n": 97,
@@ -5144,7 +5144,7 @@ const BRENT_DATA = {
       },
       "Quiet Drift Day (Up)": {
         "n": 66,
-        "pct": 2.37
+        "pct": 2.36
       },
       "Quiet Drift Day (Down)": {
         "n": 32,
@@ -5153,15 +5153,15 @@ const BRENT_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
-        "Late_Push": 850,
+        "Late_Push": 853,
         "Late_Resolution": 411,
         "Fade_Risk": 230,
-        "Early_Resolution": 54,
+        "Early_Resolution": 55,
         "Insufficient_History": 46
       },
       "Compression Day": {
         "Late_Push": 183,
-        "Late_Resolution": 144,
+        "Late_Resolution": 145,
         "Fade_Risk": 112,
         "Early_Resolution": 30,
         "Insufficient_History": 4
@@ -5207,11 +5207,11 @@ const BRENT_DATA = {
     },
     "avg_range_pips_by_profile": {
       "Compression Day": {
-        "mean": 112.6,
+        "mean": 112.8,
         "median": 104.0
       },
       "Normal Day": {
-        "mean": 196.5,
+        "mean": 196.8,
         "median": 171.0
       },
       "Quiet Drift Day (Down)": {
@@ -5240,48 +5240,48 @@ const BRENT_DATA = {
       }
     },
     "nfp": {
-      "n_nfp_days": 125,
+      "n_nfp_days": 126,
       "n_other_fridays": 424,
       "nfp_profile_distribution": {
         "Normal Day": {
-          "n": 75,
-          "pct": 60.0,
-          "mean_range_pips": 210.8,
-          "median_range_pips": 188.0
+          "n": 76,
+          "pct": 60.32,
+          "mean_range_pips": 212.2,
+          "median_range_pips": 189.5
         },
         "Compression Day": {
           "n": 20,
-          "pct": 16.0,
+          "pct": 15.87,
           "mean_range_pips": 110.4,
           "median_range_pips": 102.0
         },
         "Volatile Day": {
           "n": 12,
-          "pct": 9.6,
+          "pct": 9.52,
           "mean_range_pips": 353.2,
           "median_range_pips": 295.5
         },
         "Trend Day (Up)": {
           "n": 8,
-          "pct": 6.4,
+          "pct": 6.35,
           "mean_range_pips": 412.2,
           "median_range_pips": 284.0
         },
         "Volatile Reversal Day": {
           "n": 7,
-          "pct": 5.6,
+          "pct": 5.56,
           "mean_range_pips": 391.9,
           "median_range_pips": 381.0
         },
         "Trend Day (Down)": {
           "n": 2,
-          "pct": 1.6,
+          "pct": 1.59,
           "mean_range_pips": 392.0,
           "median_range_pips": 392.0
         },
         "Quiet Drift Day (Down)": {
           "n": 1,
-          "pct": 0.8,
+          "pct": 0.79,
           "mean_range_pips": 104.0,
           "median_range_pips": 104.0
         }
@@ -5340,21 +5340,21 @@ const BRENT_DATA = {
     "asset": "BRENT"
   },
   "weekly": {
-    "n_labeled_weeks": 562,
+    "n_labeled_weeks": 563,
     "n_short_weeks": 0,
     "n_insufficient_history_weeks": 14,
     "profile_distribution": {
       "Normal Week": {
-        "n": 332,
-        "pct": 59.07
+        "n": 333,
+        "pct": 59.15
       },
       "Compression Week": {
         "n": 87,
-        "pct": 15.48
+        "pct": 15.45
       },
       "Volatile Week": {
         "n": 60,
-        "pct": 10.68
+        "pct": 10.66
       },
       "Volatile Reversal Week": {
         "n": 23,
@@ -5366,11 +5366,11 @@ const BRENT_DATA = {
       },
       "Trend Week (Up)": {
         "n": 19,
-        "pct": 3.38
+        "pct": 3.37
       },
       "Quiet Drift Week (Up)": {
         "n": 15,
-        "pct": 2.67
+        "pct": 2.66
       },
       "Quiet Drift Week (Down)": {
         "n": 4,
@@ -5380,7 +5380,7 @@ const BRENT_DATA = {
     "extreme_timing_by_profile": {
       "Normal Week": {
         "Late_Push": 214,
-        "Late_Resolution": 56,
+        "Late_Resolution": 57,
         "Fade_Risk": 40,
         "Early_Resolution": 22
       },
@@ -5424,7 +5424,7 @@ const BRENT_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Week": {
-        "Spread": 269,
+        "Spread": 270,
         "Adjacent": 56,
         "Same_Day": 7
       },
@@ -5465,8 +5465,8 @@ const BRENT_DATA = {
         "median": 238.0
       },
       "Normal Week": {
-        "mean": 458.2,
-        "median": 398.0
+        "mean": 458.8,
+        "median": 399.0
       },
       "Quiet Drift Week (Down)": {
         "mean": 221.8,
@@ -5494,30 +5494,30 @@ const BRENT_DATA = {
       }
     },
     "weekday_pair_distribution": {
-      "n_weeks": 576,
+      "n_weeks": 577,
       "same_day_n": 19,
-      "same_day_pct": 3.3,
+      "same_day_pct": 3.29,
       "pairs": {
         "Monday": {
           "Monday": {
             "n": 7,
-            "pct": 1.22
+            "pct": 1.21
           },
           "Tuesday": {
             "n": 10,
-            "pct": 1.74
+            "pct": 1.73
           },
           "Wednesday": {
             "n": 27,
-            "pct": 4.69
+            "pct": 4.68
           },
           "Thursday": {
             "n": 50,
-            "pct": 8.68
+            "pct": 8.67
           },
           "Friday": {
             "n": 86,
-            "pct": 14.93
+            "pct": 14.9
           }
         },
         "Tuesday": {
@@ -5535,17 +5535,17 @@ const BRENT_DATA = {
           },
           "Thursday": {
             "n": 24,
-            "pct": 4.17
+            "pct": 4.16
           },
           "Friday": {
             "n": 41,
-            "pct": 7.12
+            "pct": 7.11
           }
         },
         "Wednesday": {
           "Monday": {
             "n": 43,
-            "pct": 7.47
+            "pct": 7.45
           },
           "Tuesday": {
             "n": 12,
@@ -5567,15 +5567,15 @@ const BRENT_DATA = {
         "Thursday": {
           "Monday": {
             "n": 43,
-            "pct": 7.47
+            "pct": 7.45
           },
           "Tuesday": {
             "n": 33,
-            "pct": 5.73
+            "pct": 5.72
           },
           "Wednesday": {
             "n": 10,
-            "pct": 1.74
+            "pct": 1.73
           },
           "Thursday": {
             "n": 1,
@@ -5589,15 +5589,15 @@ const BRENT_DATA = {
         "Friday": {
           "Monday": {
             "n": 58,
-            "pct": 10.07
+            "pct": 10.05
           },
           "Tuesday": {
             "n": 23,
             "pct": 3.99
           },
           "Wednesday": {
-            "n": 21,
-            "pct": 3.65
+            "n": 22,
+            "pct": 3.81
           },
           "Thursday": {
             "n": 14,
@@ -5616,7 +5616,7 @@ const BRENT_DATA = {
   },
   "monthly": {
     "n_labeled_months": 123,
-    "n_short_months": 2,
+    "n_short_months": 3,
     "n_insufficient_history_months": 9,
     "profile_distribution": {
       "Normal Month": {
@@ -6540,109 +6540,109 @@ const BRENT_DATA = {
         "n_days": 1517
       },
       "1": {
-        "mean_range_pips": 44.64,
-        "mean_activity_pips": 154.5,
-        "n_days": 2314
+        "mean_range_pips": 44.66,
+        "mean_activity_pips": 154.61,
+        "n_days": 2319
       },
       "2": {
-        "mean_range_pips": 32.71,
-        "mean_activity_pips": 114.06,
-        "n_days": 2257
+        "mean_range_pips": 32.75,
+        "mean_activity_pips": 114.18,
+        "n_days": 2262
       },
       "3": {
-        "mean_range_pips": 25.5,
-        "mean_activity_pips": 89.61,
-        "n_days": 2214
+        "mean_range_pips": 25.56,
+        "mean_activity_pips": 89.73,
+        "n_days": 2219
       },
       "4": {
         "mean_range_pips": 20.57,
-        "mean_activity_pips": 68.73,
-        "n_days": 2116
+        "mean_activity_pips": 68.78,
+        "n_days": 2121
       },
       "5": {
-        "mean_range_pips": 30.97,
-        "mean_activity_pips": 103.36,
-        "n_days": 2234
+        "mean_range_pips": 31.01,
+        "mean_activity_pips": 103.49,
+        "n_days": 2239
       },
       "6": {
-        "mean_range_pips": 36.16,
-        "mean_activity_pips": 131.85,
-        "n_days": 2363
+        "mean_range_pips": 36.2,
+        "mean_activity_pips": 132.01,
+        "n_days": 2368
       },
       "7": {
-        "mean_range_pips": 46.2,
-        "mean_activity_pips": 168.66,
-        "n_days": 2423
+        "mean_range_pips": 46.25,
+        "mean_activity_pips": 168.83,
+        "n_days": 2428
       },
       "8": {
-        "mean_range_pips": 56.53,
-        "mean_activity_pips": 211.63,
-        "n_days": 2432
+        "mean_range_pips": 56.56,
+        "mean_activity_pips": 211.86,
+        "n_days": 2437
       },
       "9": {
-        "mean_range_pips": 53.13,
-        "mean_activity_pips": 189.0,
-        "n_days": 2430
+        "mean_range_pips": 53.22,
+        "mean_activity_pips": 189.24,
+        "n_days": 2435
       },
       "10": {
-        "mean_range_pips": 47.51,
-        "mean_activity_pips": 171.1,
-        "n_days": 2434
+        "mean_range_pips": 47.55,
+        "mean_activity_pips": 171.31,
+        "n_days": 2439
       },
       "11": {
-        "mean_range_pips": 46.44,
-        "mean_activity_pips": 166.12,
-        "n_days": 2434
+        "mean_range_pips": 46.49,
+        "mean_activity_pips": 166.29,
+        "n_days": 2439
       },
       "12": {
-        "mean_range_pips": 51.53,
-        "mean_activity_pips": 188.49,
-        "n_days": 2436
+        "mean_range_pips": 51.55,
+        "mean_activity_pips": 188.54,
+        "n_days": 2441
       },
       "13": {
-        "mean_range_pips": 71.17,
-        "mean_activity_pips": 259.08,
-        "n_days": 2435
+        "mean_range_pips": 71.18,
+        "mean_activity_pips": 259.12,
+        "n_days": 2440
       },
       "14": {
-        "mean_range_pips": 76.76,
-        "mean_activity_pips": 279.79,
-        "n_days": 2435
+        "mean_range_pips": 76.79,
+        "mean_activity_pips": 279.85,
+        "n_days": 2440
       },
       "15": {
-        "mean_range_pips": 73.16,
-        "mean_activity_pips": 268.3,
-        "n_days": 2434
+        "mean_range_pips": 73.18,
+        "mean_activity_pips": 268.35,
+        "n_days": 2439
       },
       "16": {
-        "mean_range_pips": 60.35,
-        "mean_activity_pips": 222.68,
-        "n_days": 2421
+        "mean_range_pips": 60.44,
+        "mean_activity_pips": 222.86,
+        "n_days": 2426
       },
       "17": {
-        "mean_range_pips": 53.42,
-        "mean_activity_pips": 193.78,
-        "n_days": 2387
+        "mean_range_pips": 53.43,
+        "mean_activity_pips": 193.82,
+        "n_days": 2392
       },
       "18": {
         "mean_range_pips": 53.82,
-        "mean_activity_pips": 193.48,
-        "n_days": 2367
+        "mean_activity_pips": 193.47,
+        "n_days": 2372
       },
       "19": {
-        "mean_range_pips": 38.32,
-        "mean_activity_pips": 135.13,
-        "n_days": 2341
+        "mean_range_pips": 38.33,
+        "mean_activity_pips": 135.25,
+        "n_days": 2346
       },
       "20": {
-        "mean_range_pips": 30.32,
-        "mean_activity_pips": 102.04,
-        "n_days": 2020
+        "mean_range_pips": 30.34,
+        "mean_activity_pips": 102.07,
+        "n_days": 2025
       },
       "21": {
-        "mean_range_pips": 24.79,
-        "mean_activity_pips": 81.05,
-        "n_days": 613
+        "mean_range_pips": 24.77,
+        "mean_activity_pips": 81.14,
+        "n_days": 618
       },
       "22": {
         "mean_range_pips": 46.27,
@@ -6667,15 +6667,15 @@ const BRENT_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 32.96,
-        "mean_activity_pips": 112.7
+        "mean_range_pips": 32.99,
+        "mean_activity_pips": 112.79
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 46.2,
-        "mean_activity_pips": 168.66
+        "mean_range_pips": 46.25,
+        "mean_activity_pips": 168.83
       },
       "london_only": {
         "hours": [
@@ -6684,8 +6684,8 @@ const BRENT_DATA = {
           10,
           11
         ],
-        "mean_range_pips": 50.9,
-        "mean_activity_pips": 184.46
+        "mean_range_pips": 50.95,
+        "mean_activity_pips": 184.68
       },
       "london_ny_overlap": {
         "hours": [
@@ -6694,8 +6694,8 @@ const BRENT_DATA = {
           14,
           15
         ],
-        "mean_range_pips": 68.16,
-        "mean_activity_pips": 248.92
+        "mean_range_pips": 68.18,
+        "mean_activity_pips": 248.97
       },
       "ny_only": {
         "hours": [
@@ -6705,54 +6705,54 @@ const BRENT_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 47.25,
-        "mean_activity_pips": 169.42
+        "mean_range_pips": 47.27,
+        "mean_activity_pips": 169.49
       }
     },
     "asset": "BRENT"
   },
   "range_forecast": {
     "asset": "BRENT",
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-04",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 459.6,
+    "adr20": 355.9,
     "forecast": {
       "h1": {
-        "target_date": "2026-11-30",
-        "mean": 338.5,
-        "q10": 208.3,
-        "q90": 565.2,
-        "q10_raw": 197.5,
-        "q90_raw": 502.4
+        "target_date": "2026-12-07",
+        "mean": 305.4,
+        "q10": 184.8,
+        "q90": 512.9,
+        "q10_raw": 175.2,
+        "q90_raw": 455.9
       },
       "h5": {
-        "mean": 340.9
+        "mean": 323.4
       },
       "h20": {
-        "mean": 334.4
+        "mean": 323.8
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.877,
-        "h5": 0.875,
-        "h20": 0.888
+        "h1": 0.875,
+        "h5": 0.863,
+        "h20": 0.889
       },
       "mae": {
         "h1": {
-          "timesfm": 99.3,
-          "adr20": 113.2
+          "timesfm": 99.9,
+          "adr20": 114.2
         },
         "h5": {
           "timesfm": 77.3,
-          "adr20": 88.4
+          "adr20": 89.6
         },
         "h20": {
-          "timesfm": 75.5,
-          "adr20": 85.1
+          "timesfm": 75.8,
+          "adr20": 85.2
         }
       },
       "n": {
@@ -6760,49 +6760,14 @@ const BRENT_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2024-12-19",
-      "to": "2026-11-26",
+      "from": "2024-12-27",
+      "to": "2026-12-03",
       "band_n": 500,
       "band_coverage": 0.776,
       "above_q90": 0.126,
       "below_q10": 0.098
     },
     "recent": [
-      {
-        "date": "2026-09-07",
-        "actual": 208.0,
-        "mean": 341.9,
-        "q10": 209.6,
-        "q90": 557.3
-      },
-      {
-        "date": "2026-09-08",
-        "actual": 267.0,
-        "mean": 311.1,
-        "q10": 186.2,
-        "q90": 506.6
-      },
-      {
-        "date": "2026-09-09",
-        "actual": 292.0,
-        "mean": 286.8,
-        "q10": 169.7,
-        "q90": 472.5
-      },
-      {
-        "date": "2026-09-10",
-        "actual": 883.0,
-        "mean": 291.1,
-        "q10": 170.4,
-        "q90": 478.6
-      },
-      {
-        "date": "2026-09-11",
-        "actual": 571.0,
-        "mean": 404.4,
-        "q10": 217.5,
-        "q90": 669.3
-      },
       {
         "date": "2026-09-14",
         "actual": 494.0,
@@ -7190,10 +7155,45 @@ const BRENT_DATA = {
       },
       {
         "date": "2026-11-30",
-        "actual": null,
+        "actual": 220.0,
         "mean": 338.5,
         "q10": 208.3,
         "q90": 565.2
+      },
+      {
+        "date": "2026-12-01",
+        "actual": 487.0,
+        "mean": 309.8,
+        "q10": 184.9,
+        "q90": 524.5
+      },
+      {
+        "date": "2026-12-02",
+        "actual": 193.0,
+        "mean": 356.4,
+        "q10": 218.4,
+        "q90": 594.9
+      },
+      {
+        "date": "2026-12-03",
+        "actual": 324.0,
+        "mean": 308.2,
+        "q10": 180.1,
+        "q90": 525.5
+      },
+      {
+        "date": "2026-12-04",
+        "actual": 315.0,
+        "mean": 314.9,
+        "q10": 185.3,
+        "q90": 529.7
+      },
+      {
+        "date": "2026-12-07",
+        "actual": null,
+        "mean": 305.4,
+        "q10": 184.8,
+        "q90": 512.9
       }
     ]
   }

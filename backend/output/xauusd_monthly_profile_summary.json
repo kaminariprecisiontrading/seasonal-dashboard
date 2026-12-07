@@ -1,15 +1,15 @@
 {
   "n_labeled_months": 333,
-  "n_short_months": 2,
+  "n_short_months": 3,
   "n_insufficient_history_months": 9,
   "profile_distribution": {
     "Normal Month": {
-      "n": 192,
-      "pct": 57.66
+      "n": 191,
+      "pct": 57.36
     },
     "Volatile Month": {
-      "n": 44,
-      "pct": 13.21
+      "n": 45,
+      "pct": 13.51
     },
     "Compression Month": {
       "n": 39,
@@ -39,12 +39,12 @@
   "extreme_timing_by_profile": {
     "Normal Month": {
       "Late_Push": 130,
-      "Early_Resolution": 24,
+      "Early_Resolution": 23,
       "Fade_Risk": 20,
       "Late_Resolution": 18
     },
     "Volatile Month": {
-      "Late_Push": 33,
+      "Late_Push": 34,
       "Early_Resolution": 6,
       "Fade_Risk": 3,
       "Late_Resolution": 2
@@ -84,10 +84,10 @@
     "Normal Month": {
       "Spread": 147,
       "Adjacent": 33,
-      "Same_Week": 12
+      "Same_Week": 11
     },
     "Volatile Month": {
-      "Spread": 36,
+      "Spread": 37,
       "Adjacent": 6,
       "Same_Week": 2
     },
@@ -123,8 +123,8 @@
       "median": 4303.0
     },
     "Normal Month": {
-      "mean": 8397.6,
-      "median": 7555.0
+      "mean": 8286.6,
+      "median": 7517.0
     },
     "Quiet Drift Month (Down)": {
       "mean": 6506.0,
@@ -143,8 +143,8 @@
       "median": 15341.0
     },
     "Volatile Month": {
-      "mean": 15164.4,
-      "median": 14158.5
+      "mean": 16431.6,
+      "median": 14159.0
     },
     "Volatile Reversal Month": {
       "mean": 31459.7,
@@ -153,8 +153,8 @@
   },
   "week_of_month_pair_distribution": {
     "n_months": 342,
-    "same_week_n": 20,
-    "same_week_pct": 5.85,
+    "same_week_n": 19,
+    "same_week_pct": 5.56,
     "pairs": {
       "1": {
         "1": {
@@ -184,8 +184,8 @@
           "pct": 3.51
         },
         "2": {
-          "n": 1,
-          "pct": 0.29
+          "n": 0,
+          "pct": 0.0
         },
         "3": {
           "n": 6,
@@ -228,8 +228,8 @@
           "pct": 9.94
         },
         "2": {
-          "n": 19,
-          "pct": 5.56
+          "n": 20,
+          "pct": 5.85
         },
         "3": {
           "n": 4,

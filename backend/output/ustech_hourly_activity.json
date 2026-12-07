@@ -1,114 +1,114 @@
 {
   "hourly": {
     "0": {
-      "mean_range_pips": 517.24,
-      "mean_activity_pips": 1870.11,
-      "n_days": 1125
+      "mean_range_pips": 519.44,
+      "mean_activity_pips": 1881.76,
+      "n_days": 1130
     },
     "1": {
-      "mean_range_pips": 480.58,
-      "mean_activity_pips": 1773.23,
-      "n_days": 1126
+      "mean_range_pips": 484.51,
+      "mean_activity_pips": 1788.87,
+      "n_days": 1131
     },
     "2": {
-      "mean_range_pips": 378.18,
-      "mean_activity_pips": 1425.07,
-      "n_days": 1125
+      "mean_range_pips": 385.46,
+      "mean_activity_pips": 1440.78,
+      "n_days": 1130
     },
     "3": {
-      "mean_range_pips": 339.76,
-      "mean_activity_pips": 1256.88,
-      "n_days": 1125
+      "mean_range_pips": 343.89,
+      "mean_activity_pips": 1272.02,
+      "n_days": 1130
     },
     "4": {
-      "mean_range_pips": 308.85,
-      "mean_activity_pips": 1142.37,
-      "n_days": 1124
+      "mean_range_pips": 311.19,
+      "mean_activity_pips": 1153.23,
+      "n_days": 1129
     },
     "5": {
-      "mean_range_pips": 391.43,
-      "mean_activity_pips": 1404.51,
-      "n_days": 1124
+      "mean_range_pips": 394.51,
+      "mean_activity_pips": 1415.34,
+      "n_days": 1129
     },
     "6": {
-      "mean_range_pips": 427.53,
-      "mean_activity_pips": 1590.52,
-      "n_days": 1125
+      "mean_range_pips": 429.98,
+      "mean_activity_pips": 1601.77,
+      "n_days": 1130
     },
     "7": {
-      "mean_range_pips": 537.04,
-      "mean_activity_pips": 2025.33,
-      "n_days": 1125
+      "mean_range_pips": 539.04,
+      "mean_activity_pips": 2034.65,
+      "n_days": 1130
     },
     "8": {
-      "mean_range_pips": 583.08,
-      "mean_activity_pips": 2193.23,
-      "n_days": 1124
+      "mean_range_pips": 585.57,
+      "mean_activity_pips": 2203.74,
+      "n_days": 1129
     },
     "9": {
-      "mean_range_pips": 496.49,
-      "mean_activity_pips": 1870.65,
-      "n_days": 1125
+      "mean_range_pips": 499.29,
+      "mean_activity_pips": 1883.25,
+      "n_days": 1130
     },
     "10": {
-      "mean_range_pips": 464.27,
-      "mean_activity_pips": 1769.99,
-      "n_days": 1126
+      "mean_range_pips": 467.64,
+      "mean_activity_pips": 1780.11,
+      "n_days": 1131
     },
     "11": {
-      "mean_range_pips": 520.49,
-      "mean_activity_pips": 1947.64,
-      "n_days": 1126
+      "mean_range_pips": 523.76,
+      "mean_activity_pips": 1956.88,
+      "n_days": 1131
     },
     "12": {
-      "mean_range_pips": 714.68,
-      "mean_activity_pips": 2456.8,
-      "n_days": 1126
+      "mean_range_pips": 716.73,
+      "mean_activity_pips": 2464.94,
+      "n_days": 1131
     },
     "13": {
-      "mean_range_pips": 1162.7,
-      "mean_activity_pips": 3995.88,
-      "n_days": 1124
+      "mean_range_pips": 1166.02,
+      "mean_activity_pips": 4003.09,
+      "n_days": 1129
     },
     "14": {
-      "mean_range_pips": 1380.9,
-      "mean_activity_pips": 5025.64,
-      "n_days": 1125
+      "mean_range_pips": 1386.76,
+      "mean_activity_pips": 5045.81,
+      "n_days": 1130
     },
     "15": {
-      "mean_range_pips": 1153.59,
-      "mean_activity_pips": 4376.94,
-      "n_days": 1125
+      "mean_range_pips": 1159.09,
+      "mean_activity_pips": 4402.53,
+      "n_days": 1130
     },
     "16": {
-      "mean_range_pips": 924.53,
-      "mean_activity_pips": 3556.57,
-      "n_days": 1124
+      "mean_range_pips": 927.99,
+      "mean_activity_pips": 3572.5,
+      "n_days": 1129
     },
     "17": {
-      "mean_range_pips": 867.93,
-      "mean_activity_pips": 3287.91,
-      "n_days": 1104
+      "mean_range_pips": 871.27,
+      "mean_activity_pips": 3297.94,
+      "n_days": 1109
     },
     "18": {
-      "mean_range_pips": 843.38,
-      "mean_activity_pips": 3238.06,
-      "n_days": 1084
+      "mean_range_pips": 845.27,
+      "mean_activity_pips": 3247.98,
+      "n_days": 1089
     },
     "19": {
-      "mean_range_pips": 905.44,
-      "mean_activity_pips": 3434.42,
-      "n_days": 1085
+      "mean_range_pips": 905.42,
+      "mean_activity_pips": 3438.25,
+      "n_days": 1090
     },
     "20": {
-      "mean_range_pips": 705.74,
-      "mean_activity_pips": 2437.08,
-      "n_days": 1011
+      "mean_range_pips": 708.56,
+      "mean_activity_pips": 2451.15,
+      "n_days": 1016
     },
     "21": {
-      "mean_range_pips": 537.04,
-      "mean_activity_pips": 1799.14,
-      "n_days": 334
+      "mean_range_pips": 540.5,
+      "mean_activity_pips": 1822.51,
+      "n_days": 339
     },
     "22": {
       "mean_range_pips": 522.98,
@@ -116,9 +116,9 @@
       "n_days": 738
     },
     "23": {
-      "mean_range_pips": 448.94,
-      "mean_activity_pips": 1581.84,
-      "n_days": 1125
+      "mean_range_pips": 454.04,
+      "mean_activity_pips": 1597.28,
+      "n_days": 1130
     }
   },
   "session_windows": {
@@ -133,15 +133,15 @@
         5,
         6
       ],
-      "mean_range_pips": 411.56,
-      "mean_activity_pips": 1505.57
+      "mean_range_pips": 415.38,
+      "mean_activity_pips": 1518.88
     },
     "asian_london_overlap": {
       "hours": [
         7
       ],
-      "mean_range_pips": 537.04,
-      "mean_activity_pips": 2025.33
+      "mean_range_pips": 539.04,
+      "mean_activity_pips": 2034.65
     },
     "london_only": {
       "hours": [
@@ -150,8 +150,8 @@
         10,
         11
       ],
-      "mean_range_pips": 516.08,
-      "mean_activity_pips": 1945.38
+      "mean_range_pips": 519.07,
+      "mean_activity_pips": 1955.99
     },
     "london_ny_overlap": {
       "hours": [
@@ -160,8 +160,8 @@
         14,
         15
       ],
-      "mean_range_pips": 1102.97,
-      "mean_activity_pips": 3963.81
+      "mean_range_pips": 1107.15,
+      "mean_activity_pips": 3979.09
     },
     "ny_only": {
       "hours": [
@@ -171,8 +171,8 @@
         19,
         20
       ],
-      "mean_range_pips": 849.4,
-      "mean_activity_pips": 3190.81
+      "mean_range_pips": 851.7,
+      "mean_activity_pips": 3201.56
     }
   },
   "asset": "USTECH"

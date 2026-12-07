@@ -4,15 +4,15 @@ const EURUSD_DATA = {
   "stats": {
     "asset": "EURUSD",
     "unit": "pips",
-    "as_of": "2026-11-27",
-    "n_days": 8800,
-    "n_weeks": 1765,
-    "n_months": 407,
+    "as_of": "2026-12-04",
+    "n_days": 8805,
+    "n_weeks": 1766,
+    "n_months": 408,
     "n_years": 34,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 8800,
+          "n": 8805,
           "mean": 103.5,
           "median": 90.0,
           "std": 57.0,
@@ -21,7 +21,7 @@ const EURUSD_DATA = {
           "mode_binned": {
             "bin_low": 65.6,
             "bin_high": 74.2,
-            "count": 798,
+            "count": 800,
             "pct_of_n": 9.1
           },
           "mode_raw": {
@@ -35,25 +35,25 @@ const EURUSD_DATA = {
           "p20": 60.2,
           "p25": 65.4,
           "p50": 90.0,
-          "p75": 126.5,
-          "p80": 138.0,
+          "p75": 126.4,
+          "p80": 137.8,
           "p90": 173.3,
           "p95": 210.4,
           "compression_threshold_pips": 60.2,
-          "expansion_threshold_pips": 138.0
+          "expansion_threshold_pips": 137.8
         },
         "5y": {
           "n": 1298,
           "mean": 77.6,
-          "median": 69.2,
-          "std": 37.9,
+          "median": 69.3,
+          "std": 37.8,
           "min": 18.4,
           "max": 341.0,
           "mode_binned": {
             "bin_low": 51.6,
             "bin_high": 57.3,
-            "count": 123,
-            "pct_of_n": 9.5
+            "count": 120,
+            "pct_of_n": 9.2
           },
           "mode_raw": {
             "value": 63.4,
@@ -62,29 +62,29 @@ const EURUSD_DATA = {
             "n_values_tied": 1
           },
           "p05": 34.5,
-          "p10": 39.7,
-          "p20": 48.2,
-          "p25": 51.8,
-          "p50": 69.2,
-          "p75": 94.5,
+          "p10": 39.6,
+          "p20": 48.0,
+          "p25": 51.7,
+          "p50": 69.3,
+          "p75": 94.3,
           "p80": 101.8,
-          "p90": 124.1,
+          "p90": 124.0,
           "p95": 148.3,
-          "compression_threshold_pips": 48.2,
+          "compression_threshold_pips": 48.0,
           "expansion_threshold_pips": 101.8
         },
         "1y": {
           "n": 260,
-          "mean": 63.0,
-          "median": 55.5,
+          "mean": 63.1,
+          "median": 56.0,
           "std": 29.7,
           "min": 18.4,
           "max": 232.0,
           "mode_binned": {
             "bin_low": 52.0,
             "bin_high": 56.6,
-            "count": 28,
-            "pct_of_n": 10.8
+            "count": 27,
+            "pct_of_n": 10.4
           },
           "mode_raw": {
             "value": 54.2,
@@ -94,28 +94,28 @@ const EURUSD_DATA = {
           },
           "p05": 28.7,
           "p10": 33.7,
-          "p20": 39.7,
+          "p20": 39.8,
           "p25": 42.5,
-          "p50": 55.5,
-          "p75": 75.7,
+          "p50": 56.0,
+          "p75": 76.5,
           "p80": 80.9,
           "p90": 99.6,
           "p95": 121.8,
-          "compression_threshold_pips": 39.7,
+          "compression_threshold_pips": 39.8,
           "expansion_threshold_pips": 80.9
         },
         "3mo": {
-          "n": 67,
-          "mean": 61.0,
-          "median": 55.4,
-          "std": 24.1,
-          "min": 23.4,
+          "n": 66,
+          "mean": 62.1,
+          "median": 55.9,
+          "std": 23.8,
+          "min": 24.9,
           "max": 124.7,
           "mode_binned": {
-            "bin_low": 54.6,
-            "bin_high": 58.3,
+            "bin_low": 52.6,
+            "bin_high": 56.2,
             "count": 10,
-            "pct_of_n": 14.9
+            "pct_of_n": 15.2
           },
           "mode_raw": {
             "value": 55.4,
@@ -123,26 +123,26 @@ const EURUSD_DATA = {
             "pct_of_n": 4.5,
             "n_values_tied": 1
           },
-          "p05": 28.9,
-          "p10": 33.0,
-          "p20": 40.4,
-          "p25": 42.9,
-          "p50": 55.4,
-          "p75": 78.8,
-          "p80": 83.3,
-          "p90": 96.6,
-          "p95": 102.4,
-          "compression_threshold_pips": 40.4,
-          "expansion_threshold_pips": 83.3
+          "p05": 31.2,
+          "p10": 33.9,
+          "p20": 41.6,
+          "p25": 43.3,
+          "p50": 55.9,
+          "p75": 78.2,
+          "p80": 83.9,
+          "p90": 96.8,
+          "p95": 102.6,
+          "compression_threshold_pips": 41.6,
+          "expansion_threshold_pips": 83.9
         }
       },
       "latest_adr": {
-        "ADR_5": 71.5,
-        "ADR_14": 64.2,
-        "ADR_20": 68.4,
+        "ADR_5": 59.8,
+        "ADR_14": 61.0,
+        "ADR_20": 64.4,
         "fixed_multiple_thresholds": {
-          "compression_pips": 47.9,
-          "expansion_pips": 88.9,
+          "compression_pips": 45.1,
+          "expansion_pips": 83.7,
           "based_on": "ADR_20"
         }
       }
@@ -150,10 +150,10 @@ const EURUSD_DATA = {
     "weekly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 1765,
+          "n": 1766,
           "mean": 233.1,
-          "median": 212.0,
-          "std": 116.3,
+          "median": 211.6,
+          "std": 116.2,
           "min": 50.6,
           "max": 1329.0,
           "mode_binned": {
@@ -171,12 +171,12 @@ const EURUSD_DATA = {
           "p05": 102.0,
           "p10": 120.0,
           "p20": 143.0,
-          "p25": 154.0,
-          "p50": 212.0,
+          "p25": 153.9,
+          "p50": 211.6,
           "p75": 284.0,
           "p80": 303.8,
           "p90": 374.8,
-          "p95": 442.4,
+          "p95": 442.3,
           "compression_threshold_pips": 143.0,
           "expansion_threshold_pips": 303.8
         },
@@ -194,10 +194,10 @@ const EURUSD_DATA = {
             "pct_of_n": 8.0
           },
           "mode_raw": {
-            "value": 80.4,
-            "count": 2,
-            "pct_of_n": 0.8,
-            "n_values_tied": 10
+            "value": 151.4,
+            "count": 3,
+            "pct_of_n": 1.1,
+            "n_values_tied": 1
           },
           "p05": 80.4,
           "p10": 92.5,
@@ -213,9 +213,9 @@ const EURUSD_DATA = {
         },
         "1y": {
           "n": 53,
-          "mean": 136.8,
-          "median": 122.1,
-          "std": 53.6,
+          "mean": 137.5,
+          "median": 124.7,
+          "std": 53.5,
           "min": 68.6,
           "max": 265.7,
           "mode_binned": {
@@ -234,7 +234,7 @@ const EURUSD_DATA = {
           "p10": 77.9,
           "p20": 87.4,
           "p25": 99.6,
-          "p50": 122.1,
+          "p50": 124.7,
           "p75": 156.5,
           "p80": 180.8,
           "p90": 226.2,
@@ -244,9 +244,9 @@ const EURUSD_DATA = {
         },
         "3mo": {
           "n": 14,
-          "mean": 126.8,
-          "median": 123.4,
-          "std": 43.3,
+          "mean": 129.8,
+          "median": 130.6,
+          "std": 43.5,
           "min": 74.9,
           "max": 231.7,
           "mode_binned": {
@@ -264,31 +264,31 @@ const EURUSD_DATA = {
           "p05": 76.5,
           "p10": 78.2,
           "p20": 83.0,
-          "p25": 91.0,
-          "p50": 123.4,
-          "p75": 142.8,
-          "p80": 148.5,
+          "p25": 92.5,
+          "p50": 130.6,
+          "p75": 149.3,
+          "p80": 153.4,
           "p90": 170.2,
           "p95": 195.6,
           "compression_threshold_pips": 83.0,
-          "expansion_threshold_pips": 148.5
+          "expansion_threshold_pips": 153.4
         }
       }
     },
     "monthly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 407,
-          "mean": 486.2,
-          "median": 435.0,
-          "std": 232.5,
-          "min": 156.7,
+          "n": 408,
+          "mean": 485.4,
+          "median": 433.9,
+          "std": 232.8,
+          "min": 135.8,
           "max": 2167.0,
           "mode_binned": {
-            "bin_low": 398.3,
-            "bin_high": 433.1,
-            "count": 45,
-            "pct_of_n": 11.1
+            "bin_low": 396.1,
+            "bin_high": 430.9,
+            "count": 42,
+            "pct_of_n": 10.3
           },
           "mode_raw": {
             "value": 248.0,
@@ -296,30 +296,30 @@ const EURUSD_DATA = {
             "pct_of_n": 0.7,
             "n_values_tied": 2
           },
-          "p05": 224.6,
-          "p10": 249.0,
-          "p20": 307.4,
-          "p25": 334.0,
-          "p50": 435.0,
-          "p75": 589.0,
-          "p80": 622.1,
-          "p90": 740.7,
-          "p95": 919.6,
-          "compression_threshold_pips": 307.4,
-          "expansion_threshold_pips": 622.1
+          "p05": 221.7,
+          "p10": 248.0,
+          "p20": 306.5,
+          "p25": 333.6,
+          "p50": 433.9,
+          "p75": 588.9,
+          "p80": 621.8,
+          "p90": 740.5,
+          "p95": 919.1,
+          "compression_threshold_pips": 306.5,
+          "expansion_threshold_pips": 621.8
         },
         "5y": {
-          "n": 60,
-          "mean": 372.4,
-          "median": 354.5,
-          "std": 139.3,
-          "min": 164.7,
+          "n": 61,
+          "mean": 368.8,
+          "median": 353.3,
+          "std": 141.5,
+          "min": 135.8,
           "max": 794.9,
           "mode_binned": {
-            "bin_low": 338.5,
-            "bin_high": 359.2,
-            "count": 8,
-            "pct_of_n": 13.3
+            "bin_low": 333.4,
+            "bin_high": 354.3,
+            "count": 7,
+            "pct_of_n": 11.5
           },
           "mode_raw": {
             "value": 605.0,
@@ -327,88 +327,88 @@ const EURUSD_DATA = {
             "pct_of_n": 3.3,
             "n_values_tied": 1
           },
-          "p05": 193.5,
-          "p10": 211.9,
-          "p20": 244.2,
-          "p25": 250.0,
-          "p50": 354.5,
-          "p75": 442.8,
-          "p80": 457.7,
-          "p90": 536.0,
-          "p95": 607.8,
-          "compression_threshold_pips": 244.2,
-          "expansion_threshold_pips": 457.7
+          "p05": 187.2,
+          "p10": 211.1,
+          "p20": 238.2,
+          "p25": 249.6,
+          "p50": 353.3,
+          "p75": 442.1,
+          "p80": 456.5,
+          "p90": 532.6,
+          "p95": 605.0,
+          "compression_threshold_pips": 238.2,
+          "expansion_threshold_pips": 456.5
         },
         "1y": {
           "n": 13,
-          "mean": 289.2,
+          "mean": 286.6,
           "median": 232.2,
-          "std": 101.7,
-          "min": 186.6,
+          "std": 108.4,
+          "min": 135.8,
           "max": 505.3,
           "mode_binned": {
-            "bin_low": 337.1,
-            "bin_high": 349.6,
+            "bin_low": 208.5,
+            "bin_high": 222.5,
             "count": 3,
             "pct_of_n": 23.1
           },
           "mode_raw": {
-            "value": 186.6,
+            "value": 135.8,
             "count": 1,
             "pct_of_n": 7.7,
             "n_values_tied": 13
           },
-          "p05": 187.0,
-          "p10": 188.5,
+          "p05": 166.3,
+          "p10": 188.0,
           "p20": 200.7,
           "p25": 211.1,
           "p50": 232.2,
           "p75": 344.8,
           "p80": 368.9,
-          "p90": 390.4,
-          "p95": 437.2,
+          "p90": 404.3,
+          "p95": 447.6,
           "compression_threshold_pips": 200.7,
           "expansion_threshold_pips": 368.9
         },
         "3mo": {
           "n": 4,
-          "mean": 294.4,
+          "mean": 279.9,
           "median": 287.4,
-          "std": 86.8,
-          "min": 211.1,
-          "max": 391.8,
+          "std": 120.6,
+          "min": 135.8,
+          "max": 409.1,
           "mode_binned": {
-            "bin_low": 231.3,
-            "bin_high": 239.8,
+            "bin_low": 224.9,
+            "bin_high": 237.4,
             "count": 1,
             "pct_of_n": 25.0
           },
           "mode_raw": {
-            "value": 211.1,
+            "value": 135.8,
             "count": 1,
             "pct_of_n": 25.0,
             "n_values_tied": 4
           },
-          "p05": 214.3,
-          "p10": 217.4,
-          "p20": 223.8,
-          "p25": 226.9,
+          "p05": 150.3,
+          "p10": 164.7,
+          "p20": 193.6,
+          "p25": 208.1,
           "p50": 287.4,
-          "p75": 354.8,
-          "p80": 362.2,
-          "p90": 377.0,
-          "p95": 384.4,
-          "compression_threshold_pips": 223.8,
-          "expansion_threshold_pips": 362.2
+          "p75": 359.1,
+          "p80": 369.1,
+          "p90": 389.1,
+          "p95": 399.1,
+          "compression_threshold_pips": 193.6,
+          "expansion_threshold_pips": 369.1
         }
       }
     },
     "yearly_range": {
       "distribution": {
         "n": 34,
-        "mean": 1756.6,
+        "mean": 1759.2,
         "median": 1772.8,
-        "std": 605.7,
+        "std": 603.3,
         "min": 690.5,
         "max": 3708.0,
         "mode_binned": {
@@ -425,8 +425,8 @@ const EURUSD_DATA = {
         },
         "p05": 862.8,
         "p10": 1152.2,
-        "p20": 1248.0,
-        "p25": 1293.8,
+        "p20": 1274.6,
+        "p25": 1294.9,
         "p50": 1772.8,
         "p75": 2070.4,
         "p80": 2095.6,
@@ -437,7 +437,7 @@ const EURUSD_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7239,
+          "n": 7244,
           "mode_bucket_start_utc": "12:30",
           "mode_bucket_end_utc": "13:00",
           "mode_bucket_pct_of_days": 3.8,
@@ -517,18 +517,18 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 219,
-              "pct": 3.03
+              "count": 220,
+              "pct": 3.04
             },
             {
               "bucket_start_utc": "07:30",
               "count": 180,
-              "pct": 2.49
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "08:00",
               "count": 222,
-              "pct": 3.07
+              "pct": 3.06
             },
             {
               "bucket_start_utc": "08:30",
@@ -552,8 +552,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 103,
-              "pct": 1.42
+              "count": 104,
+              "pct": 1.44
             },
             {
               "bucket_start_utc": "11:00",
@@ -573,7 +573,7 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "12:30",
               "count": 274,
-              "pct": 3.79
+              "pct": 3.78
             },
             {
               "bucket_start_utc": "13:00",
@@ -582,8 +582,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 237,
-              "pct": 3.27
+              "count": 238,
+              "pct": 3.29
             },
             {
               "bucket_start_utc": "14:00",
@@ -667,8 +667,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 210,
-              "pct": 2.9
+              "count": 211,
+              "pct": 2.91
             },
             {
               "bucket_start_utc": "22:30",
@@ -682,8 +682,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 123,
-              "pct": 1.7
+              "count": 124,
+              "pct": 1.71
             }
           ]
         },
@@ -694,7 +694,7 @@ const EURUSD_DATA = {
           "mode_bucket_pct_of_days": 4.7,
           "circular_mean_utc": "14:52",
           "circular_median_utc": "14:55",
-          "concentration_R": 0.166,
+          "concentration_R": 0.164,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -768,8 +768,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 39,
-              "pct": 3.0
+              "count": 40,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "07:30",
@@ -778,8 +778,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 38,
-              "pct": 2.93
+              "count": 37,
+              "pct": 2.85
             },
             {
               "bucket_start_utc": "08:30",
@@ -803,8 +803,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 17,
-              "pct": 1.31
+              "count": 18,
+              "pct": 1.39
             },
             {
               "bucket_start_utc": "11:00",
@@ -823,8 +823,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 53,
-              "pct": 4.08
+              "count": 52,
+              "pct": 4.01
             },
             {
               "bucket_start_utc": "13:00",
@@ -843,8 +843,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 47,
-              "pct": 3.62
+              "count": 46,
+              "pct": 3.54
             },
             {
               "bucket_start_utc": "15:00",
@@ -933,19 +933,19 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 19,
-              "pct": 1.46
+              "count": 20,
+              "pct": 1.54
             }
           ]
         },
         "1y": {
           "n": 260,
-          "mode_bucket_start_utc": "13:00",
-          "mode_bucket_end_utc": "13:30",
-          "mode_bucket_pct_of_days": 4.2,
-          "circular_mean_utc": "15:38",
-          "circular_median_utc": "15:00",
-          "concentration_R": 0.128,
+          "mode_bucket_start_utc": "13:30",
+          "mode_bucket_end_utc": "14:00",
+          "mode_bucket_pct_of_days": 4.6,
+          "circular_mean_utc": "15:24",
+          "circular_median_utc": "14:55",
+          "concentration_R": 0.122,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -974,8 +974,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "02:30",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "03:00",
@@ -1019,8 +1019,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "07:30",
@@ -1054,8 +1054,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "11:00",
@@ -1079,13 +1079,13 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 11,
-              "pct": 4.23
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 11,
-              "pct": 4.23
+              "count": 12,
+              "pct": 4.62
             },
             {
               "bucket_start_utc": "14:00",
@@ -1104,8 +1104,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 8,
-              "pct": 3.08
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "16:00",
@@ -1139,8 +1139,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "19:30",
@@ -1149,8 +1149,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "20:30",
@@ -1169,8 +1169,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 11,
-              "pct": 4.23
+              "count": 12,
+              "pct": 4.62
             },
             {
               "bucket_start_utc": "22:30",
@@ -1184,34 +1184,34 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 3,
-              "pct": 1.15
+              "count": 4,
+              "pct": 1.54
             }
           ]
         },
         "3mo": {
-          "n": 67,
-          "mode_bucket_start_utc": "01:00",
-          "mode_bucket_end_utc": "01:30",
-          "mode_bucket_pct_of_days": 6.0,
-          "circular_mean_utc": "07:18",
-          "circular_median_utc": "07:30",
-          "concentration_R": 0.09,
+          "n": 66,
+          "mode_bucket_start_utc": "22:00",
+          "mode_bucket_end_utc": "22:30",
+          "mode_bucket_pct_of_days": 7.6,
+          "circular_mean_utc": "05:54",
+          "circular_median_utc": "07:00",
+          "concentration_R": 0.136,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "00:30",
-              "count": 2,
-              "pct": 2.99
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "01:00",
               "count": 4,
-              "pct": 5.97
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "01:30",
@@ -1221,17 +1221,17 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "02:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "02:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "03:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "03:30",
@@ -1241,57 +1241,57 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "04:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "04:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "05:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "05:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "06:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "06:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "07:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "08:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "08:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "09:30",
@@ -1305,8 +1305,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "11:00",
@@ -1321,32 +1321,32 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "12:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "12:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 4,
-              "pct": 5.97
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "14:30",
               "count": 4,
-              "pct": 5.97
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "15:00",
@@ -1355,18 +1355,18 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "16:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 1,
-              "pct": 1.49
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "17:00",
@@ -1381,12 +1381,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "18:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "18:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "19:00",
@@ -1401,12 +1401,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "20:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "20:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "21:00",
@@ -1420,34 +1420,34 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 4,
-              "pct": 5.97
+              "count": 5,
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "22:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "23:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             }
           ]
         }
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 1849,
+          "n": 1850,
           "pct": 25.5
         },
         "Asian": {
-          "n": 1724,
+          "n": 1725,
           "pct": 23.8
         },
         "New_York": {
@@ -1455,15 +1455,15 @@ const EURUSD_DATA = {
           "pct": 19.8
         },
         "London": {
-          "n": 1131,
+          "n": 1132,
           "pct": 15.6
         },
         "Other": {
-          "n": 700,
+          "n": 701,
           "pct": 9.7
         },
         "Asian_London_Overlap": {
-          "n": 399,
+          "n": 400,
           "pct": 5.5
         }
       }
@@ -1471,13 +1471,13 @@ const EURUSD_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7239,
+          "n": 7244,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 4.2,
           "circular_mean_utc": "15:11",
           "circular_median_utc": "14:50",
-          "concentration_R": 0.204,
+          "concentration_R": 0.205,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1492,12 +1492,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "01:00",
               "count": 88,
-              "pct": 1.22
+              "pct": 1.21
             },
             {
               "bucket_start_utc": "01:30",
               "count": 80,
-              "pct": 1.11
+              "pct": 1.1
             },
             {
               "bucket_start_utc": "02:00",
@@ -1547,7 +1547,7 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "06:30",
               "count": 151,
-              "pct": 2.09
+              "pct": 2.08
             },
             {
               "bucket_start_utc": "07:00",
@@ -1582,12 +1582,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "10:00",
               "count": 109,
-              "pct": 1.51
+              "pct": 1.5
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 104,
-              "pct": 1.44
+              "count": 105,
+              "pct": 1.45
             },
             {
               "bucket_start_utc": "11:00",
@@ -1626,13 +1626,13 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 276,
-              "pct": 3.81
+              "count": 277,
+              "pct": 3.82
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 235,
-              "pct": 3.25
+              "count": 236,
+              "pct": 3.26
             },
             {
               "bucket_start_utc": "15:30",
@@ -1646,13 +1646,13 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 149,
-              "pct": 2.06
+              "count": 150,
+              "pct": 2.07
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 165,
-              "pct": 2.28
+              "count": 166,
+              "pct": 2.29
             },
             {
               "bucket_start_utc": "17:30",
@@ -1702,7 +1702,7 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "22:00",
               "count": 248,
-              "pct": 3.43
+              "pct": 3.42
             },
             {
               "bucket_start_utc": "22:30",
@@ -1817,8 +1817,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 19,
-              "pct": 1.46
+              "count": 18,
+              "pct": 1.39
             },
             {
               "bucket_start_utc": "09:00",
@@ -1837,8 +1837,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 17,
-              "pct": 1.31
+              "count": 18,
+              "pct": 1.39
             },
             {
               "bucket_start_utc": "11:00",
@@ -1882,28 +1882,28 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 39,
-              "pct": 3.0
-            },
-            {
-              "bucket_start_utc": "15:30",
-              "count": 42,
-              "pct": 3.24
-            },
-            {
-              "bucket_start_utc": "16:00",
               "count": 40,
               "pct": 3.08
             },
             {
+              "bucket_start_utc": "15:30",
+              "count": 41,
+              "pct": 3.16
+            },
+            {
+              "bucket_start_utc": "16:00",
+              "count": 39,
+              "pct": 3.0
+            },
+            {
               "bucket_start_utc": "16:30",
-              "count": 33,
-              "pct": 2.54
+              "count": 34,
+              "pct": 2.62
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 33,
-              "pct": 2.54
+              "count": 34,
+              "pct": 2.62
             },
             {
               "bucket_start_utc": "17:30",
@@ -1927,8 +1927,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 33,
-              "pct": 2.54
+              "count": 32,
+              "pct": 2.47
             },
             {
               "bucket_start_utc": "20:00",
@@ -1977,9 +1977,9 @@ const EURUSD_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 6.9,
-          "circular_mean_utc": "17:39",
-          "circular_median_utc": "17:05",
-          "concentration_R": 0.296,
+          "circular_mean_utc": "17:33",
+          "circular_median_utc": "16:55",
+          "concentration_R": 0.309,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2013,8 +2013,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "03:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 1,
+              "pct": 0.38
             },
             {
               "bucket_start_utc": "03:30",
@@ -2073,8 +2073,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 3,
-              "pct": 1.15
+              "count": 2,
+              "pct": 0.77
             },
             {
               "bucket_start_utc": "09:30",
@@ -2128,13 +2128,13 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "15:30",
@@ -2153,8 +2153,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "17:30",
@@ -2203,8 +2203,8 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 13,
-              "pct": 5.0
+              "count": 12,
+              "pct": 4.62
             },
             {
               "bucket_start_utc": "22:30",
@@ -2224,18 +2224,18 @@ const EURUSD_DATA = {
           ]
         },
         "3mo": {
-          "n": 67,
-          "mode_bucket_start_utc": "21:00",
-          "mode_bucket_end_utc": "21:30",
-          "mode_bucket_pct_of_days": 9.0,
-          "circular_mean_utc": "16:02",
-          "circular_median_utc": "14:55",
-          "concentration_R": 0.297,
+          "n": 66,
+          "mode_bucket_start_utc": "12:30",
+          "mode_bucket_end_utc": "13:00",
+          "mode_bucket_pct_of_days": 7.6,
+          "circular_mean_utc": "15:44",
+          "circular_median_utc": "14:45",
+          "concentration_R": 0.342,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
-              "count": 1,
-              "pct": 1.49
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "00:30",
@@ -2250,7 +2250,7 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "01:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "02:00",
@@ -2265,17 +2265,17 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "03:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "03:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "04:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "04:30",
@@ -2295,17 +2295,17 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "06:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "06:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "07:30",
@@ -2320,12 +2320,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "08:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "09:30",
@@ -2335,12 +2335,12 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "10:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "11:00",
@@ -2349,43 +2349,43 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "11:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "12:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "12:30",
               "count": 5,
-              "pct": 7.46
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "13:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "13:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "14:00",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 1,
-              "pct": 1.49
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "15:30",
@@ -2394,23 +2394,23 @@ const EURUSD_DATA = {
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 3,
-              "pct": 4.48
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 3,
-              "pct": 4.48
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 2,
-              "pct": 2.99
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "17:30",
-              "count": 2,
-              "pct": 2.99
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "18:00",
@@ -2420,7 +2420,7 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "18:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "19:00",
@@ -2430,37 +2430,37 @@ const EURUSD_DATA = {
             {
               "bucket_start_utc": "19:30",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "20:00",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "20:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 6,
-              "pct": 8.96
+              "count": 5,
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "21:30",
               "count": 3,
-              "pct": 4.48
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "22:00",
               "count": 1,
-              "pct": 1.49
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "22:30",
               "count": 2,
-              "pct": 2.99
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "23:00",
@@ -2477,19 +2477,19 @@ const EURUSD_DATA = {
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 2016,
-          "pct": 27.8
+          "n": 2018,
+          "pct": 27.9
         },
         "Asian": {
           "n": 1543,
           "pct": 21.3
         },
         "New_York": {
-          "n": 1427,
+          "n": 1429,
           "pct": 19.7
         },
         "London": {
-          "n": 1042,
+          "n": 1043,
           "pct": 14.4
         },
         "Other": {
@@ -2503,7 +2503,7 @@ const EURUSD_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 7239,
+      "n_days": 7244,
       "same_session_n": 436,
       "same_session_pct": 6.02,
       "pairs": {
@@ -2522,11 +2522,11 @@ const EURUSD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 645,
-            "pct": 8.91
+            "pct": 8.9
           },
           "New_York": {
             "n": 497,
-            "pct": 6.87
+            "pct": 6.86
           },
           "Other": {
             "n": 62,
@@ -2562,7 +2562,7 @@ const EURUSD_DATA = {
         "London": {
           "Asian": {
             "n": 269,
-            "pct": 3.72
+            "pct": 3.71
           },
           "Asian_London_Overlap": {
             "n": 30,
@@ -2573,8 +2573,8 @@ const EURUSD_DATA = {
             "pct": 0.66
           },
           "London_NY_Overlap": {
-            "n": 285,
-            "pct": 3.94
+            "n": 286,
+            "pct": 3.95
           },
           "New_York": {
             "n": 281,
@@ -2587,16 +2587,16 @@ const EURUSD_DATA = {
         },
         "London_NY_Overlap": {
           "Asian": {
-            "n": 741,
+            "n": 742,
             "pct": 10.24
           },
           "Asian_London_Overlap": {
             "n": 193,
-            "pct": 2.67
+            "pct": 2.66
           },
           "London": {
-            "n": 331,
-            "pct": 4.57
+            "n": 332,
+            "pct": 4.58
           },
           "London_NY_Overlap": {
             "n": 260,
@@ -2614,11 +2614,11 @@ const EURUSD_DATA = {
         "New_York": {
           "Asian": {
             "n": 566,
-            "pct": 7.82
+            "pct": 7.81
           },
           "Asian_London_Overlap": {
-            "n": 122,
-            "pct": 1.69
+            "n": 123,
+            "pct": 1.7
           },
           "London": {
             "n": 289,
@@ -2633,8 +2633,8 @@ const EURUSD_DATA = {
             "pct": 0.62
           },
           "Other": {
-            "n": 187,
-            "pct": 2.58
+            "n": 188,
+            "pct": 2.6
           }
         },
         "Other": {
@@ -2666,7 +2666,7 @@ const EURUSD_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 7239,
+      "n_days": 7244,
       "same_hour_n": 44,
       "same_hour_pct": 0.61,
       "pairs": {
@@ -3704,8 +3704,8 @@ const EURUSD_DATA = {
             "pct": 0.07
           },
           "13": {
-            "n": 14,
-            "pct": 0.19
+            "n": 15,
+            "pct": 0.21
           },
           "14": {
             "n": 17,
@@ -4136,8 +4136,8 @@ const EURUSD_DATA = {
             "pct": 0.62
           },
           "23": {
-            "n": 35,
-            "pct": 0.48
+            "n": 36,
+            "pct": 0.5
           }
         },
         "15": {
@@ -4182,8 +4182,8 @@ const EURUSD_DATA = {
             "pct": 0.3
           },
           "10": {
-            "n": 13,
-            "pct": 0.18
+            "n": 14,
+            "pct": 0.19
           },
           "11": {
             "n": 26,
@@ -4268,8 +4268,8 @@ const EURUSD_DATA = {
             "pct": 0.39
           },
           "7": {
-            "n": 29,
-            "pct": 0.4
+            "n": 30,
+            "pct": 0.41
           },
           "8": {
             "n": 27,
@@ -4426,8 +4426,8 @@ const EURUSD_DATA = {
             "pct": 0.23
           },
           "22": {
-            "n": 21,
-            "pct": 0.29
+            "n": 22,
+            "pct": 0.3
           },
           "23": {
             "n": 21,
@@ -5026,10 +5026,10 @@ const EURUSD_DATA = {
     },
     "nfp_profile": {
       "nfp_fridays": {
-        "n": 330,
-        "mean_range_pips": 114.3,
+        "n": 331,
+        "mean_range_pips": 114.2,
         "median_range_pips": 103.0,
-        "extreme_in_release_window_pct": 42.4
+        "extreme_in_release_window_pct": 42.6
       },
       "other_fridays": {
         "n": 1116,
@@ -5037,20 +5037,20 @@ const EURUSD_DATA = {
         "median_range_pips": 91.0,
         "extreme_in_release_window_pct": 26.2
       },
-      "all_days_mean_range_pips": 101.6,
+      "all_days_mean_range_pips": 101.5,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
     "weekly_high_day": {
       "Friday": 485,
-      "Monday": 480,
+      "Monday": 481,
       "Thursday": 311,
       "Tuesday": 244,
       "Wednesday": 243,
       "Sunday": 2
     },
     "weekly_low_day": {
-      "Friday": 540,
+      "Friday": 541,
       "Monday": 495,
       "Thursday": 272,
       "Tuesday": 235,
@@ -5058,18 +5058,18 @@ const EURUSD_DATA = {
       "Sunday": 1
     },
     "monthly_high_week_of_month": {
-      "1": 132,
+      "1": 133,
       "2": 68,
       "3": 67,
       "4": 84,
       "5": 56
     },
     "monthly_low_week_of_month": {
-      "1": 140,
+      "1": 141,
       "2": 60,
       "3": 58,
-      "4": 88,
-      "5": 61
+      "4": 87,
+      "5": 62
     },
     "yearly_high_month": {
       "1": 11,
@@ -5093,8 +5093,8 @@ const EURUSD_DATA = {
       "8": 2,
       "9": 1,
       "10": 4,
-      "11": 5,
-      "12": 5
+      "11": 4,
+      "12": 6
     },
     "yearly_high_week": {
       "1": 10,
@@ -5142,31 +5142,30 @@ const EURUSD_DATA = {
       "44": 1,
       "46": 2,
       "47": 2,
-      "48": 1,
-      "49": 2,
+      "49": 3,
       "52": 2
     }
   },
   "profiles": {
-    "n_labeled_days": 8741,
+    "n_labeled_days": 8746,
     "n_data_gap_days": 8,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 5004,
-        "pct": 57.25
+        "n": 5008,
+        "pct": 57.26
       },
       "Compression Day": {
-        "n": 1691,
+        "n": 1692,
         "pct": 19.35
       },
       "Volatile Day": {
         "n": 795,
-        "pct": 9.1
+        "pct": 9.09
       },
       "Trend Day (Up)": {
         "n": 387,
-        "pct": 4.43
+        "pct": 4.42
       },
       "Trend Day (Down)": {
         "n": 361,
@@ -5187,14 +5186,14 @@ const EURUSD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
-        "Late_Push": 2537,
+        "Late_Push": 2539,
         "Insufficient_History": 876,
-        "Late_Resolution": 852,
+        "Late_Resolution": 854,
         "Fade_Risk": 526,
         "Early_Resolution": 213
       },
       "Compression Day": {
-        "Late_Push": 597,
+        "Late_Push": 598,
         "Fade_Risk": 339,
         "Late_Resolution": 326,
         "Insufficient_History": 273,
@@ -5250,7 +5249,7 @@ const EURUSD_DATA = {
       },
       "Normal Day": {
         "mean": 97.2,
-        "median": 90.4
+        "median": 90.3
       },
       "Quiet Drift Day (Down)": {
         "mean": 51.6,
@@ -5278,48 +5277,48 @@ const EURUSD_DATA = {
       }
     },
     "nfp": {
-      "n_nfp_days": 394,
+      "n_nfp_days": 395,
       "n_other_fridays": 1347,
       "nfp_profile_distribution": {
         "Normal Day": {
-          "n": 221,
-          "pct": 56.09,
-          "mean_range_pips": 100.3,
-          "median_range_pips": 94.9
+          "n": 222,
+          "pct": 56.2,
+          "mean_range_pips": 100.2,
+          "median_range_pips": 94.4
         },
         "Volatile Day": {
           "n": 45,
-          "pct": 11.42,
+          "pct": 11.39,
           "mean_range_pips": 153.3,
           "median_range_pips": 139.2
         },
         "Compression Day": {
           "n": 42,
-          "pct": 10.66,
+          "pct": 10.63,
           "mean_range_pips": 57.7,
           "median_range_pips": 53.9
         },
         "Trend Day (Up)": {
           "n": 31,
-          "pct": 7.87,
+          "pct": 7.85,
           "mean_range_pips": 194.8,
           "median_range_pips": 190.3
         },
         "Trend Day (Down)": {
           "n": 29,
-          "pct": 7.36,
+          "pct": 7.34,
           "mean_range_pips": 192.0,
           "median_range_pips": 180.0
         },
         "Volatile Reversal Day": {
           "n": 19,
-          "pct": 4.82,
+          "pct": 4.81,
           "mean_range_pips": 159.8,
           "median_range_pips": 147.0
         },
         "Quiet Drift Day (Up)": {
           "n": 4,
-          "pct": 1.02,
+          "pct": 1.01,
           "mean_range_pips": 73.2,
           "median_range_pips": 71.4
         },
@@ -5384,21 +5383,21 @@ const EURUSD_DATA = {
     "asset": "EURUSD"
   },
   "weekly": {
-    "n_labeled_weeks": 1751,
+    "n_labeled_weeks": 1752,
     "n_short_weeks": 0,
     "n_insufficient_history_weeks": 14,
     "profile_distribution": {
       "Normal Week": {
-        "n": 967,
-        "pct": 55.23
+        "n": 968,
+        "pct": 55.25
       },
       "Compression Week": {
         "n": 343,
-        "pct": 19.59
+        "pct": 19.58
       },
       "Volatile Week": {
         "n": 153,
-        "pct": 8.74
+        "pct": 8.73
       },
       "Trend Week (Down)": {
         "n": 85,
@@ -5423,7 +5422,7 @@ const EURUSD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Week": {
-        "Late_Push": 595,
+        "Late_Push": 596,
         "Late_Resolution": 204,
         "Fade_Risk": 135,
         "Early_Resolution": 32,
@@ -5471,7 +5470,7 @@ const EURUSD_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Week": {
-        "Spread": 815,
+        "Spread": 816,
         "Adjacent": 127,
         "Same_Day": 24,
         "Insufficient_History": 1
@@ -5547,7 +5546,7 @@ const EURUSD_DATA = {
       }
     },
     "weekday_pair_distribution": {
-      "n_weeks": 1762,
+      "n_weeks": 1763,
       "same_day_n": 51,
       "same_day_pct": 2.89,
       "pairs": {
@@ -5566,7 +5565,7 @@ const EURUSD_DATA = {
           },
           "Thursday": {
             "n": 145,
-            "pct": 8.23
+            "pct": 8.22
           },
           "Friday": {
             "n": 230,
@@ -5584,11 +5583,11 @@ const EURUSD_DATA = {
           },
           "Wednesday": {
             "n": 23,
-            "pct": 1.31
+            "pct": 1.3
           },
           "Thursday": {
             "n": 69,
-            "pct": 3.92
+            "pct": 3.91
           },
           "Friday": {
             "n": 110,
@@ -5614,7 +5613,7 @@ const EURUSD_DATA = {
           },
           "Friday": {
             "n": 87,
-            "pct": 4.94
+            "pct": 4.93
           }
         },
         "Thursday": {
@@ -5641,8 +5640,8 @@ const EURUSD_DATA = {
         },
         "Friday": {
           "Monday": {
-            "n": 261,
-            "pct": 14.81
+            "n": 262,
+            "pct": 14.86
           },
           "Tuesday": {
             "n": 126,
@@ -5669,7 +5668,7 @@ const EURUSD_DATA = {
   },
   "monthly": {
     "n_labeled_months": 397,
-    "n_short_months": 1,
+    "n_short_months": 2,
     "n_insufficient_history_months": 9,
     "profile_distribution": {
       "Normal Month": {
@@ -5787,7 +5786,7 @@ const EURUSD_DATA = {
         "median": 276.8
       },
       "Normal Month": {
-        "mean": 461.9,
+        "mean": 462.0,
         "median": 436.0
       },
       "Quiet Drift Month (Down)": {
@@ -5888,8 +5887,8 @@ const EURUSD_DATA = {
         },
         "4": {
           "1": {
-            "n": 49,
-            "pct": 12.07
+            "n": 48,
+            "pct": 11.82
           },
           "2": {
             "n": 24,
@@ -5910,8 +5909,8 @@ const EURUSD_DATA = {
         },
         "5": {
           "1": {
-            "n": 37,
-            "pct": 9.11
+            "n": 38,
+            "pct": 9.36
           },
           "2": {
             "n": 12,
@@ -5942,8 +5941,8 @@ const EURUSD_DATA = {
     "n_insufficient_history_years": 7,
     "profile_distribution": {
       "Normal Year": {
-        "n": 13,
-        "pct": 48.15
+        "n": 14,
+        "pct": 51.85
       },
       "Compression Year": {
         "n": 6,
@@ -5957,18 +5956,18 @@ const EURUSD_DATA = {
         "n": 2,
         "pct": 7.41
       },
-      "Quiet Drift Year (Down)": {
-        "n": 2,
-        "pct": 7.41
-      },
       "Trend Year (Up)": {
+        "n": 1,
+        "pct": 3.7
+      },
+      "Quiet Drift Year (Down)": {
         "n": 1,
         "pct": 3.7
       }
     },
     "extreme_timing_by_profile": {
       "Normal Year": {
-        "Late_Push": 11,
+        "Late_Push": 12,
         "Early_Resolution": 1,
         "Fade_Risk": 1
       },
@@ -5985,17 +5984,16 @@ const EURUSD_DATA = {
       "Volatile Year": {
         "Late_Push": 2
       },
-      "Quiet Drift Year (Down)": {
-        "Late_Resolution": 1,
-        "Late_Push": 1
-      },
       "Trend Year (Up)": {
         "Late_Push": 1
+      },
+      "Quiet Drift Year (Down)": {
+        "Late_Resolution": 1
       }
     },
     "extreme_spread_by_profile": {
       "Normal Year": {
-        "Spread": 13
+        "Spread": 14
       },
       "Compression Year": {
         "Spread": 6
@@ -6006,10 +6004,10 @@ const EURUSD_DATA = {
       "Volatile Year": {
         "Spread": 2
       },
-      "Quiet Drift Year (Down)": {
-        "Spread": 2
-      },
       "Trend Year (Up)": {
+        "Spread": 1
+      },
+      "Quiet Drift Year (Down)": {
         "Spread": 1
       }
     },
@@ -6019,12 +6017,12 @@ const EURUSD_DATA = {
         "median": 1155.4
       },
       "Normal Year": {
-        "mean": 1743.2,
-        "median": 1752.5
+        "mean": 1711.0,
+        "median": 1746.8
       },
       "Quiet Drift Year (Down)": {
-        "mean": 1041.6,
-        "median": 1041.6
+        "mean": 881.9,
+        "median": 881.9
       },
       "Trend Year (Up)": {
         "mean": 2314.0,
@@ -6546,8 +6544,8 @@ const EURUSD_DATA = {
         },
         "11": {
           "1": {
-            "n": 3,
-            "pct": 8.82
+            "n": 2,
+            "pct": 5.88
           },
           "2": {
             "n": 1,
@@ -6596,8 +6594,8 @@ const EURUSD_DATA = {
         },
         "12": {
           "1": {
-            "n": 2,
-            "pct": 5.88
+            "n": 3,
+            "pct": 8.82
           },
           "2": {
             "n": 0,
@@ -6653,124 +6651,124 @@ const EURUSD_DATA = {
   "hourly_activity": {
     "hourly": {
       "0": {
-        "mean_range_pips": 15.8,
-        "mean_activity_pips": 61.93,
-        "n_days": 6935
+        "mean_range_pips": 15.79,
+        "mean_activity_pips": 61.91,
+        "n_days": 6940
       },
       "1": {
         "mean_range_pips": 14.4,
-        "mean_activity_pips": 58.49,
-        "n_days": 6842
+        "mean_activity_pips": 58.47,
+        "n_days": 6847
       },
       "2": {
-        "mean_range_pips": 12.63,
-        "mean_activity_pips": 52.87,
-        "n_days": 6712
+        "mean_range_pips": 12.62,
+        "mean_activity_pips": 52.86,
+        "n_days": 6717
       },
       "3": {
-        "mean_range_pips": 12.15,
-        "mean_activity_pips": 50.96,
-        "n_days": 6872
+        "mean_range_pips": 12.14,
+        "mean_activity_pips": 50.94,
+        "n_days": 6877
       },
       "4": {
         "mean_range_pips": 13.36,
-        "mean_activity_pips": 54.57,
-        "n_days": 7048
+        "mean_activity_pips": 54.55,
+        "n_days": 7053
       },
       "5": {
-        "mean_range_pips": 18.33,
-        "mean_activity_pips": 70.76,
-        "n_days": 7171
+        "mean_range_pips": 18.32,
+        "mean_activity_pips": 70.73,
+        "n_days": 7176
       },
       "6": {
-        "mean_range_pips": 23.34,
-        "mean_activity_pips": 87.95,
-        "n_days": 7191
+        "mean_range_pips": 23.33,
+        "mean_activity_pips": 87.92,
+        "n_days": 7196
       },
       "7": {
         "mean_range_pips": 25.26,
-        "mean_activity_pips": 94.82,
-        "n_days": 7193
+        "mean_activity_pips": 94.79,
+        "n_days": 7198
       },
       "8": {
         "mean_range_pips": 23.72,
-        "mean_activity_pips": 91.2,
-        "n_days": 7192
+        "mean_activity_pips": 91.17,
+        "n_days": 7197
       },
       "9": {
-        "mean_range_pips": 21.7,
-        "mean_activity_pips": 85.3,
-        "n_days": 7188
+        "mean_range_pips": 21.69,
+        "mean_activity_pips": 85.27,
+        "n_days": 7193
       },
       "10": {
         "mean_range_pips": 21.06,
-        "mean_activity_pips": 83.19,
-        "n_days": 7191
+        "mean_activity_pips": 83.16,
+        "n_days": 7196
       },
       "11": {
-        "mean_range_pips": 25.45,
-        "mean_activity_pips": 94.27,
-        "n_days": 7202
+        "mean_range_pips": 25.44,
+        "mean_activity_pips": 94.24,
+        "n_days": 7207
       },
       "12": {
-        "mean_range_pips": 29.39,
-        "mean_activity_pips": 107.31,
-        "n_days": 7202
+        "mean_range_pips": 29.38,
+        "mean_activity_pips": 107.26,
+        "n_days": 7207
       },
       "13": {
         "mean_range_pips": 30.68,
-        "mean_activity_pips": 113.59,
-        "n_days": 7204
+        "mean_activity_pips": 113.57,
+        "n_days": 7209
       },
       "14": {
-        "mean_range_pips": 29.47,
-        "mean_activity_pips": 111.37,
-        "n_days": 7205
+        "mean_range_pips": 29.46,
+        "mean_activity_pips": 111.34,
+        "n_days": 7210
       },
       "15": {
         "mean_range_pips": 25.08,
-        "mean_activity_pips": 96.61,
-        "n_days": 7165
+        "mean_activity_pips": 96.6,
+        "n_days": 7170
       },
       "16": {
         "mean_range_pips": 20.72,
-        "mean_activity_pips": 80.41,
-        "n_days": 7107
+        "mean_activity_pips": 80.4,
+        "n_days": 7112
       },
       "17": {
-        "mean_range_pips": 19.24,
-        "mean_activity_pips": 73.55,
-        "n_days": 6986
+        "mean_range_pips": 19.23,
+        "mean_activity_pips": 73.52,
+        "n_days": 6991
       },
       "18": {
-        "mean_range_pips": 17.43,
-        "mean_activity_pips": 67.52,
-        "n_days": 6856
+        "mean_range_pips": 17.42,
+        "mean_activity_pips": 67.5,
+        "n_days": 6861
       },
       "19": {
-        "mean_range_pips": 14.53,
-        "mean_activity_pips": 57.37,
-        "n_days": 6796
+        "mean_range_pips": 14.52,
+        "mean_activity_pips": 57.34,
+        "n_days": 6801
       },
       "20": {
-        "mean_range_pips": 12.39,
-        "mean_activity_pips": 49.43,
-        "n_days": 6009
+        "mean_range_pips": 12.38,
+        "mean_activity_pips": 49.4,
+        "n_days": 6014
       },
       "21": {
-        "mean_range_pips": 11.55,
-        "mean_activity_pips": 45.13,
-        "n_days": 6014
+        "mean_range_pips": 11.54,
+        "mean_activity_pips": 45.11,
+        "n_days": 6019
       },
       "22": {
         "mean_range_pips": 12.65,
-        "mean_activity_pips": 47.81,
-        "n_days": 6630
+        "mean_activity_pips": 47.78,
+        "n_days": 6635
       },
       "23": {
         "mean_range_pips": 14.93,
-        "mean_activity_pips": 56.61,
-        "n_days": 6959
+        "mean_activity_pips": 56.59,
+        "n_days": 6964
       }
     },
     "session_windows": {
@@ -6785,15 +6783,15 @@ const EURUSD_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 15.62,
-        "mean_activity_pips": 61.77
+        "mean_range_pips": 15.61,
+        "mean_activity_pips": 61.75
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
         "mean_range_pips": 25.26,
-        "mean_activity_pips": 94.82
+        "mean_activity_pips": 94.79
       },
       "london_only": {
         "hours": [
@@ -6803,7 +6801,7 @@ const EURUSD_DATA = {
           11
         ],
         "mean_range_pips": 22.98,
-        "mean_activity_pips": 88.49
+        "mean_activity_pips": 88.46
       },
       "london_ny_overlap": {
         "hours": [
@@ -6813,7 +6811,7 @@ const EURUSD_DATA = {
           15
         ],
         "mean_range_pips": 28.65,
-        "mean_activity_pips": 107.22
+        "mean_activity_pips": 107.19
       },
       "ny_only": {
         "hours": [
@@ -6823,54 +6821,54 @@ const EURUSD_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 16.86,
-        "mean_activity_pips": 65.66
+        "mean_range_pips": 16.85,
+        "mean_activity_pips": 65.63
       }
     },
     "asset": "EURUSD"
   },
   "range_forecast": {
     "asset": "EURUSD",
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-04",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 68.4,
+    "adr20": 64.4,
     "forecast": {
       "h1": {
-        "target_date": "2026-11-30",
-        "mean": 59.5,
-        "q10": 35.3,
-        "q90": 93.0,
-        "q10_raw": 34.0,
-        "q90_raw": 87.0
+        "target_date": "2026-12-07",
+        "mean": 58.2,
+        "q10": 34.2,
+        "q90": 92.2,
+        "q10_raw": 32.9,
+        "q90_raw": 86.2
       },
       "h5": {
-        "mean": 60.7
+        "mean": 59.2
       },
       "h20": {
-        "mean": 60.0
+        "mean": 59.3
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.937,
-        "h5": 0.912,
-        "h20": 0.868
+        "h1": 0.938,
+        "h5": 0.908,
+        "h20": 0.88
       },
       "mae": {
         "h1": {
-          "timesfm": 23.1,
-          "adr20": 24.6
+          "timesfm": 23.0,
+          "adr20": 24.5
         },
         "h5": {
-          "timesfm": 14.8,
-          "adr20": 16.2
+          "timesfm": 14.6,
+          "adr20": 16.1
         },
         "h20": {
-          "timesfm": 11.6,
-          "adr20": 13.3
+          "timesfm": 11.5,
+          "adr20": 13.1
         }
       },
       "n": {
@@ -6878,49 +6876,14 @@ const EURUSD_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2024-12-23",
-      "to": "2026-11-26",
+      "from": "2024-12-31",
+      "to": "2026-12-03",
       "band_n": 500,
-      "band_coverage": 0.784,
+      "band_coverage": 0.786,
       "above_q90": 0.116,
-      "below_q10": 0.1
+      "below_q10": 0.098
     },
     "recent": [
-      {
-        "date": "2026-09-07",
-        "actual": 31.1,
-        "mean": 50.5,
-        "q10": 27.8,
-        "q90": 79.3
-      },
-      {
-        "date": "2026-09-08",
-        "actual": 28.0,
-        "mean": 49.4,
-        "q10": 27.6,
-        "q90": 76.8
-      },
-      {
-        "date": "2026-09-09",
-        "actual": 34.0,
-        "mean": 46.2,
-        "q10": 25.9,
-        "q90": 72.3
-      },
-      {
-        "date": "2026-09-10",
-        "actual": 49.6,
-        "mean": 44.4,
-        "q10": 25.2,
-        "q90": 69.1
-      },
-      {
-        "date": "2026-09-11",
-        "actual": 48.1,
-        "mean": 46.1,
-        "q10": 25.9,
-        "q90": 72.2
-      },
       {
         "date": "2026-09-14",
         "actual": 73.4,
@@ -7308,10 +7271,45 @@ const EURUSD_DATA = {
       },
       {
         "date": "2026-11-30",
-        "actual": null,
+        "actual": 77.4,
         "mean": 59.5,
         "q10": 35.3,
         "q90": 93.0
+      },
+      {
+        "date": "2026-12-01",
+        "actual": 73.3,
+        "mean": 64.1,
+        "q10": 38.8,
+        "q90": 99.6
+      },
+      {
+        "date": "2026-12-02",
+        "actual": 41.6,
+        "mean": 65.4,
+        "q10": 40.0,
+        "q90": 101.5
+      },
+      {
+        "date": "2026-12-03",
+        "actual": 36.8,
+        "mean": 60.1,
+        "q10": 35.4,
+        "q90": 94.5
+      },
+      {
+        "date": "2026-12-04",
+        "actual": 70.0,
+        "mean": 56.1,
+        "q10": 32.4,
+        "q90": 89.0
+      },
+      {
+        "date": "2026-12-07",
+        "actual": null,
+        "mean": 58.2,
+        "q10": 34.2,
+        "q90": 92.2
       }
     ]
   }

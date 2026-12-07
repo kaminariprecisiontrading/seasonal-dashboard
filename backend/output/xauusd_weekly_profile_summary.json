@@ -1,31 +1,31 @@
 {
-  "n_labeled_weeks": 1473,
+  "n_labeled_weeks": 1476,
   "n_short_weeks": 0,
   "n_insufficient_history_weeks": 14,
   "profile_distribution": {
     "Normal Week": {
-      "n": 834,
-      "pct": 56.62
+      "n": 836,
+      "pct": 56.64
     },
     "Compression Week": {
       "n": 235,
-      "pct": 15.95
+      "pct": 15.92
     },
     "Volatile Week": {
       "n": 170,
-      "pct": 11.54
+      "pct": 11.52
     },
     "Trend Week (Up)": {
       "n": 83,
-      "pct": 5.63
+      "pct": 5.62
     },
     "Volatile Reversal Week": {
       "n": 70,
-      "pct": 4.75
+      "pct": 4.74
     },
     "Trend Week (Down)": {
-      "n": 48,
-      "pct": 3.26
+      "n": 49,
+      "pct": 3.32
     },
     "Quiet Drift Week (Up)": {
       "n": 22,
@@ -39,8 +39,8 @@
   "extreme_timing_by_profile": {
     "Normal Week": {
       "Late_Push": 522,
-      "Late_Resolution": 160,
-      "Fade_Risk": 105,
+      "Late_Resolution": 161,
+      "Fade_Risk": 106,
       "Early_Resolution": 45,
       "Insufficient_History": 2
     },
@@ -71,7 +71,7 @@
       "Late_Resolution": 6
     },
     "Trend Week (Down)": {
-      "Late_Push": 38,
+      "Late_Push": 39,
       "Late_Resolution": 9,
       "Early_Resolution": 1
     },
@@ -87,7 +87,7 @@
   },
   "extreme_spread_by_profile": {
     "Normal Week": {
-      "Spread": 684,
+      "Spread": 686,
       "Adjacent": 129,
       "Same_Day": 19,
       "Insufficient_History": 2
@@ -115,7 +115,7 @@
       "Same_Day": 5
     },
     "Trend Week (Down)": {
-      "Spread": 44,
+      "Spread": 45,
       "Adjacent": 3,
       "Same_Day": 1
     },
@@ -135,8 +135,8 @@
       "median": 2138.0
     },
     "Normal Week": {
-      "mean": 4171.3,
-      "median": 3497.0
+      "mean": 4219.8,
+      "median": 3520.5
     },
     "Quiet Drift Week (Down)": {
       "mean": 2388.7,
@@ -147,8 +147,8 @@
       "median": 2052.0
     },
     "Trend Week (Down)": {
-      "mean": 6633.1,
-      "median": 5179.0
+      "mean": 7310.5,
+      "median": 5427.0
     },
     "Trend Week (Up)": {
       "mean": 7223.0,
@@ -164,9 +164,9 @@
     }
   },
   "weekday_pair_distribution": {
-    "n_weeks": 1483,
+    "n_weeks": 1486,
     "same_day_n": 48,
-    "same_day_pct": 3.24,
+    "same_day_pct": 3.23,
     "pairs": {
       "Monday": {
         "Monday": {
@@ -175,19 +175,19 @@
         },
         "Tuesday": {
           "n": 33,
-          "pct": 2.23
+          "pct": 2.22
         },
         "Wednesday": {
           "n": 90,
-          "pct": 6.07
+          "pct": 6.06
         },
         "Thursday": {
           "n": 132,
-          "pct": 8.9
+          "pct": 8.88
         },
         "Friday": {
           "n": 195,
-          "pct": 13.15
+          "pct": 13.12
         }
       },
       "Tuesday": {
@@ -205,17 +205,17 @@
         },
         "Thursday": {
           "n": 58,
-          "pct": 3.91
+          "pct": 3.9
         },
         "Friday": {
           "n": 127,
-          "pct": 8.56
+          "pct": 8.55
         }
       },
       "Wednesday": {
         "Monday": {
-          "n": 75,
-          "pct": 5.06
+          "n": 76,
+          "pct": 5.11
         },
         "Tuesday": {
           "n": 27,
@@ -230,14 +230,14 @@
           "pct": 1.48
         },
         "Friday": {
-          "n": 80,
-          "pct": 5.39
+          "n": 81,
+          "pct": 5.45
         }
       },
       "Thursday": {
         "Monday": {
           "n": 107,
-          "pct": 7.22
+          "pct": 7.2
         },
         "Tuesday": {
           "n": 53,
@@ -245,7 +245,7 @@
         },
         "Wednesday": {
           "n": 28,
-          "pct": 1.89
+          "pct": 1.88
         },
         "Thursday": {
           "n": 7,
@@ -258,20 +258,20 @@
       },
       "Friday": {
         "Monday": {
-          "n": 153,
-          "pct": 10.32
+          "n": 154,
+          "pct": 10.36
         },
         "Tuesday": {
           "n": 85,
-          "pct": 5.73
+          "pct": 5.72
         },
         "Wednesday": {
           "n": 54,
-          "pct": 3.64
+          "pct": 3.63
         },
         "Thursday": {
           "n": 29,
-          "pct": 1.96
+          "pct": 1.95
         },
         "Friday": {
           "n": 11,

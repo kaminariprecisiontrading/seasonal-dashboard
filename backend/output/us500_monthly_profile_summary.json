@@ -1,6 +1,6 @@
 {
   "n_labeled_months": 186,
-  "n_short_months": 0,
+  "n_short_months": 1,
   "n_insufficient_history_months": 9,
   "profile_distribution": {
     "Normal Month": {
@@ -56,9 +56,9 @@
       "Early_Resolution": 1
     },
     "Volatile Reversal Month": {
-      "Late_Push": 9,
-      "Early_Resolution": 3,
-      "Fade_Risk": 3
+      "Late_Push": 8,
+      "Fade_Risk": 4,
+      "Early_Resolution": 3
     },
     "Trend Month (Up)": {
       "Late_Push": 9,

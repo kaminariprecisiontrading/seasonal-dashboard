@@ -1,31 +1,31 @@
 {
-  "n_labeled_weeks": 458,
+  "n_labeled_weeks": 459,
   "n_short_weeks": 0,
   "n_insufficient_history_weeks": 14,
   "profile_distribution": {
     "Normal Week": {
       "n": 241,
-      "pct": 52.62
+      "pct": 52.51
     },
     "Compression Week": {
       "n": 89,
-      "pct": 19.43
+      "pct": 19.39
     },
     "Volatile Week": {
-      "n": 46,
-      "pct": 10.04
+      "n": 47,
+      "pct": 10.24
     },
     "Trend Week (Up)": {
       "n": 32,
-      "pct": 6.99
+      "pct": 6.97
     },
     "Volatile Reversal Week": {
       "n": 21,
-      "pct": 4.59
+      "pct": 4.58
     },
     "Quiet Drift Week (Up)": {
       "n": 12,
-      "pct": 2.62
+      "pct": 2.61
     },
     "Trend Week (Down)": {
       "n": 11,
@@ -53,7 +53,7 @@
     },
     "Volatile Week": {
       "Late_Push": 24,
-      "Insufficient_History": 10,
+      "Insufficient_History": 11,
       "Late_Resolution": 5,
       "Fade_Risk": 5,
       "Early_Resolution": 2
@@ -105,7 +105,7 @@
     },
     "Volatile Week": {
       "Spread": 28,
-      "Insufficient_History": 10,
+      "Insufficient_History": 11,
       "Adjacent": 7,
       "Same_Day": 1
     },
@@ -165,8 +165,8 @@
       "median": 795994.0
     },
     "Volatile Week": {
-      "mean": 791137.5,
-      "median": 747529.5
+      "mean": 818244.7,
+      "median": 767650.0
     }
   },
   "weekday_pair_distribution": {

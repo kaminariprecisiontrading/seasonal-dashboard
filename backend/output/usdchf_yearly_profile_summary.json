@@ -4,12 +4,12 @@
   "n_insufficient_history_years": 7,
   "profile_distribution": {
     "Normal Year": {
-      "n": 8,
-      "pct": 42.11
+      "n": 9,
+      "pct": 47.37
     },
     "Compression Year": {
-      "n": 8,
-      "pct": 42.11
+      "n": 7,
+      "pct": 36.84
     },
     "Volatile Reversal Year": {
       "n": 1,
@@ -26,11 +26,11 @@
   },
   "extreme_timing_by_profile": {
     "Normal Year": {
-      "Late_Push": 7,
+      "Late_Push": 8,
       "Fade_Risk": 1
     },
     "Compression Year": {
-      "Late_Push": 5,
+      "Late_Push": 4,
       "Fade_Risk": 2,
       "Early_Resolution": 1
     },
@@ -46,10 +46,10 @@
   },
   "extreme_spread_by_profile": {
     "Normal Year": {
-      "Spread": 8
+      "Spread": 9
     },
     "Compression Year": {
-      "Spread": 8
+      "Spread": 7
     },
     "Volatile Reversal Year": {
       "Spread": 1
@@ -63,12 +63,12 @@
   },
   "avg_range_pips_by_profile": {
     "Compression Year": {
-      "mean": 905.2,
-      "median": 907.1
+      "mean": 914.2,
+      "median": 914.4
     },
     "Normal Year": {
-      "mean": 1562.2,
-      "median": 1306.0
+      "mean": 1493.5,
+      "median": 1240.0
     },
     "Quiet Drift Year (Down)": {
       "mean": 590.4,
@@ -130,12 +130,12 @@
           "pct": 3.85
         },
         "11": {
-          "n": 3,
-          "pct": 11.54
+          "n": 2,
+          "pct": 7.69
         },
         "12": {
-          "n": 0,
-          "pct": 0.0
+          "n": 1,
+          "pct": 3.85
         }
       },
       "2": {

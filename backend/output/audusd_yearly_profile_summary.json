@@ -11,11 +11,15 @@
       "n": 3,
       "pct": 11.54
     },
-    "Compression Year": {
-      "n": 3,
-      "pct": 11.54
-    },
     "Volatile Year": {
+      "n": 2,
+      "pct": 7.69
+    },
+    "Compression Year": {
+      "n": 2,
+      "pct": 7.69
+    },
+    "Quiet Drift Year (Down)": {
       "n": 2,
       "pct": 7.69
     },
@@ -24,10 +28,6 @@
       "pct": 3.85
     },
     "Trend Year (Down)": {
-      "n": 1,
-      "pct": 3.85
-    },
-    "Quiet Drift Year (Down)": {
       "n": 1,
       "pct": 3.85
     }
@@ -41,11 +41,14 @@
     "Trend Year (Up)": {
       "Late_Push": 3
     },
-    "Compression Year": {
-      "Fade_Risk": 2,
-      "Early_Resolution": 1
-    },
     "Volatile Year": {
+      "Late_Resolution": 1,
+      "Late_Push": 1
+    },
+    "Compression Year": {
+      "Fade_Risk": 2
+    },
+    "Quiet Drift Year (Down)": {
       "Late_Resolution": 1,
       "Late_Push": 1
     },
@@ -54,9 +57,6 @@
     },
     "Trend Year (Down)": {
       "Late_Push": 1
-    },
-    "Quiet Drift Year (Down)": {
-      "Late_Resolution": 1
     }
   },
   "extreme_spread_by_profile": {
@@ -66,10 +66,13 @@
     "Trend Year (Up)": {
       "Spread": 3
     },
-    "Compression Year": {
-      "Spread": 3
-    },
     "Volatile Year": {
+      "Spread": 2
+    },
+    "Compression Year": {
+      "Spread": 2
+    },
+    "Quiet Drift Year (Down)": {
       "Spread": 2
     },
     "Volatile Reversal Year": {
@@ -77,23 +80,20 @@
     },
     "Trend Year (Down)": {
       "Spread": 1
-    },
-    "Quiet Drift Year (Down)": {
-      "Spread": 1
     }
   },
   "avg_range_pips_by_profile": {
     "Compression Year": {
-      "mean": 708.7,
-      "median": 624.0
+      "mean": 755.8,
+      "median": 755.8
     },
     "Normal Year": {
       "mean": 1118.5,
       "median": 1014.2
     },
     "Quiet Drift Year (Down)": {
-      "mean": 763.3,
-      "median": 763.3
+      "mean": 743.4,
+      "median": 743.4
     },
     "Trend Year (Down)": {
       "mean": 1775.2,
@@ -135,8 +135,8 @@
           "pct": 3.03
         },
         "5": {
-          "n": 2,
-          "pct": 6.06
+          "n": 1,
+          "pct": 3.03
         },
         "6": {
           "n": 1,
@@ -685,8 +685,8 @@
           "pct": 0.0
         },
         "5": {
-          "n": 0,
-          "pct": 0.0
+          "n": 1,
+          "pct": 3.03
         },
         "6": {
           "n": 0,

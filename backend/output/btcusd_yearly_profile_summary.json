@@ -4,38 +4,25 @@
   "n_insufficient_history_years": 7,
   "profile_distribution": {
     "Volatile Year": {
-      "n": 1,
-      "pct": 50.0
-    },
-    "Normal Year": {
-      "n": 1,
-      "pct": 50.0
+      "n": 2,
+      "pct": 100.0
     }
   },
   "extreme_timing_by_profile": {
     "Volatile Year": {
-      "Fade_Risk": 1
-    },
-    "Normal Year": {
+      "Fade_Risk": 1,
       "Late_Push": 1
     }
   },
   "extreme_spread_by_profile": {
     "Volatile Year": {
-      "Spread": 1
-    },
-    "Normal Year": {
-      "Spread": 1
+      "Spread": 2
     }
   },
   "avg_range_pips_by_profile": {
-    "Normal Year": {
-      "mean": 4277526.0,
-      "median": 4277526.0
-    },
     "Volatile Year": {
-      "mean": 5173176.0,
-      "median": 5173176.0
+      "mean": 5440767.0,
+      "median": 5440767.0
     }
   },
   "month_pair_distribution": {
@@ -545,8 +532,8 @@
       },
       "11": {
         "1": {
-          "n": 1,
-          "pct": 11.11
+          "n": 0,
+          "pct": 0.0
         },
         "2": {
           "n": 0,
@@ -595,8 +582,8 @@
       },
       "12": {
         "1": {
-          "n": 1,
-          "pct": 11.11
+          "n": 2,
+          "pct": 22.22
         },
         "2": {
           "n": 0,

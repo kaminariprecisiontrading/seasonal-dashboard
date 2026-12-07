@@ -575,3 +575,4 @@ week_start,is_short_week,week_end,open,high,low,close,range_pips,high_weekday,lo
 2026-11-09,False,2026-11-13,100.57,101.2,91.76,98.17,944.0,Monday,Tuesday,0.6790254237288134,0.3580508474576267,Up,61.53846153846154,28.846153846153843,Normal,Mixed,Monday,Tuesday,Early_Resolution,Adjacent,5,Normal Week
 2026-11-16,False,2026-11-20,96.77,98.31,90.92,93.42,739.0,Monday,Friday,0.3382949932341001,0.32341001353179977,Down,42.30769230769231,28.846153846153843,Normal,Mixed,Friday,Monday,Late_Push,Spread,5,Normal Week
 2026-11-23,False,2026-11-27,92.13,95.76,88.26,92.69,750.0,Friday,Tuesday,0.5906666666666657,0.18133333333333135,Up,44.230769230769226,19.230769230769234,Normal,Balanced,Friday,Tuesday,Late_Push,Spread,5,Normal Week
+2026-11-30,False,2026-12-04,92.82,98.7,92.0,93.44,670.0,Wednesday,Friday,0.21492537313432794,0.5701492537313442,Down,36.53846153846153,48.07692307692308,Normal,Mixed,Friday,Wednesday,Late_Resolution,Spread,5,Normal Week
