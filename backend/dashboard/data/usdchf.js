@@ -4,22 +4,22 @@ const USDCHF_DATA = {
   "stats": {
     "asset": "USDCHF",
     "unit": "pips",
-    "as_of": "2026-12-04",
-    "n_days": 6718,
-    "n_weeks": 1349,
+    "as_of": "2026-12-17",
+    "n_days": 6727,
+    "n_weeks": 1351,
     "n_months": 312,
     "n_years": 26,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 6718,
+          "n": 6727,
           "mean": 97.5,
           "median": 82.0,
-          "std": 63.3,
+          "std": 63.2,
           "min": 12.2,
           "max": 2030.8,
           "mode_binned": {
-            "bin_low": 52.6,
+            "bin_low": 52.5,
             "bin_high": 61.4,
             "count": 619,
             "pct_of_n": 9.2
@@ -30,30 +30,30 @@ const USDCHF_DATA = {
             "pct_of_n": 0.5,
             "n_values_tied": 1
           },
-          "p05": 35.0,
+          "p05": 34.9,
           "p10": 41.2,
           "p20": 51.2,
           "p25": 56.2,
           "p50": 82.0,
           "p75": 123.0,
-          "p80": 135.3,
+          "p80": 135.2,
           "p90": 171.0,
-          "p95": 211.2,
+          "p95": 211.1,
           "compression_threshold_pips": 51.2,
-          "expansion_threshold_pips": 135.3
+          "expansion_threshold_pips": 135.2
         },
         "5y": {
           "n": 1298,
-          "mean": 68.6,
+          "mean": 68.7,
           "median": 61.3,
-          "std": 34.0,
+          "std": 34.1,
           "min": 17.8,
           "max": 359.7,
           "mode_binned": {
-            "bin_low": 56.2,
-            "bin_high": 60.9,
-            "count": 112,
-            "pct_of_n": 8.6
+            "bin_low": 42.0,
+            "bin_high": 46.7,
+            "count": 109,
+            "pct_of_n": 8.4
           },
           "mode_raw": {
             "value": 52.5,
@@ -62,60 +62,60 @@ const USDCHF_DATA = {
             "n_values_tied": 3
           },
           "p05": 32.5,
-          "p10": 36.4,
-          "p20": 43.0,
-          "p25": 46.0,
+          "p10": 36.3,
+          "p20": 42.8,
+          "p25": 45.9,
           "p50": 61.3,
-          "p75": 82.0,
-          "p80": 89.2,
-          "p90": 107.8,
-          "p95": 127.1,
-          "compression_threshold_pips": 43.0,
-          "expansion_threshold_pips": 89.2
+          "p75": 82.6,
+          "p80": 89.3,
+          "p90": 108.1,
+          "p95": 127.4,
+          "compression_threshold_pips": 42.8,
+          "expansion_threshold_pips": 89.3
         },
         "1y": {
           "n": 260,
-          "mean": 58.3,
-          "median": 52.7,
-          "std": 24.4,
+          "mean": 59.3,
+          "median": 53.1,
+          "std": 25.2,
           "min": 23.3,
           "max": 179.6,
           "mode_binned": {
-            "bin_low": 39.0,
-            "bin_high": 42.6,
-            "count": 23,
-            "pct_of_n": 8.8
+            "bin_low": 39.1,
+            "bin_high": 42.7,
+            "count": 24,
+            "pct_of_n": 9.2
           },
           "mode_raw": {
-            "value": 36.4,
+            "value": 39.9,
             "count": 3,
             "pct_of_n": 1.2,
-            "n_values_tied": 4
+            "n_values_tied": 3
           },
-          "p05": 31.8,
-          "p10": 34.5,
-          "p20": 38.1,
-          "p25": 40.1,
-          "p50": 52.7,
-          "p75": 70.2,
-          "p80": 75.0,
-          "p90": 91.8,
-          "p95": 104.0,
-          "compression_threshold_pips": 38.1,
-          "expansion_threshold_pips": 75.0
+          "p05": 31.9,
+          "p10": 34.6,
+          "p20": 38.9,
+          "p25": 40.7,
+          "p50": 53.1,
+          "p75": 71.0,
+          "p80": 76.8,
+          "p90": 94.0,
+          "p95": 104.3,
+          "compression_threshold_pips": 38.9,
+          "expansion_threshold_pips": 76.8
         },
         "3mo": {
           "n": 66,
-          "mean": 57.5,
-          "median": 54.3,
-          "std": 20.1,
+          "mean": 60.7,
+          "median": 56.5,
+          "std": 23.6,
           "min": 23.3,
-          "max": 99.4,
+          "max": 153.4,
           "mode_binned": {
-            "bin_low": 38.9,
-            "bin_high": 42.2,
-            "count": 9,
-            "pct_of_n": 13.6
+            "bin_low": 36.3,
+            "bin_high": 39.7,
+            "count": 6,
+            "pct_of_n": 9.1
           },
           "mode_raw": {
             "value": 23.3,
@@ -123,26 +123,26 @@ const USDCHF_DATA = {
             "pct_of_n": 1.5,
             "n_values_tied": 66
           },
-          "p05": 29.2,
-          "p10": 34.7,
+          "p05": 29.4,
+          "p10": 35.5,
           "p20": 39.9,
-          "p25": 40.9,
-          "p50": 54.3,
-          "p75": 71.3,
-          "p80": 77.5,
-          "p90": 86.3,
-          "p95": 94.3,
+          "p25": 41.1,
+          "p50": 56.5,
+          "p75": 76.7,
+          "p80": 81.8,
+          "p90": 89.2,
+          "p95": 98.0,
           "compression_threshold_pips": 39.9,
-          "expansion_threshold_pips": 77.5
+          "expansion_threshold_pips": 81.8
         }
       },
       "latest_adr": {
-        "ADR_5": 71.3,
-        "ADR_14": 63.3,
-        "ADR_20": 63.8,
+        "ADR_5": 78.2,
+        "ADR_14": 75.3,
+        "ADR_20": 73.4,
         "fixed_multiple_thresholds": {
-          "compression_pips": 44.7,
-          "expansion_pips": 82.9,
+          "compression_pips": 51.4,
+          "expansion_pips": 95.4,
           "based_on": "ADR_20"
         }
       }
@@ -150,14 +150,14 @@ const USDCHF_DATA = {
     "weekly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 1349,
-          "mean": 218.3,
-          "median": 192.2,
-          "std": 128.0,
+          "n": 1351,
+          "mean": 218.2,
+          "median": 192.1,
+          "std": 127.9,
           "min": 50.9,
           "max": 2050.1,
           "mode_binned": {
-            "bin_low": 103.0,
+            "bin_low": 103.1,
             "bin_high": 121.0,
             "count": 120,
             "pct_of_n": 8.9
@@ -168,42 +168,42 @@ const USDCHF_DATA = {
             "pct_of_n": 0.6,
             "n_values_tied": 1
           },
-          "p05": 85.1,
-          "p10": 99.3,
+          "p05": 85.2,
+          "p10": 99.4,
           "p20": 120.1,
-          "p25": 130.5,
-          "p50": 192.2,
-          "p75": 274.7,
+          "p25": 130.7,
+          "p50": 192.1,
+          "p75": 274.4,
           "p80": 297.0,
           "p90": 368.0,
-          "p95": 443.6,
+          "p95": 443.3,
           "compression_threshold_pips": 120.1,
           "expansion_threshold_pips": 297.0
         },
         "5y": {
           "n": 261,
-          "mean": 152.8,
-          "median": 138.9,
-          "std": 70.2,
+          "mean": 153.1,
+          "median": 139.9,
+          "std": 70.1,
           "min": 50.9,
           "max": 587.2,
           "mode_binned": {
             "bin_low": 103.5,
             "bin_high": 112.9,
-            "count": 26,
-            "pct_of_n": 10.0
+            "count": 25,
+            "pct_of_n": 9.6
           },
           "mode_raw": {
             "value": 83.5,
             "count": 2,
             "pct_of_n": 0.8,
-            "n_values_tied": 19
+            "n_values_tied": 20
           },
           "p05": 75.1,
           "p10": 85.0,
           "p20": 103.8,
           "p25": 108.5,
-          "p50": 138.9,
+          "p50": 139.9,
           "p75": 186.0,
           "p80": 194.0,
           "p90": 227.1,
@@ -213,14 +213,14 @@ const USDCHF_DATA = {
         },
         "1y": {
           "n": 53,
-          "mean": 125.7,
-          "median": 114.7,
-          "std": 43.8,
+          "mean": 127.3,
+          "median": 116.0,
+          "std": 43.0,
           "min": 61.5,
           "max": 233.9,
           "mode_binned": {
-            "bin_low": 109.9,
-            "bin_high": 116.3,
+            "bin_low": 98.2,
+            "bin_high": 104.6,
             "count": 6,
             "pct_of_n": 11.3
           },
@@ -230,23 +230,23 @@ const USDCHF_DATA = {
             "pct_of_n": 1.9,
             "n_values_tied": 53
           },
-          "p05": 71.1,
-          "p10": 73.7,
-          "p20": 85.2,
-          "p25": 86.8,
-          "p50": 114.7,
+          "p05": 72.6,
+          "p10": 75.2,
+          "p20": 85.9,
+          "p25": 96.6,
+          "p50": 116.0,
           "p75": 159.1,
           "p80": 166.9,
           "p90": 182.8,
           "p95": 200.4,
-          "compression_threshold_pips": 85.2,
+          "compression_threshold_pips": 85.9,
           "expansion_threshold_pips": 166.9
         },
         "3mo": {
           "n": 14,
-          "mean": 129.3,
-          "median": 117.0,
-          "std": 46.0,
+          "mean": 136.7,
+          "median": 137.9,
+          "std": 45.4,
           "min": 72.7,
           "max": 222.6,
           "mode_binned": {
@@ -263,15 +263,15 @@ const USDCHF_DATA = {
           },
           "p05": 73.7,
           "p10": 75.6,
-          "p20": 93.3,
-          "p25": 103.4,
-          "p50": 117.0,
-          "p75": 155.4,
-          "p80": 164.2,
+          "p20": 97.9,
+          "p25": 111.7,
+          "p50": 137.9,
+          "p75": 159.8,
+          "p80": 167.6,
           "p90": 189.8,
           "p95": 204.8,
-          "compression_threshold_pips": 93.3,
-          "expansion_threshold_pips": 164.2
+          "compression_threshold_pips": 97.9,
+          "expansion_threshold_pips": 167.6
         }
       }
     },
@@ -279,14 +279,14 @@ const USDCHF_DATA = {
       "windowed_distribution": {
         "full": {
           "n": 312,
-          "mean": 454.5,
+          "mean": 455.1,
           "median": 391.5,
-          "std": 255.4,
+          "std": 254.9,
           "min": 147.1,
           "max": 2050.1,
           "mode_binned": {
-            "bin_low": 318.2,
-            "bin_high": 350.7,
+            "bin_low": 221.4,
+            "bin_high": 253.9,
             "count": 27,
             "pct_of_n": 8.7
           },
@@ -296,30 +296,30 @@ const USDCHF_DATA = {
             "pct_of_n": 0.6,
             "n_values_tied": 15
           },
-          "p05": 188.1,
-          "p10": 212.0,
-          "p20": 251.9,
-          "p25": 279.7,
+          "p05": 188.9,
+          "p10": 214.4,
+          "p20": 253.2,
+          "p25": 280.8,
           "p50": 391.5,
           "p75": 554.9,
           "p80": 618.8,
           "p90": 760.5,
           "p95": 838.6,
-          "compression_threshold_pips": 251.9,
+          "compression_threshold_pips": 253.2,
           "expansion_threshold_pips": 618.8
         },
         "5y": {
           "n": 61,
-          "mean": 323.9,
-          "median": 310.3,
-          "std": 133.8,
+          "mean": 327.2,
+          "median": 316.6,
+          "std": 132.2,
           "min": 147.1,
           "max": 809.2,
           "mode_binned": {
-            "bin_low": 338.8,
-            "bin_high": 357.0,
-            "count": 7,
-            "pct_of_n": 11.5
+            "bin_low": 185.8,
+            "bin_high": 203.4,
+            "count": 8,
+            "pct_of_n": 13.1
           },
           "mode_raw": {
             "value": 278.4,
@@ -327,28 +327,28 @@ const USDCHF_DATA = {
             "pct_of_n": 3.3,
             "n_values_tied": 1
           },
-          "p05": 175.3,
-          "p10": 188.3,
-          "p20": 207.1,
-          "p25": 235.5,
-          "p50": 310.3,
+          "p05": 185.8,
+          "p10": 192.3,
+          "p20": 208.8,
+          "p25": 236.0,
+          "p50": 316.6,
           "p75": 369.6,
           "p80": 384.3,
           "p90": 486.4,
           "p95": 538.7,
-          "compression_threshold_pips": 207.1,
+          "compression_threshold_pips": 208.8,
           "expansion_threshold_pips": 384.3
         },
         "1y": {
           "n": 13,
-          "mean": 258.9,
-          "median": 235.5,
-          "std": 89.6,
+          "mean": 274.1,
+          "median": 251.6,
+          "std": 88.4,
           "min": 149.6,
           "max": 439.3,
           "mode_binned": {
-            "bin_low": 193.2,
-            "bin_high": 205.4,
+            "bin_low": 195.4,
+            "bin_high": 206.8,
             "count": 3,
             "pct_of_n": 23.1
           },
@@ -358,64 +358,64 @@ const USDCHF_DATA = {
             "pct_of_n": 7.7,
             "n_values_tied": 13
           },
-          "p05": 156.9,
-          "p10": 167.1,
-          "p20": 191.7,
-          "p25": 196.9,
-          "p50": 235.5,
-          "p75": 316.6,
-          "p80": 333.1,
-          "p90": 366.7,
+          "p05": 172.8,
+          "p10": 190.0,
+          "p20": 197.0,
+          "p25": 197.2,
+          "p50": 251.6,
+          "p75": 344.1,
+          "p80": 353.2,
+          "p90": 369.7,
           "p95": 399.1,
-          "compression_threshold_pips": 191.7,
-          "expansion_threshold_pips": 333.1
+          "compression_threshold_pips": 197.0,
+          "expansion_threshold_pips": 353.2
         },
         "3mo": {
           "n": 4,
-          "mean": 247.8,
-          "median": 256.4,
-          "std": 77.3,
-          "min": 161.8,
-          "max": 316.6,
+          "mean": 297.2,
+          "median": 313.1,
+          "std": 66.3,
+          "min": 203.4,
+          "max": 359.2,
           "mode_binned": {
-            "bin_low": 197.5,
-            "bin_high": 204.9,
+            "bin_low": 306.1,
+            "bin_high": 312.8,
             "count": 1,
             "pct_of_n": 25.0
           },
           "mode_raw": {
-            "value": 161.8,
+            "value": 203.4,
             "count": 1,
             "pct_of_n": 25.0,
             "n_values_tied": 4
           },
-          "p05": 168.0,
-          "p10": 174.3,
-          "p20": 186.8,
-          "p25": 193.0,
-          "p50": 256.4,
-          "p75": 311.3,
-          "p80": 312.3,
-          "p90": 314.5,
-          "p95": 315.5,
-          "compression_threshold_pips": 186.8,
-          "expansion_threshold_pips": 312.3
+          "p05": 219.3,
+          "p10": 235.2,
+          "p20": 267.1,
+          "p25": 283.0,
+          "p50": 313.1,
+          "p75": 327.2,
+          "p80": 333.6,
+          "p90": 346.4,
+          "p95": 352.8,
+          "compression_threshold_pips": 267.1,
+          "expansion_threshold_pips": 333.6
         }
       }
     },
     "yearly_range": {
       "distribution": {
         "n": 26,
-        "mean": 1563.9,
+        "mean": 1571.5,
         "median": 1301.5,
-        "std": 747.2,
+        "std": 741.6,
         "min": 590.4,
         "max": 3426.0,
         "mode_binned": {
           "bin_low": 846.4,
           "bin_high": 943.9,
-          "count": 5,
-          "pct_of_n": 19.2
+          "count": 4,
+          "pct_of_n": 15.4
         },
         "mode_raw": {
           "value": 590.4,
@@ -426,7 +426,7 @@ const USDCHF_DATA = {
         "p05": 748.8,
         "p10": 874.9,
         "p20": 940.5,
-        "p25": 967.1,
+        "p25": 1039.4,
         "p50": 1301.5,
         "p75": 2027.3,
         "p80": 2139.1,
@@ -437,12 +437,12 @@ const USDCHF_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 6718,
+          "n": 6727,
           "mode_bucket_start_utc": "12:30",
           "mode_bucket_end_utc": "13:00",
           "mode_bucket_pct_of_days": 4.4,
-          "circular_mean_utc": "14:15",
-          "circular_median_utc": "14:20",
+          "circular_mean_utc": "14:16",
+          "circular_median_utc": "14:25",
           "concentration_R": 0.209,
           "histogram": [
             {
@@ -453,7 +453,7 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "00:30",
               "count": 130,
-              "pct": 1.94
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "01:00",
@@ -518,12 +518,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "07:00",
               "count": 231,
-              "pct": 3.44
+              "pct": 3.43
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 165,
-              "pct": 2.46
+              "count": 167,
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "08:00",
@@ -533,12 +533,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "08:30",
               "count": 130,
-              "pct": 1.94
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "09:00",
               "count": 126,
-              "pct": 1.88
+              "pct": 1.87
             },
             {
               "bucket_start_utc": "09:30",
@@ -548,7 +548,7 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "10:00",
               "count": 126,
-              "pct": 1.88
+              "pct": 1.87
             },
             {
               "bucket_start_utc": "10:30",
@@ -563,17 +563,17 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "11:30",
               "count": 192,
-              "pct": 2.86
+              "pct": 2.85
             },
             {
               "bucket_start_utc": "12:00",
               "count": 194,
-              "pct": 2.89
+              "pct": 2.88
             },
             {
               "bucket_start_utc": "12:30",
               "count": 298,
-              "pct": 4.44
+              "pct": 4.43
             },
             {
               "bucket_start_utc": "13:00",
@@ -583,17 +583,17 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "13:30",
               "count": 235,
-              "pct": 3.5
+              "pct": 3.49
             },
             {
               "bucket_start_utc": "14:00",
               "count": 245,
-              "pct": 3.65
+              "pct": 3.64
             },
             {
               "bucket_start_utc": "14:30",
               "count": 255,
-              "pct": 3.8
+              "pct": 3.79
             },
             {
               "bucket_start_utc": "15:00",
@@ -602,13 +602,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 207,
-              "pct": 3.08
+              "count": 210,
+              "pct": 3.12
             },
             {
               "bucket_start_utc": "16:00",
               "count": 153,
-              "pct": 2.28
+              "pct": 2.27
             },
             {
               "bucket_start_utc": "16:30",
@@ -623,12 +623,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "17:30",
               "count": 130,
-              "pct": 1.94
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 128,
-              "pct": 1.91
+              "count": 129,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "18:30",
@@ -637,8 +637,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 116,
-              "pct": 1.73
+              "count": 117,
+              "pct": 1.74
             },
             {
               "bucket_start_utc": "19:30",
@@ -657,8 +657,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 167,
-              "pct": 2.49
+              "count": 168,
+              "pct": 2.5
             },
             {
               "bucket_start_utc": "21:30",
@@ -677,8 +677,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 133,
-              "pct": 1.98
+              "count": 134,
+              "pct": 1.99
             },
             {
               "bucket_start_utc": "23:30",
@@ -692,8 +692,8 @@ const USDCHF_DATA = {
           "mode_bucket_start_utc": "12:30",
           "mode_bucket_end_utc": "13:00",
           "mode_bucket_pct_of_days": 4.5,
-          "circular_mean_utc": "15:18",
-          "circular_median_utc": "15:05",
+          "circular_mean_utc": "15:20",
+          "circular_median_utc": "15:10",
           "concentration_R": 0.227,
           "histogram": [
             {
@@ -748,8 +748,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "05:00",
-              "count": 16,
-              "pct": 1.23
+              "count": 15,
+              "pct": 1.16
             },
             {
               "bucket_start_utc": "05:30",
@@ -773,8 +773,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 34,
-              "pct": 2.62
+              "count": 36,
+              "pct": 2.77
             },
             {
               "bucket_start_utc": "08:00",
@@ -783,8 +783,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 32,
-              "pct": 2.47
+              "count": 31,
+              "pct": 2.39
             },
             {
               "bucket_start_utc": "09:00",
@@ -793,8 +793,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "09:30",
-              "count": 21,
-              "pct": 1.62
+              "count": 20,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "10:00",
@@ -828,13 +828,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 33,
-              "pct": 2.54
+              "count": 32,
+              "pct": 2.47
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 50,
-              "pct": 3.85
+              "count": 49,
+              "pct": 3.78
             },
             {
               "bucket_start_utc": "14:00",
@@ -853,13 +853,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 49,
-              "pct": 3.78
+              "count": 52,
+              "pct": 4.01
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 34,
-              "pct": 2.62
+              "count": 33,
+              "pct": 2.54
             },
             {
               "bucket_start_utc": "16:30",
@@ -903,13 +903,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 45,
-              "pct": 3.47
+              "count": 44,
+              "pct": 3.39
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 30,
-              "pct": 2.31
+              "count": 31,
+              "pct": 2.39
             },
             {
               "bucket_start_utc": "21:30",
@@ -928,8 +928,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 20,
-              "pct": 1.54
+              "count": 21,
+              "pct": 1.62
             },
             {
               "bucket_start_utc": "23:30",
@@ -940,12 +940,12 @@ const USDCHF_DATA = {
         },
         "1y": {
           "n": 260,
-          "mode_bucket_start_utc": "15:00",
-          "mode_bucket_end_utc": "15:30",
+          "mode_bucket_start_utc": "15:30",
+          "mode_bucket_end_utc": "16:00",
           "mode_bucket_pct_of_days": 5.8,
-          "circular_mean_utc": "16:51",
+          "circular_mean_utc": "16:59",
           "circular_median_utc": "16:00",
-          "concentration_R": 0.255,
+          "concentration_R": 0.261,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -964,8 +964,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "02:00",
@@ -1024,8 +1024,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "08:00",
@@ -1034,13 +1034,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "09:30",
@@ -1099,23 +1099,23 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
+              "count": 14,
+              "pct": 5.38
+            },
+            {
+              "bucket_start_utc": "15:30",
               "count": 15,
               "pct": 5.77
             },
             {
-              "bucket_start_utc": "15:30",
-              "count": 13,
-              "pct": 5.0
-            },
-            {
               "bucket_start_utc": "16:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "17:00",
@@ -1129,8 +1129,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "18:30",
@@ -1139,8 +1139,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "19:30",
@@ -1154,13 +1154,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 12,
-              "pct": 4.62
+              "count": 11,
+              "pct": 4.23
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "21:30",
@@ -1179,8 +1179,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 5,
-              "pct": 1.92
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "23:30",
@@ -1193,10 +1193,10 @@ const USDCHF_DATA = {
           "n": 66,
           "mode_bucket_start_utc": "15:00",
           "mode_bucket_end_utc": "15:30",
-          "mode_bucket_pct_of_days": 10.6,
-          "circular_mean_utc": "16:06",
-          "circular_median_utc": "15:30",
-          "concentration_R": 0.29,
+          "mode_bucket_pct_of_days": 9.1,
+          "circular_mean_utc": "16:46",
+          "circular_median_utc": "15:50",
+          "concentration_R": 0.305,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1225,8 +1225,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "02:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "03:00",
@@ -1275,13 +1275,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "08:30",
@@ -1290,8 +1290,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:30",
@@ -1325,8 +1325,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "13:00",
@@ -1345,18 +1345,18 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 4,
-              "pct": 6.06
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 7,
-              "pct": 10.61
+              "count": 6,
+              "pct": 9.09
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 6,
+              "pct": 9.09
             },
             {
               "bucket_start_utc": "16:00",
@@ -1380,18 +1380,18 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 1,
-              "pct": 1.52
-            },
-            {
-              "bucket_start_utc": "18:30",
               "count": 2,
               "pct": 3.03
             },
             {
+              "bucket_start_utc": "18:30",
+              "count": 1,
+              "pct": 1.52
+            },
+            {
               "bucket_start_utc": "19:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "19:30",
@@ -1405,13 +1405,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:30",
@@ -1430,8 +1430,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "23:30",
@@ -1443,15 +1443,15 @@ const USDCHF_DATA = {
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 1875,
+          "n": 1878,
           "pct": 27.9
         },
         "Asian": {
-          "n": 1459,
+          "n": 1460,
           "pct": 21.7
         },
         "New_York": {
-          "n": 1334,
+          "n": 1336,
           "pct": 19.9
         },
         "London": {
@@ -1459,11 +1459,11 @@ const USDCHF_DATA = {
           "pct": 16.0
         },
         "Other": {
-          "n": 581,
-          "pct": 8.6
+          "n": 582,
+          "pct": 8.7
         },
         "Asian_London_Overlap": {
-          "n": 396,
+          "n": 398,
           "pct": 5.9
         }
       }
@@ -1471,13 +1471,13 @@ const USDCHF_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 6718,
+          "n": 6727,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 8.1,
           "circular_mean_utc": "16:18",
           "circular_median_utc": "15:15",
-          "concentration_R": 0.205,
+          "concentration_R": 0.204,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1522,12 +1522,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "04:00",
               "count": 38,
-              "pct": 0.57
+              "pct": 0.56
             },
             {
               "bucket_start_utc": "04:30",
               "count": 42,
-              "pct": 0.63
+              "pct": 0.62
             },
             {
               "bucket_start_utc": "05:00",
@@ -1537,27 +1537,27 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "05:30",
               "count": 120,
-              "pct": 1.79
+              "pct": 1.78
             },
             {
               "bucket_start_utc": "06:00",
               "count": 122,
-              "pct": 1.82
+              "pct": 1.81
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 151,
-              "pct": 2.25
+              "count": 152,
+              "pct": 2.26
             },
             {
               "bucket_start_utc": "07:00",
               "count": 192,
-              "pct": 2.86
+              "pct": 2.85
             },
             {
               "bucket_start_utc": "07:30",
               "count": 153,
-              "pct": 2.28
+              "pct": 2.27
             },
             {
               "bucket_start_utc": "08:00",
@@ -1572,7 +1572,7 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "09:00",
               "count": 126,
-              "pct": 1.88
+              "pct": 1.87
             },
             {
               "bucket_start_utc": "09:30",
@@ -1581,8 +1581,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 89,
-              "pct": 1.32
+              "count": 90,
+              "pct": 1.34
             },
             {
               "bucket_start_utc": "10:30",
@@ -1592,27 +1592,27 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "11:00",
               "count": 87,
-              "pct": 1.3
+              "pct": 1.29
             },
             {
               "bucket_start_utc": "11:30",
               "count": 173,
-              "pct": 2.58
+              "pct": 2.57
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 115,
-              "pct": 1.71
+              "count": 116,
+              "pct": 1.72
             },
             {
               "bucket_start_utc": "12:30",
               "count": 239,
-              "pct": 3.56
+              "pct": 3.55
             },
             {
               "bucket_start_utc": "13:00",
               "count": 227,
-              "pct": 3.38
+              "pct": 3.37
             },
             {
               "bucket_start_utc": "13:30",
@@ -1622,12 +1622,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "14:00",
               "count": 253,
-              "pct": 3.77
+              "pct": 3.76
             },
             {
               "bucket_start_utc": "14:30",
               "count": 227,
-              "pct": 3.38
+              "pct": 3.37
             },
             {
               "bucket_start_utc": "15:00",
@@ -1642,7 +1642,7 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "16:00",
               "count": 155,
-              "pct": 2.31
+              "pct": 2.3
             },
             {
               "bucket_start_utc": "16:30",
@@ -1657,7 +1657,7 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "17:30",
               "count": 118,
-              "pct": 1.76
+              "pct": 1.75
             },
             {
               "bucket_start_utc": "18:00",
@@ -1667,12 +1667,12 @@ const USDCHF_DATA = {
             {
               "bucket_start_utc": "18:30",
               "count": 118,
-              "pct": 1.76
+              "pct": 1.75
             },
             {
               "bucket_start_utc": "19:00",
               "count": 128,
-              "pct": 1.91
+              "pct": 1.9
             },
             {
               "bucket_start_utc": "19:30",
@@ -1686,28 +1686,28 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 156,
-              "pct": 2.32
+              "count": 157,
+              "pct": 2.33
             },
             {
               "bucket_start_utc": "21:00",
               "count": 543,
-              "pct": 8.08
+              "pct": 8.07
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 211,
-              "pct": 3.14
+              "count": 212,
+              "pct": 3.15
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 347,
-              "pct": 5.17
+              "count": 349,
+              "pct": 5.19
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 134,
-              "pct": 1.99
+              "count": 136,
+              "pct": 2.02
             },
             {
               "bucket_start_utc": "23:00",
@@ -1728,7 +1728,7 @@ const USDCHF_DATA = {
           "mode_bucket_pct_of_days": 16.1,
           "circular_mean_utc": "18:08",
           "circular_median_utc": "17:40",
-          "concentration_R": 0.304,
+          "concentration_R": 0.303,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1797,8 +1797,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 19,
-              "pct": 1.46
+              "count": 20,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "07:00",
@@ -1817,8 +1817,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 26,
-              "pct": 2.0
+              "count": 25,
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "09:00",
@@ -1832,8 +1832,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 12,
-              "pct": 0.92
+              "count": 13,
+              "pct": 1.0
             },
             {
               "bucket_start_utc": "10:30",
@@ -1842,8 +1842,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 12,
-              "pct": 0.92
+              "count": 11,
+              "pct": 0.85
             },
             {
               "bucket_start_utc": "11:30",
@@ -1852,8 +1852,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 15,
-              "pct": 1.16
+              "count": 16,
+              "pct": 1.23
             },
             {
               "bucket_start_utc": "12:30",
@@ -1897,8 +1897,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 23,
-              "pct": 1.77
+              "count": 22,
+              "pct": 1.69
             },
             {
               "bucket_start_utc": "17:00",
@@ -1932,8 +1932,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 24,
-              "pct": 1.85
+              "count": 23,
+              "pct": 1.77
             },
             {
               "bucket_start_utc": "20:30",
@@ -1947,18 +1947,18 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 58,
-              "pct": 4.47
+              "count": 59,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 108,
-              "pct": 8.32
+              "count": 107,
+              "pct": 8.24
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 12,
-              "pct": 0.92
+              "count": 13,
+              "pct": 1.0
             },
             {
               "bucket_start_utc": "23:00",
@@ -1977,9 +1977,9 @@ const USDCHF_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 23.1,
-          "circular_mean_utc": "19:28",
+          "circular_mean_utc": "19:31",
           "circular_median_utc": "21:05",
-          "concentration_R": 0.409,
+          "concentration_R": 0.414,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2043,13 +2043,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 1,
+              "pct": 0.38
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 3,
-              "pct": 1.15
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "07:00",
@@ -2058,8 +2058,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "08:00",
@@ -2073,8 +2073,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 1,
+              "pct": 0.38
             },
             {
               "bucket_start_utc": "09:30",
@@ -2083,8 +2083,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "10:30",
@@ -2103,8 +2103,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 1,
-              "pct": 0.38
+              "count": 2,
+              "pct": 0.77
             },
             {
               "bucket_start_utc": "12:30",
@@ -2118,8 +2118,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 10,
-              "pct": 3.85
+              "count": 9,
+              "pct": 3.46
             },
             {
               "bucket_start_utc": "14:00",
@@ -2153,8 +2153,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "17:00",
-              "count": 3,
-              "pct": 1.15
+              "count": 2,
+              "pct": 0.77
             },
             {
               "bucket_start_utc": "17:30",
@@ -2183,13 +2183,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "21:00",
@@ -2198,13 +2198,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 16,
-              "pct": 6.15
+              "count": 17,
+              "pct": 6.54
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 29,
-              "pct": 11.15
+              "count": 30,
+              "pct": 11.54
             },
             {
               "bucket_start_utc": "22:30",
@@ -2227,10 +2227,10 @@ const USDCHF_DATA = {
           "n": 66,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
-          "mode_bucket_pct_of_days": 24.2,
-          "circular_mean_utc": "19:29",
+          "mode_bucket_pct_of_days": 15.2,
+          "circular_mean_utc": "19:45",
           "circular_median_utc": "21:05",
-          "concentration_R": 0.289,
+          "concentration_R": 0.245,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2294,13 +2294,13 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "07:00",
@@ -2334,8 +2334,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "10:30",
@@ -2354,8 +2354,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "12:30",
@@ -2369,8 +2369,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "14:00",
@@ -2399,8 +2399,8 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "17:00",
@@ -2439,28 +2439,28 @@ const USDCHF_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 16,
-              "pct": 24.24
+              "count": 10,
+              "pct": 15.15
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 8,
-              "pct": 12.12
+              "count": 10,
+              "pct": 15.15
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "23:00",
@@ -2477,23 +2477,23 @@ const USDCHF_DATA = {
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 1691,
+          "n": 1692,
           "pct": 25.2
         },
         "New_York": {
-          "n": 1326,
+          "n": 1327,
           "pct": 19.7
         },
         "Other": {
-          "n": 1235,
+          "n": 1240,
           "pct": 18.4
         },
         "Asian": {
-          "n": 1158,
+          "n": 1159,
           "pct": 17.2
         },
         "London": {
-          "n": 963,
+          "n": 964,
           "pct": 14.3
         },
         "Asian_London_Overlap": {
@@ -2503,9 +2503,9 @@ const USDCHF_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 6718,
+      "n_days": 6727,
       "same_session_n": 410,
-      "same_session_pct": 6.1,
+      "same_session_pct": 6.09,
       "pairs": {
         "Asian": {
           "Asian": {
@@ -2522,15 +2522,15 @@ const USDCHF_DATA = {
           },
           "London_NY_Overlap": {
             "n": 499,
-            "pct": 7.43
+            "pct": 7.42
           },
           "New_York": {
             "n": 360,
-            "pct": 5.36
+            "pct": 5.35
           },
           "Other": {
-            "n": 48,
-            "pct": 0.71
+            "n": 49,
+            "pct": 0.73
           }
         },
         "Asian_London_Overlap": {
@@ -2552,7 +2552,7 @@ const USDCHF_DATA = {
           },
           "New_York": {
             "n": 114,
-            "pct": 1.7
+            "pct": 1.69
           },
           "Other": {
             "n": 24,
@@ -2561,8 +2561,8 @@ const USDCHF_DATA = {
         },
         "London": {
           "Asian": {
-            "n": 234,
-            "pct": 3.48
+            "n": 235,
+            "pct": 3.49
           },
           "Asian_London_Overlap": {
             "n": 31,
@@ -2570,11 +2570,11 @@ const USDCHF_DATA = {
           },
           "London": {
             "n": 42,
-            "pct": 0.63
+            "pct": 0.62
           },
           "London_NY_Overlap": {
             "n": 280,
-            "pct": 4.17
+            "pct": 4.16
           },
           "New_York": {
             "n": 265,
@@ -2588,11 +2588,11 @@ const USDCHF_DATA = {
         "London_NY_Overlap": {
           "Asian": {
             "n": 622,
-            "pct": 9.26
+            "pct": 9.25
           },
           "Asian_London_Overlap": {
-            "n": 171,
-            "pct": 2.55
+            "n": 172,
+            "pct": 2.56
           },
           "London": {
             "n": 297,
@@ -2600,7 +2600,7 @@ const USDCHF_DATA = {
           },
           "London_NY_Overlap": {
             "n": 231,
-            "pct": 3.44
+            "pct": 3.43
           },
           "New_York": {
             "n": 179,
@@ -2614,15 +2614,15 @@ const USDCHF_DATA = {
         "New_York": {
           "Asian": {
             "n": 462,
-            "pct": 6.88
+            "pct": 6.87
           },
           "Asian_London_Overlap": {
-            "n": 119,
-            "pct": 1.77
+            "n": 120,
+            "pct": 1.78
           },
           "London": {
             "n": 302,
-            "pct": 4.5
+            "pct": 4.49
           },
           "London_NY_Overlap": {
             "n": 234,
@@ -2634,7 +2634,7 @@ const USDCHF_DATA = {
           },
           "Other": {
             "n": 165,
-            "pct": 2.46
+            "pct": 2.45
           }
         },
         "Other": {
@@ -2648,25 +2648,25 @@ const USDCHF_DATA = {
           },
           "London": {
             "n": 214,
-            "pct": 3.19
+            "pct": 3.18
           },
           "London_NY_Overlap": {
-            "n": 489,
-            "pct": 7.28
+            "n": 492,
+            "pct": 7.31
           },
           "New_York": {
-            "n": 372,
-            "pct": 5.54
+            "n": 374,
+            "pct": 5.56
           },
           "Other": {
             "n": 42,
-            "pct": 0.63
+            "pct": 0.62
           }
         }
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 6718,
+      "n_days": 6727,
       "same_hour_n": 41,
       "same_hour_pct": 0.61,
       "pairs": {
@@ -3344,8 +3344,8 @@ const USDCHF_DATA = {
             "pct": 0.22
           },
           "21": {
-            "n": 10,
-            "pct": 0.15
+            "n": 11,
+            "pct": 0.16
           },
           "22": {
             "n": 10,
@@ -3415,7 +3415,7 @@ const USDCHF_DATA = {
           },
           "14": {
             "n": 42,
-            "pct": 0.63
+            "pct": 0.62
           },
           "15": {
             "n": 33,
@@ -3744,8 +3744,8 @@ const USDCHF_DATA = {
             "pct": 0.13
           },
           "23": {
-            "n": 10,
-            "pct": 0.15
+            "n": 11,
+            "pct": 0.16
           }
         },
         "11": {
@@ -3876,8 +3876,8 @@ const USDCHF_DATA = {
             "pct": 0.42
           },
           "7": {
-            "n": 35,
-            "pct": 0.52
+            "n": 36,
+            "pct": 0.54
           },
           "8": {
             "n": 12,
@@ -3971,7 +3971,7 @@ const USDCHF_DATA = {
           },
           "6": {
             "n": 42,
-            "pct": 0.63
+            "pct": 0.62
           },
           "7": {
             "n": 37,
@@ -4660,8 +4660,8 @@ const USDCHF_DATA = {
             "pct": 0.24
           },
           "7": {
-            "n": 21,
-            "pct": 0.31
+            "n": 22,
+            "pct": 0.33
           },
           "8": {
             "n": 18,
@@ -4775,7 +4775,7 @@ const USDCHF_DATA = {
           },
           "11": {
             "n": 42,
-            "pct": 0.63
+            "pct": 0.62
           },
           "12": {
             "n": 78,
@@ -4799,15 +4799,15 @@ const USDCHF_DATA = {
           },
           "17": {
             "n": 40,
-            "pct": 0.6
+            "pct": 0.59
           },
           "18": {
             "n": 45,
             "pct": 0.67
           },
           "19": {
-            "n": 33,
-            "pct": 0.49
+            "n": 34,
+            "pct": 0.51
           },
           "20": {
             "n": 50,
@@ -4877,7 +4877,7 @@ const USDCHF_DATA = {
           },
           "12": {
             "n": 38,
-            "pct": 0.57
+            "pct": 0.56
           },
           "13": {
             "n": 37,
@@ -4888,8 +4888,8 @@ const USDCHF_DATA = {
             "pct": 0.82
           },
           "15": {
-            "n": 61,
-            "pct": 0.91
+            "n": 64,
+            "pct": 0.95
           },
           "16": {
             "n": 43,
@@ -4900,8 +4900,8 @@ const USDCHF_DATA = {
             "pct": 0.51
           },
           "18": {
-            "n": 29,
-            "pct": 0.43
+            "n": 30,
+            "pct": 0.45
           },
           "19": {
             "n": 33,
@@ -5032,10 +5032,10 @@ const USDCHF_DATA = {
         "extreme_in_release_window_pct": 40.3
       },
       "other_fridays": {
-        "n": 1034,
+        "n": 1035,
         "mean_range_pips": 96.5,
-        "median_range_pips": 81.2,
-        "extreme_in_release_window_pct": 27.6
+        "median_range_pips": 81.4,
+        "extreme_in_release_window_pct": 27.5
       },
       "all_days_mean_range_pips": 97.5,
       "release_window_minutes_before": 15,
@@ -5044,21 +5044,21 @@ const USDCHF_DATA = {
     "weekly_high_day": {
       "Friday": 390,
       "Monday": 378,
-      "Thursday": 216,
-      "Wednesday": 184,
+      "Thursday": 217,
+      "Wednesday": 185,
       "Tuesday": 181
     },
     "weekly_low_day": {
+      "Monday": 400,
       "Friday": 399,
-      "Monday": 398,
       "Thursday": 218,
       "Wednesday": 169,
       "Tuesday": 165
     },
     "monthly_high_week_of_month": {
-      "1": 109,
+      "1": 108,
       "2": 58,
-      "3": 45,
+      "3": 46,
       "4": 60,
       "5": 40
     },
@@ -5112,8 +5112,8 @@ const USDCHF_DATA = {
       "46": 2,
       "47": 1,
       "48": 1,
-      "49": 1,
-      "50": 1
+      "50": 1,
+      "51": 1
     },
     "yearly_low_week": {
       "1": 5,
@@ -5136,29 +5136,29 @@ const USDCHF_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 6659,
+    "n_labeled_days": 6668,
     "n_data_gap_days": 8,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 3863,
-        "pct": 58.01
+        "n": 3867,
+        "pct": 57.99
       },
       "Compression Day": {
-        "n": 1289,
-        "pct": 19.36
+        "n": 1290,
+        "pct": 19.35
       },
       "Volatile Day": {
-        "n": 594,
-        "pct": 8.92
+        "n": 596,
+        "pct": 8.94
       },
       "Trend Day (Down)": {
         "n": 274,
         "pct": 4.11
       },
       "Trend Day (Up)": {
-        "n": 241,
-        "pct": 3.62
+        "n": 243,
+        "pct": 3.64
       },
       "Volatile Reversal Day": {
         "n": 174,
@@ -5175,21 +5175,21 @@ const USDCHF_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
-        "Late_Push": 2330,
-        "Late_Resolution": 848,
+        "Late_Push": 2333,
+        "Late_Resolution": 849,
         "Fade_Risk": 495,
         "Early_Resolution": 190
       },
       "Compression Day": {
         "Late_Push": 554,
-        "Fade_Risk": 299,
+        "Fade_Risk": 300,
         "Late_Resolution": 269,
         "Early_Resolution": 167
       },
       "Volatile Day": {
-        "Late_Push": 459,
+        "Late_Push": 460,
         "Late_Resolution": 92,
-        "Fade_Risk": 24,
+        "Fade_Risk": 25,
         "Early_Resolution": 19
       },
       "Trend Day (Down)": {
@@ -5199,7 +5199,7 @@ const USDCHF_DATA = {
         "Fade_Risk": 1
       },
       "Trend Day (Up)": {
-        "Late_Push": 191,
+        "Late_Push": 193,
         "Late_Resolution": 49,
         "Early_Resolution": 1
       },
@@ -5224,7 +5224,7 @@ const USDCHF_DATA = {
     },
     "avg_range_pips_by_profile": {
       "Compression Day": {
-        "mean": 54.1,
+        "mean": 54.0,
         "median": 46.8
       },
       "Normal Day": {
@@ -5244,12 +5244,12 @@ const USDCHF_DATA = {
         "median": 153.4
       },
       "Trend Day (Up)": {
-        "mean": 169.3,
+        "mean": 168.8,
         "median": 153.2
       },
       "Volatile Day": {
-        "mean": 162.8,
-        "median": 146.2
+        "mean": 162.6,
+        "median": 145.8
       },
       "Volatile Reversal Day": {
         "mean": 142.9,
@@ -5258,7 +5258,7 @@ const USDCHF_DATA = {
     },
     "nfp": {
       "n_nfp_days": 305,
-      "n_other_fridays": 1026,
+      "n_other_fridays": 1027,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 168,
@@ -5312,25 +5312,25 @@ const USDCHF_DATA = {
       "other_friday_profile_distribution": {
         "Normal Day": {
           "n": 609,
-          "pct": 59.36,
+          "pct": 59.3,
           "mean_range_pips": 92.5,
           "median_range_pips": 82.0
         },
         "Compression Day": {
           "n": 203,
-          "pct": 19.79,
+          "pct": 19.77,
           "mean_range_pips": 51.7,
           "median_range_pips": 42.7
         },
         "Volatile Day": {
-          "n": 75,
-          "pct": 7.31,
-          "mean_range_pips": 173.4,
-          "median_range_pips": 157.8
+          "n": 76,
+          "pct": 7.4,
+          "mean_range_pips": 172.4,
+          "median_range_pips": 157.4
         },
         "Trend Day (Down)": {
           "n": 44,
-          "pct": 4.29,
+          "pct": 4.28,
           "mean_range_pips": 161.8,
           "median_range_pips": 155.5
         },
@@ -5342,7 +5342,7 @@ const USDCHF_DATA = {
         },
         "Volatile Reversal Day": {
           "n": 29,
-          "pct": 2.83,
+          "pct": 2.82,
           "mean_range_pips": 154.9,
           "median_range_pips": 146.8
         },
@@ -5363,29 +5363,29 @@ const USDCHF_DATA = {
     "asset": "USDCHF"
   },
   "weekly": {
-    "n_labeled_weeks": 1335,
+    "n_labeled_weeks": 1337,
     "n_short_weeks": 0,
     "n_insufficient_history_weeks": 14,
     "profile_distribution": {
       "Normal Week": {
-        "n": 750,
-        "pct": 56.18
+        "n": 752,
+        "pct": 56.25
       },
       "Compression Week": {
         "n": 263,
-        "pct": 19.7
+        "pct": 19.67
       },
       "Volatile Week": {
         "n": 129,
-        "pct": 9.66
+        "pct": 9.65
       },
       "Trend Week (Down)": {
         "n": 55,
-        "pct": 4.12
+        "pct": 4.11
       },
       "Trend Week (Up)": {
         "n": 48,
-        "pct": 3.6
+        "pct": 3.59
       },
       "Volatile Reversal Week": {
         "n": 45,
@@ -5402,7 +5402,7 @@ const USDCHF_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Week": {
-        "Late_Push": 472,
+        "Late_Push": 474,
         "Late_Resolution": 155,
         "Fade_Risk": 97,
         "Early_Resolution": 26
@@ -5448,7 +5448,7 @@ const USDCHF_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Week": {
-        "Spread": 646,
+        "Spread": 648,
         "Adjacent": 89,
         "Same_Day": 15
       },
@@ -5491,8 +5491,8 @@ const USDCHF_DATA = {
         "median": 117.9
       },
       "Normal Week": {
-        "mean": 207.7,
-        "median": 192.4
+        "mean": 207.5,
+        "median": 192.1
       },
       "Quiet Drift Week (Down)": {
         "mean": 109.6,
@@ -5520,7 +5520,7 @@ const USDCHF_DATA = {
       }
     },
     "weekday_pair_distribution": {
-      "n_weeks": 1349,
+      "n_weeks": 1351,
       "same_day_n": 29,
       "same_day_pct": 2.15,
       "pairs": {
@@ -5534,16 +5534,16 @@ const USDCHF_DATA = {
             "pct": 1.63
           },
           "Wednesday": {
-            "n": 62,
-            "pct": 4.6
+            "n": 63,
+            "pct": 4.66
           },
           "Thursday": {
-            "n": 107,
-            "pct": 7.93
+            "n": 108,
+            "pct": 7.99
           },
           "Friday": {
             "n": 198,
-            "pct": 14.68
+            "pct": 14.66
           }
         },
         "Tuesday": {
@@ -5561,11 +5561,11 @@ const USDCHF_DATA = {
           },
           "Thursday": {
             "n": 46,
-            "pct": 3.41
+            "pct": 3.4
           },
           "Friday": {
             "n": 82,
-            "pct": 6.08
+            "pct": 6.07
           }
         },
         "Wednesday": {
@@ -5583,7 +5583,7 @@ const USDCHF_DATA = {
           },
           "Thursday": {
             "n": 26,
-            "pct": 1.93
+            "pct": 1.92
           },
           "Friday": {
             "n": 64,
@@ -5593,7 +5593,7 @@ const USDCHF_DATA = {
         "Thursday": {
           "Monday": {
             "n": 104,
-            "pct": 7.71
+            "pct": 7.7
           },
           "Tuesday": {
             "n": 54,
@@ -5615,19 +5615,19 @@ const USDCHF_DATA = {
         "Friday": {
           "Monday": {
             "n": 184,
-            "pct": 13.64
+            "pct": 13.62
           },
           "Tuesday": {
             "n": 88,
-            "pct": 6.52
+            "pct": 6.51
           },
           "Wednesday": {
             "n": 87,
-            "pct": 6.45
+            "pct": 6.44
           },
           "Thursday": {
             "n": 31,
-            "pct": 2.3
+            "pct": 2.29
           },
           "Friday": {
             "n": 9,
@@ -5641,33 +5641,33 @@ const USDCHF_DATA = {
     "asset": "USDCHF"
   },
   "monthly": {
-    "n_labeled_months": 301,
-    "n_short_months": 2,
+    "n_labeled_months": 302,
+    "n_short_months": 1,
     "n_insufficient_history_months": 9,
     "profile_distribution": {
       "Normal Month": {
         "n": 177,
-        "pct": 58.8
+        "pct": 58.61
       },
       "Compression Month": {
         "n": 53,
-        "pct": 17.61
+        "pct": 17.55
       },
       "Volatile Month": {
-        "n": 25,
-        "pct": 8.31
+        "n": 26,
+        "pct": 8.61
       },
       "Trend Month (Down)": {
         "n": 17,
-        "pct": 5.65
+        "pct": 5.63
       },
       "Quiet Drift Month (Down)": {
         "n": 12,
-        "pct": 3.99
+        "pct": 3.97
       },
       "Trend Month (Up)": {
         "n": 7,
-        "pct": 2.33
+        "pct": 2.32
       },
       "Volatile Reversal Month": {
         "n": 5,
@@ -5692,7 +5692,7 @@ const USDCHF_DATA = {
         "Fade_Risk": 7
       },
       "Volatile Month": {
-        "Late_Push": 20,
+        "Late_Push": 21,
         "Fade_Risk": 3,
         "Late_Resolution": 2
       },
@@ -5732,7 +5732,7 @@ const USDCHF_DATA = {
         "Same_Week": 3
       },
       "Volatile Month": {
-        "Spread": 22,
+        "Spread": 23,
         "Adjacent": 3
       },
       "Trend Month (Down)": {
@@ -5781,8 +5781,8 @@ const USDCHF_DATA = {
         "median": 652.0
       },
       "Volatile Month": {
-        "mean": 697.8,
-        "median": 639.5
+        "mean": 684.7,
+        "median": 597.2
       },
       "Volatile Reversal Month": {
         "mean": 925.1,
@@ -5790,36 +5790,36 @@ const USDCHF_DATA = {
       }
     },
     "week_of_month_pair_distribution": {
-      "n_months": 310,
+      "n_months": 311,
       "same_week_n": 5,
       "same_week_pct": 1.61,
       "pairs": {
         "1": {
           "1": {
             "n": 2,
-            "pct": 0.65
+            "pct": 0.64
           },
           "2": {
             "n": 11,
-            "pct": 3.55
+            "pct": 3.54
           },
           "3": {
-            "n": 23,
-            "pct": 7.42
+            "n": 24,
+            "pct": 7.72
           },
           "4": {
             "n": 37,
-            "pct": 11.94
+            "pct": 11.9
           },
           "5": {
             "n": 21,
-            "pct": 6.77
+            "pct": 6.75
           }
         },
         "2": {
           "1": {
             "n": 14,
-            "pct": 4.52
+            "pct": 4.5
           },
           "2": {
             "n": 1,
@@ -5827,33 +5827,33 @@ const USDCHF_DATA = {
           },
           "3": {
             "n": 7,
-            "pct": 2.26
+            "pct": 2.25
           },
           "4": {
             "n": 13,
-            "pct": 4.19
+            "pct": 4.18
           },
           "5": {
             "n": 13,
-            "pct": 4.19
+            "pct": 4.18
           }
         },
         "3": {
           "1": {
             "n": 27,
-            "pct": 8.71
+            "pct": 8.68
           },
           "2": {
             "n": 11,
-            "pct": 3.55
+            "pct": 3.54
           },
           "3": {
             "n": 2,
-            "pct": 0.65
+            "pct": 0.64
           },
           "4": {
             "n": 9,
-            "pct": 2.9
+            "pct": 2.89
           },
           "5": {
             "n": 5,
@@ -5863,15 +5863,15 @@ const USDCHF_DATA = {
         "4": {
           "1": {
             "n": 29,
-            "pct": 9.35
+            "pct": 9.32
           },
           "2": {
             "n": 17,
-            "pct": 5.48
+            "pct": 5.47
           },
           "3": {
             "n": 8,
-            "pct": 2.58
+            "pct": 2.57
           },
           "4": {
             "n": 0,
@@ -5885,11 +5885,11 @@ const USDCHF_DATA = {
         "5": {
           "1": {
             "n": 36,
-            "pct": 11.61
+            "pct": 11.58
           },
           "2": {
             "n": 18,
-            "pct": 5.81
+            "pct": 5.79
           },
           "3": {
             "n": 5,
@@ -5979,7 +5979,7 @@ const USDCHF_DATA = {
         "median": 914.4
       },
       "Normal Year": {
-        "mean": 1493.5,
+        "mean": 1515.4,
         "median": 1240.0
       },
       "Quiet Drift Year (Down)": {
@@ -6610,123 +6610,123 @@ const USDCHF_DATA = {
     "hourly": {
       "0": {
         "mean_range_pips": 14.69,
-        "mean_activity_pips": 58.22,
-        "n_days": 6440
+        "mean_activity_pips": 58.19,
+        "n_days": 6449
       },
       "1": {
-        "mean_range_pips": 13.42,
-        "mean_activity_pips": 54.93,
-        "n_days": 6380
+        "mean_range_pips": 13.41,
+        "mean_activity_pips": 54.92,
+        "n_days": 6389
       },
       "2": {
         "mean_range_pips": 11.87,
-        "mean_activity_pips": 50.46,
-        "n_days": 6316
+        "mean_activity_pips": 50.43,
+        "n_days": 6325
       },
       "3": {
-        "mean_range_pips": 11.67,
-        "mean_activity_pips": 49.25,
-        "n_days": 6385
+        "mean_range_pips": 11.66,
+        "mean_activity_pips": 49.22,
+        "n_days": 6394
       },
       "4": {
         "mean_range_pips": 12.78,
-        "mean_activity_pips": 52.6,
-        "n_days": 6496
+        "mean_activity_pips": 52.56,
+        "n_days": 6505
       },
       "5": {
-        "mean_range_pips": 17.32,
-        "mean_activity_pips": 67.19,
-        "n_days": 6633
+        "mean_range_pips": 17.31,
+        "mean_activity_pips": 67.13,
+        "n_days": 6642
       },
       "6": {
-        "mean_range_pips": 22.58,
-        "mean_activity_pips": 85.0,
-        "n_days": 6680
+        "mean_range_pips": 22.56,
+        "mean_activity_pips": 84.93,
+        "n_days": 6689
       },
       "7": {
-        "mean_range_pips": 24.27,
-        "mean_activity_pips": 92.3,
-        "n_days": 6679
+        "mean_range_pips": 24.26,
+        "mean_activity_pips": 92.24,
+        "n_days": 6688
       },
       "8": {
         "mean_range_pips": 22.83,
-        "mean_activity_pips": 89.68,
-        "n_days": 6674
+        "mean_activity_pips": 89.65,
+        "n_days": 6683
       },
       "9": {
-        "mean_range_pips": 21.05,
-        "mean_activity_pips": 83.89,
-        "n_days": 6671
+        "mean_range_pips": 21.04,
+        "mean_activity_pips": 83.85,
+        "n_days": 6680
       },
       "10": {
-        "mean_range_pips": 20.59,
-        "mean_activity_pips": 81.91,
-        "n_days": 6674
+        "mean_range_pips": 20.58,
+        "mean_activity_pips": 81.87,
+        "n_days": 6683
       },
       "11": {
-        "mean_range_pips": 24.56,
-        "mean_activity_pips": 92.12,
-        "n_days": 6687
+        "mean_range_pips": 24.54,
+        "mean_activity_pips": 92.06,
+        "n_days": 6696
       },
       "12": {
-        "mean_range_pips": 28.16,
-        "mean_activity_pips": 104.27,
-        "n_days": 6687
+        "mean_range_pips": 28.14,
+        "mean_activity_pips": 104.2,
+        "n_days": 6696
       },
       "13": {
-        "mean_range_pips": 29.69,
-        "mean_activity_pips": 110.51,
-        "n_days": 6686
+        "mean_range_pips": 29.68,
+        "mean_activity_pips": 110.44,
+        "n_days": 6695
       },
       "14": {
-        "mean_range_pips": 28.77,
-        "mean_activity_pips": 109.04,
-        "n_days": 6677
+        "mean_range_pips": 28.76,
+        "mean_activity_pips": 108.99,
+        "n_days": 6686
       },
       "15": {
-        "mean_range_pips": 24.58,
-        "mean_activity_pips": 94.75,
-        "n_days": 6649
+        "mean_range_pips": 24.57,
+        "mean_activity_pips": 94.71,
+        "n_days": 6658
       },
       "16": {
         "mean_range_pips": 20.24,
-        "mean_activity_pips": 79.0,
-        "n_days": 6571
+        "mean_activity_pips": 78.96,
+        "n_days": 6580
       },
       "17": {
-        "mean_range_pips": 18.79,
-        "mean_activity_pips": 72.4,
-        "n_days": 6527
+        "mean_range_pips": 18.78,
+        "mean_activity_pips": 72.36,
+        "n_days": 6536
       },
       "18": {
-        "mean_range_pips": 16.74,
-        "mean_activity_pips": 66.42,
-        "n_days": 6495
+        "mean_range_pips": 16.73,
+        "mean_activity_pips": 66.37,
+        "n_days": 6504
       },
       "19": {
         "mean_range_pips": 14.31,
-        "mean_activity_pips": 59.43,
-        "n_days": 6391
+        "mean_activity_pips": 59.42,
+        "n_days": 6400
       },
       "20": {
         "mean_range_pips": 12.66,
-        "mean_activity_pips": 53.37,
-        "n_days": 5647
+        "mean_activity_pips": 53.33,
+        "n_days": 5656
       },
       "21": {
-        "mean_range_pips": 13.45,
-        "mean_activity_pips": 54.34,
-        "n_days": 5711
+        "mean_range_pips": 13.44,
+        "mean_activity_pips": 54.29,
+        "n_days": 5720
       },
       "22": {
-        "mean_range_pips": 13.7,
-        "mean_activity_pips": 53.37,
-        "n_days": 6296
+        "mean_range_pips": 13.71,
+        "mean_activity_pips": 53.39,
+        "n_days": 6305
       },
       "23": {
         "mean_range_pips": 14.06,
-        "mean_activity_pips": 54.98,
-        "n_days": 6462
+        "mean_activity_pips": 54.95,
+        "n_days": 6471
       }
     },
     "session_windows": {
@@ -6741,15 +6741,15 @@ const USDCHF_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 14.8,
-        "mean_activity_pips": 59.08
+        "mean_range_pips": 14.79,
+        "mean_activity_pips": 59.04
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 24.27,
-        "mean_activity_pips": 92.3
+        "mean_range_pips": 24.26,
+        "mean_activity_pips": 92.24
       },
       "london_only": {
         "hours": [
@@ -6758,8 +6758,8 @@ const USDCHF_DATA = {
           10,
           11
         ],
-        "mean_range_pips": 22.26,
-        "mean_activity_pips": 86.9
+        "mean_range_pips": 22.25,
+        "mean_activity_pips": 86.86
       },
       "london_ny_overlap": {
         "hours": [
@@ -6768,8 +6768,8 @@ const USDCHF_DATA = {
           14,
           15
         ],
-        "mean_range_pips": 27.8,
-        "mean_activity_pips": 104.64
+        "mean_range_pips": 27.79,
+        "mean_activity_pips": 104.58
       },
       "ny_only": {
         "hours": [
@@ -6779,54 +6779,54 @@ const USDCHF_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 16.55,
-        "mean_activity_pips": 66.12
+        "mean_range_pips": 16.54,
+        "mean_activity_pips": 66.09
       }
     },
     "asset": "USDCHF"
   },
   "range_forecast": {
     "asset": "USDCHF",
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-17",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 63.8,
+    "adr20": 73.4,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-07",
-        "mean": 57.1,
-        "q10": 36.4,
-        "q90": 88.9,
-        "q10_raw": 33.6,
-        "q90_raw": 83.2
+        "target_date": "2026-12-18",
+        "mean": 66.7,
+        "q10": 41.9,
+        "q90": 103.2,
+        "q10_raw": 38.6,
+        "q90_raw": 96.7
       },
       "h5": {
-        "mean": 58.7
+        "mean": 66.3
       },
       "h20": {
-        "mean": 58.3
+        "mean": 63.9
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
         "h1": 0.936,
-        "h5": 0.895,
-        "h20": 0.784
+        "h5": 0.896,
+        "h20": 0.785
       },
       "mae": {
         "h1": {
-          "timesfm": 19.3,
-          "adr20": 20.6
+          "timesfm": 19.4,
+          "adr20": 20.7
         },
         "h5": {
-          "timesfm": 11.8,
-          "adr20": 13.2
+          "timesfm": 12.0,
+          "adr20": 13.3
         },
         "h20": {
-          "timesfm": 8.3,
-          "adr20": 10.6
+          "timesfm": 8.4,
+          "adr20": 10.7
         }
       },
       "n": {
@@ -6834,77 +6834,14 @@ const USDCHF_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2024-12-31",
-      "to": "2026-12-03",
+      "from": "2025-01-14",
+      "to": "2026-12-16",
       "band_n": 500,
-      "band_coverage": 0.83,
+      "band_coverage": 0.828,
       "above_q90": 0.094,
-      "below_q10": 0.076
+      "below_q10": 0.078
     },
     "recent": [
-      {
-        "date": "2026-09-14",
-        "actual": 42.0,
-        "mean": 53.0,
-        "q10": 31.2,
-        "q90": 84.7
-      },
-      {
-        "date": "2026-09-15",
-        "actual": 40.4,
-        "mean": 52.7,
-        "q10": 32.0,
-        "q90": 82.8
-      },
-      {
-        "date": "2026-09-16",
-        "actual": 94.4,
-        "mean": 51.9,
-        "q10": 31.1,
-        "q90": 81.8
-      },
-      {
-        "date": "2026-09-17",
-        "actual": 40.0,
-        "mean": 56.0,
-        "q10": 33.2,
-        "q90": 88.3
-      },
-      {
-        "date": "2026-09-18",
-        "actual": 44.0,
-        "mean": 52.3,
-        "q10": 30.7,
-        "q90": 83.2
-      },
-      {
-        "date": "2026-09-21",
-        "actual": 32.6,
-        "mean": 51.9,
-        "q10": 31.1,
-        "q90": 82.0
-      },
-      {
-        "date": "2026-09-22",
-        "actual": 41.3,
-        "mean": 50.0,
-        "q10": 29.5,
-        "q90": 79.6
-      },
-      {
-        "date": "2026-09-23",
-        "actual": 67.8,
-        "mean": 49.5,
-        "q10": 29.6,
-        "q90": 78.3
-      },
-      {
-        "date": "2026-09-24",
-        "actual": 70.7,
-        "mean": 53.8,
-        "q10": 32.4,
-        "q90": 84.5
-      },
       {
         "date": "2026-09-25",
         "actual": 41.7,
@@ -7264,10 +7201,73 @@ const USDCHF_DATA = {
       },
       {
         "date": "2026-12-07",
-        "actual": null,
+        "actual": 34.6,
         "mean": 57.1,
         "q10": 36.4,
         "q90": 88.9
+      },
+      {
+        "date": "2026-12-08",
+        "actual": 51.9,
+        "mean": 54.8,
+        "q10": 34.9,
+        "q90": 85.1
+      },
+      {
+        "date": "2026-12-09",
+        "actual": 67.1,
+        "mean": 56.4,
+        "q10": 35.8,
+        "q90": 87.6
+      },
+      {
+        "date": "2026-12-10",
+        "actual": 153.4,
+        "mean": 59.0,
+        "q10": 37.6,
+        "q90": 90.9
+      },
+      {
+        "date": "2026-12-11",
+        "actual": 103.5,
+        "mean": 73.4,
+        "q10": 45.3,
+        "q90": 113.3
+      },
+      {
+        "date": "2026-12-14",
+        "actual": 88.0,
+        "mean": 73.5,
+        "q10": 45.7,
+        "q90": 113.3
+      },
+      {
+        "date": "2026-12-15",
+        "actual": 41.0,
+        "mean": 70.7,
+        "q10": 45.0,
+        "q90": 108.9
+      },
+      {
+        "date": "2026-12-16",
+        "actual": 85.6,
+        "mean": 59.4,
+        "q10": 36.7,
+        "q90": 93.4
+      },
+      {
+        "date": "2026-12-17",
+        "actual": 73.1,
+        "mean": 64.0,
+        "q10": 40.0,
+        "q90": 99.4
+      },
+      {
+        "date": "2026-12-18",
+        "actual": null,
+        "mean": 66.7,
+        "q10": 41.9,
+        "q90": 103.2
       }
     ]
   }

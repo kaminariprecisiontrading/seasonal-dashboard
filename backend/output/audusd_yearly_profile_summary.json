@@ -4,8 +4,8 @@
   "n_insufficient_history_years": 7,
   "profile_distribution": {
     "Normal Year": {
-      "n": 15,
-      "pct": 57.69
+      "n": 16,
+      "pct": 61.54
     },
     "Trend Year (Up)": {
       "n": 3,
@@ -19,10 +19,6 @@
       "n": 2,
       "pct": 7.69
     },
-    "Quiet Drift Year (Down)": {
-      "n": 2,
-      "pct": 7.69
-    },
     "Volatile Reversal Year": {
       "n": 1,
       "pct": 3.85
@@ -30,11 +26,15 @@
     "Trend Year (Down)": {
       "n": 1,
       "pct": 3.85
+    },
+    "Quiet Drift Year (Down)": {
+      "n": 1,
+      "pct": 3.85
     }
   },
   "extreme_timing_by_profile": {
     "Normal Year": {
-      "Late_Push": 8,
+      "Late_Push": 9,
       "Early_Resolution": 5,
       "Late_Resolution": 2
     },
@@ -48,20 +48,19 @@
     "Compression Year": {
       "Fade_Risk": 2
     },
-    "Quiet Drift Year (Down)": {
-      "Late_Resolution": 1,
-      "Late_Push": 1
-    },
     "Volatile Reversal Year": {
       "Late_Resolution": 1
     },
     "Trend Year (Down)": {
       "Late_Push": 1
+    },
+    "Quiet Drift Year (Down)": {
+      "Late_Resolution": 1
     }
   },
   "extreme_spread_by_profile": {
     "Normal Year": {
-      "Spread": 15
+      "Spread": 16
     },
     "Trend Year (Up)": {
       "Spread": 3
@@ -72,13 +71,13 @@
     "Compression Year": {
       "Spread": 2
     },
-    "Quiet Drift Year (Down)": {
-      "Spread": 2
-    },
     "Volatile Reversal Year": {
       "Spread": 1
     },
     "Trend Year (Down)": {
+      "Spread": 1
+    },
+    "Quiet Drift Year (Down)": {
       "Spread": 1
     }
   },
@@ -88,12 +87,12 @@
       "median": 755.8
     },
     "Normal Year": {
-      "mean": 1118.5,
-      "median": 1014.2
+      "mean": 1105.0,
+      "median": 1010.9
     },
     "Quiet Drift Year (Down)": {
-      "mean": 743.4,
-      "median": 743.4
+      "mean": 763.3,
+      "median": 763.3
     },
     "Trend Year (Down)": {
       "mean": 1775.2,

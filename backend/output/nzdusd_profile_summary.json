@@ -1,31 +1,31 @@
 {
-  "n_labeled_days": 6662,
+  "n_labeled_days": 6671,
   "n_data_gap_days": 7,
   "n_insufficient_history_days": 59,
   "profile_distribution": {
     "Normal Day": {
-      "n": 3859,
-      "pct": 57.93
+      "n": 3865,
+      "pct": 57.94
     },
     "Compression Day": {
-      "n": 1236,
-      "pct": 18.55
+      "n": 1238,
+      "pct": 18.56
     },
     "Volatile Day": {
       "n": 637,
-      "pct": 9.56
+      "pct": 9.55
     },
     "Trend Day (Up)": {
       "n": 256,
       "pct": 3.84
     },
     "Trend Day (Down)": {
-      "n": 254,
-      "pct": 3.81
+      "n": 255,
+      "pct": 3.82
     },
     "Volatile Reversal Day": {
       "n": 203,
-      "pct": 3.05
+      "pct": 3.04
     },
     "Quiet Drift Day (Down)": {
       "n": 130,
@@ -33,18 +33,18 @@
     },
     "Quiet Drift Day (Up)": {
       "n": 87,
-      "pct": 1.31
+      "pct": 1.3
     }
   },
   "extreme_timing_by_profile": {
     "Normal Day": {
-      "Late_Push": 2233,
+      "Late_Push": 2238,
       "Early_Resolution": 702,
-      "Fade_Risk": 466,
+      "Fade_Risk": 467,
       "Late_Resolution": 458
     },
     "Compression Day": {
-      "Late_Push": 504,
+      "Late_Push": 506,
       "Early_Resolution": 328,
       "Fade_Risk": 247,
       "Late_Resolution": 157
@@ -62,7 +62,7 @@
       "Fade_Risk": 3
     },
     "Trend Day (Down)": {
-      "Late_Push": 184,
+      "Late_Push": 185,
       "Late_Resolution": 41,
       "Early_Resolution": 26,
       "Fade_Risk": 3
@@ -104,8 +104,8 @@
       "median": 44.0
     },
     "Trend Day (Down)": {
-      "mean": 132.9,
-      "median": 123.6
+      "mean": 132.7,
+      "median": 123.1
     },
     "Trend Day (Up)": {
       "mean": 127.1,
@@ -122,7 +122,7 @@
   },
   "nfp": {
     "n_nfp_days": 305,
-    "n_other_fridays": 1027,
+    "n_other_fridays": 1028,
     "nfp_profile_distribution": {
       "Normal Day": {
         "n": 183,
@@ -175,14 +175,14 @@
     },
     "other_friday_profile_distribution": {
       "Normal Day": {
-        "n": 598,
-        "pct": 58.23,
+        "n": 599,
+        "pct": 58.27,
         "mean_range_pips": 72.5,
         "median_range_pips": 69.0
       },
       "Compression Day": {
         "n": 213,
-        "pct": 20.74,
+        "pct": 20.72,
         "mean_range_pips": 41.4,
         "median_range_pips": 39.0
       },

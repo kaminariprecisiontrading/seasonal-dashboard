@@ -1,35 +1,35 @@
 {
-  "n_labeled_days": 8746,
+  "n_labeled_days": 8755,
   "n_data_gap_days": 8,
   "n_insufficient_history_days": 59,
   "profile_distribution": {
     "Normal Day": {
-      "n": 5008,
+      "n": 5013,
       "pct": 57.26
     },
     "Compression Day": {
       "n": 1692,
-      "pct": 19.35
+      "pct": 19.33
     },
     "Volatile Day": {
-      "n": 795,
+      "n": 796,
       "pct": 9.09
     },
     "Trend Day (Up)": {
-      "n": 387,
-      "pct": 4.42
+      "n": 388,
+      "pct": 4.43
     },
     "Trend Day (Down)": {
-      "n": 361,
-      "pct": 4.13
+      "n": 363,
+      "pct": 4.15
     },
     "Volatile Reversal Day": {
       "n": 227,
-      "pct": 2.6
+      "pct": 2.59
     },
     "Quiet Drift Day (Down)": {
       "n": 157,
-      "pct": 1.8
+      "pct": 1.79
     },
     "Quiet Drift Day (Up)": {
       "n": 119,
@@ -38,10 +38,10 @@
   },
   "extreme_timing_by_profile": {
     "Normal Day": {
-      "Late_Push": 2539,
+      "Late_Push": 2543,
       "Insufficient_History": 876,
       "Late_Resolution": 854,
-      "Fade_Risk": 526,
+      "Fade_Risk": 527,
       "Early_Resolution": 213
     },
     "Compression Day": {
@@ -56,17 +56,17 @@
       "Insufficient_History": 145,
       "Late_Resolution": 113,
       "Early_Resolution": 22,
-      "Fade_Risk": 20
+      "Fade_Risk": 21
     },
     "Trend Day (Up)": {
       "Late_Push": 261,
-      "Late_Resolution": 65,
+      "Late_Resolution": 66,
       "Insufficient_History": 59,
       "Early_Resolution": 1,
       "Fade_Risk": 1
     },
     "Trend Day (Down)": {
-      "Late_Push": 231,
+      "Late_Push": 233,
       "Late_Resolution": 64,
       "Insufficient_History": 62,
       "Fade_Risk": 3,
@@ -100,8 +100,8 @@
       "median": 53.6
     },
     "Normal Day": {
-      "mean": 97.2,
-      "median": 90.3
+      "mean": 97.1,
+      "median": 90.2
     },
     "Quiet Drift Day (Down)": {
       "mean": 51.6,
@@ -112,15 +112,15 @@
       "median": 54.0
     },
     "Trend Day (Down)": {
-      "mean": 178.4,
-      "median": 162.0
+      "mean": 178.1,
+      "median": 161.8
     },
     "Trend Day (Up)": {
-      "mean": 179.1,
+      "mean": 178.8,
       "median": 161.0
     },
     "Volatile Day": {
-      "mean": 172.1,
+      "mean": 172.0,
       "median": 159.8
     },
     "Volatile Reversal Day": {
@@ -130,7 +130,7 @@
   },
   "nfp": {
     "n_nfp_days": 395,
-    "n_other_fridays": 1347,
+    "n_other_fridays": 1348,
     "nfp_profile_distribution": {
       "Normal Day": {
         "n": 222,
@@ -184,21 +184,21 @@
     "other_friday_profile_distribution": {
       "Normal Day": {
         "n": 800,
-        "pct": 59.39,
+        "pct": 59.35,
         "mean_range_pips": 97.4,
         "median_range_pips": 91.0
       },
       "Compression Day": {
         "n": 227,
-        "pct": 16.85,
+        "pct": 16.84,
         "mean_range_pips": 54.3,
         "median_range_pips": 52.3
       },
       "Volatile Day": {
-        "n": 120,
-        "pct": 8.91,
-        "mean_range_pips": 173.2,
-        "median_range_pips": 158.9
+        "n": 121,
+        "pct": 8.98,
+        "mean_range_pips": 172.5,
+        "median_range_pips": 158.0
       },
       "Trend Day (Down)": {
         "n": 64,

@@ -1,31 +1,31 @@
 {
-  "n_labeled_months": 301,
-  "n_short_months": 2,
+  "n_labeled_months": 302,
+  "n_short_months": 1,
   "n_insufficient_history_months": 9,
   "profile_distribution": {
     "Normal Month": {
       "n": 177,
-      "pct": 58.8
+      "pct": 58.61
     },
     "Compression Month": {
       "n": 53,
-      "pct": 17.61
+      "pct": 17.55
     },
     "Volatile Month": {
-      "n": 25,
-      "pct": 8.31
+      "n": 26,
+      "pct": 8.61
     },
     "Trend Month (Down)": {
       "n": 17,
-      "pct": 5.65
+      "pct": 5.63
     },
     "Quiet Drift Month (Down)": {
       "n": 12,
-      "pct": 3.99
+      "pct": 3.97
     },
     "Trend Month (Up)": {
       "n": 7,
-      "pct": 2.33
+      "pct": 2.32
     },
     "Volatile Reversal Month": {
       "n": 5,
@@ -50,7 +50,7 @@
       "Fade_Risk": 7
     },
     "Volatile Month": {
-      "Late_Push": 20,
+      "Late_Push": 21,
       "Fade_Risk": 3,
       "Late_Resolution": 2
     },
@@ -90,7 +90,7 @@
       "Same_Week": 3
     },
     "Volatile Month": {
-      "Spread": 22,
+      "Spread": 23,
       "Adjacent": 3
     },
     "Trend Month (Down)": {
@@ -139,8 +139,8 @@
       "median": 652.0
     },
     "Volatile Month": {
-      "mean": 697.8,
-      "median": 639.5
+      "mean": 684.7,
+      "median": 597.2
     },
     "Volatile Reversal Month": {
       "mean": 925.1,
@@ -148,36 +148,36 @@
     }
   },
   "week_of_month_pair_distribution": {
-    "n_months": 310,
+    "n_months": 311,
     "same_week_n": 5,
     "same_week_pct": 1.61,
     "pairs": {
       "1": {
         "1": {
           "n": 2,
-          "pct": 0.65
+          "pct": 0.64
         },
         "2": {
           "n": 11,
-          "pct": 3.55
+          "pct": 3.54
         },
         "3": {
-          "n": 23,
-          "pct": 7.42
+          "n": 24,
+          "pct": 7.72
         },
         "4": {
           "n": 37,
-          "pct": 11.94
+          "pct": 11.9
         },
         "5": {
           "n": 21,
-          "pct": 6.77
+          "pct": 6.75
         }
       },
       "2": {
         "1": {
           "n": 14,
-          "pct": 4.52
+          "pct": 4.5
         },
         "2": {
           "n": 1,
@@ -185,33 +185,33 @@
         },
         "3": {
           "n": 7,
-          "pct": 2.26
+          "pct": 2.25
         },
         "4": {
           "n": 13,
-          "pct": 4.19
+          "pct": 4.18
         },
         "5": {
           "n": 13,
-          "pct": 4.19
+          "pct": 4.18
         }
       },
       "3": {
         "1": {
           "n": 27,
-          "pct": 8.71
+          "pct": 8.68
         },
         "2": {
           "n": 11,
-          "pct": 3.55
+          "pct": 3.54
         },
         "3": {
           "n": 2,
-          "pct": 0.65
+          "pct": 0.64
         },
         "4": {
           "n": 9,
-          "pct": 2.9
+          "pct": 2.89
         },
         "5": {
           "n": 5,
@@ -221,15 +221,15 @@
       "4": {
         "1": {
           "n": 29,
-          "pct": 9.35
+          "pct": 9.32
         },
         "2": {
           "n": 17,
-          "pct": 5.48
+          "pct": 5.47
         },
         "3": {
           "n": 8,
-          "pct": 2.58
+          "pct": 2.57
         },
         "4": {
           "n": 0,
@@ -243,11 +243,11 @@
       "5": {
         "1": {
           "n": 36,
-          "pct": 11.61
+          "pct": 11.58
         },
         "2": {
           "n": 18,
-          "pct": 5.81
+          "pct": 5.79
         },
         "3": {
           "n": 5,

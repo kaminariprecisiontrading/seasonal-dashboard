@@ -4,15 +4,15 @@ const USDCAD_DATA = {
   "stats": {
     "asset": "USDCAD",
     "unit": "pips",
-    "as_of": "2026-12-04",
-    "n_days": 7501,
-    "n_weeks": 1506,
+    "as_of": "2026-12-17",
+    "n_days": 7510,
+    "n_weeks": 1508,
     "n_months": 348,
     "n_years": 29,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 7501,
+          "n": 7510,
           "mean": 94.8,
           "median": 84.0,
           "std": 51.6,
@@ -21,7 +21,7 @@ const USDCAD_DATA = {
           "mode_binned": {
             "bin_low": 53.9,
             "bin_high": 61.4,
-            "count": 647,
+            "count": 648,
             "pct_of_n": 8.6
           },
           "mode_raw": {
@@ -31,15 +31,15 @@ const USDCAD_DATA = {
             "n_values_tied": 1
           },
           "p05": 39.0,
-          "p10": 45.8,
-          "p20": 56.7,
-          "p25": 60.9,
+          "p10": 45.9,
+          "p20": 56.6,
+          "p25": 60.8,
           "p50": 84.0,
           "p75": 115.0,
           "p80": 124.0,
-          "p90": 154.2,
+          "p90": 154.0,
           "p95": 188.0,
-          "compression_threshold_pips": 56.7,
+          "compression_threshold_pips": 56.6,
           "expansion_threshold_pips": 124.0
         },
         "5y": {
@@ -64,27 +64,27 @@ const USDCAD_DATA = {
           "p05": 35.7,
           "p10": 41.0,
           "p20": 48.1,
-          "p25": 52.0,
+          "p25": 51.8,
           "p50": 69.0,
-          "p75": 93.0,
-          "p80": 100.5,
-          "p90": 124.6,
+          "p75": 92.8,
+          "p80": 100.3,
+          "p90": 124.8,
           "p95": 146.9,
           "compression_threshold_pips": 48.1,
-          "expansion_threshold_pips": 100.5
+          "expansion_threshold_pips": 100.3
         },
         "1y": {
           "n": 260,
-          "mean": 61.2,
+          "mean": 61.8,
           "median": 56.0,
-          "std": 23.4,
+          "std": 23.8,
           "min": 25.5,
           "max": 180.6,
           "mode_binned": {
-            "bin_low": 43.9,
-            "bin_high": 47.5,
-            "count": 27,
-            "pct_of_n": 10.4
+            "bin_low": 44.0,
+            "bin_high": 47.7,
+            "count": 28,
+            "pct_of_n": 10.8
           },
           "mode_raw": {
             "value": 47.3,
@@ -93,29 +93,29 @@ const USDCAD_DATA = {
             "n_values_tied": 1
           },
           "p05": 33.1,
-          "p10": 38.8,
-          "p20": 43.6,
-          "p25": 45.3,
+          "p10": 38.9,
+          "p20": 43.8,
+          "p25": 45.7,
           "p50": 56.0,
-          "p75": 70.5,
-          "p80": 76.2,
-          "p90": 92.5,
-          "p95": 105.0,
-          "compression_threshold_pips": 43.6,
-          "expansion_threshold_pips": 76.2
+          "p75": 72.3,
+          "p80": 77.6,
+          "p90": 93.5,
+          "p95": 106.1,
+          "compression_threshold_pips": 43.8,
+          "expansion_threshold_pips": 77.6
         },
         "3mo": {
           "n": 66,
-          "mean": 63.0,
-          "median": 59.3,
-          "std": 21.3,
+          "mean": 66.1,
+          "median": 60.0,
+          "std": 24.5,
           "min": 27.7,
-          "max": 132.3,
+          "max": 139.6,
           "mode_binned": {
-            "bin_low": 43.7,
-            "bin_high": 47.0,
-            "count": 8,
-            "pct_of_n": 12.1
+            "bin_low": 42.5,
+            "bin_high": 46.1,
+            "count": 9,
+            "pct_of_n": 13.6
           },
           "mode_raw": {
             "value": 43.5,
@@ -123,26 +123,26 @@ const USDCAD_DATA = {
             "pct_of_n": 3.0,
             "n_values_tied": 4
           },
-          "p05": 37.0,
-          "p10": 41.4,
-          "p20": 45.3,
-          "p25": 46.3,
-          "p50": 59.3,
-          "p75": 75.3,
-          "p80": 79.5,
-          "p90": 91.2,
-          "p95": 103.8,
-          "compression_threshold_pips": 45.3,
-          "expansion_threshold_pips": 79.5
+          "p05": 38.9,
+          "p10": 43.9,
+          "p20": 46.0,
+          "p25": 47.5,
+          "p50": 60.0,
+          "p75": 79.5,
+          "p80": 82.2,
+          "p90": 103.0,
+          "p95": 110.4,
+          "compression_threshold_pips": 46.0,
+          "expansion_threshold_pips": 82.2
         }
       },
       "latest_adr": {
-        "ADR_5": 69.0,
-        "ADR_14": 67.1,
-        "ADR_20": 66.3,
+        "ADR_5": 72.4,
+        "ADR_14": 77.8,
+        "ADR_20": 75.6,
         "fixed_multiple_thresholds": {
-          "compression_pips": 46.4,
-          "expansion_pips": 86.2,
+          "compression_pips": 52.9,
+          "expansion_pips": 98.3,
           "based_on": "ADR_20"
         }
       }
@@ -150,10 +150,10 @@ const USDCAD_DATA = {
     "weekly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 1506,
-          "mean": 209.9,
+          "n": 1508,
+          "mean": 209.8,
           "median": 187.9,
-          "std": 108.2,
+          "std": 108.1,
           "min": 47.5,
           "max": 1309.0,
           "mode_binned": {
@@ -171,20 +171,20 @@ const USDCAD_DATA = {
           "p05": 97.8,
           "p10": 112.0,
           "p20": 131.0,
-          "p25": 141.1,
+          "p25": 141.0,
           "p50": 187.9,
-          "p75": 247.5,
-          "p80": 266.8,
-          "p90": 326.0,
-          "p95": 394.5,
+          "p75": 247.3,
+          "p80": 266.7,
+          "p90": 325.8,
+          "p95": 394.3,
           "compression_threshold_pips": 131.0,
-          "expansion_threshold_pips": 266.8
+          "expansion_threshold_pips": 266.7
         },
         "5y": {
           "n": 261,
-          "mean": 172.6,
-          "median": 161.8,
-          "std": 68.3,
+          "mean": 172.1,
+          "median": 160.6,
+          "std": 68.2,
           "min": 59.5,
           "max": 523.4,
           "mode_binned": {
@@ -203,19 +203,19 @@ const USDCAD_DATA = {
           "p10": 99.6,
           "p20": 118.7,
           "p25": 122.6,
-          "p50": 161.8,
-          "p75": 215.5,
-          "p80": 226.9,
+          "p50": 160.6,
+          "p75": 211.9,
+          "p80": 225.4,
           "p90": 257.7,
           "p95": 287.0,
           "compression_threshold_pips": 118.7,
-          "expansion_threshold_pips": 226.9
+          "expansion_threshold_pips": 225.4
         },
         "1y": {
           "n": 53,
-          "mean": 146.0,
+          "mean": 146.7,
           "median": 137.1,
-          "std": 46.3,
+          "std": 46.7,
           "min": 74.0,
           "max": 257.7,
           "mode_binned": {
@@ -228,7 +228,7 @@ const USDCAD_DATA = {
             "value": 95.3,
             "count": 2,
             "pct_of_n": 3.8,
-            "n_values_tied": 2
+            "n_values_tied": 3
           },
           "p05": 87.5,
           "p10": 95.7,
@@ -237,21 +237,21 @@ const USDCAD_DATA = {
           "p50": 137.1,
           "p75": 175.9,
           "p80": 188.2,
-          "p90": 214.5,
+          "p90": 216.1,
           "p95": 226.6,
           "compression_threshold_pips": 99.8,
           "expansion_threshold_pips": 188.2
         },
         "3mo": {
           "n": 14,
-          "mean": 152.2,
+          "mean": 155.6,
           "median": 161.2,
-          "std": 36.6,
+          "std": 39.7,
           "min": 95.3,
-          "max": 208.1,
+          "max": 216.1,
           "mode_binned": {
-            "bin_low": 124.4,
-            "bin_high": 129.5,
+            "bin_low": 126.9,
+            "bin_high": 132.5,
             "count": 2,
             "pct_of_n": 14.3
           },
@@ -263,15 +263,15 @@ const USDCAD_DATA = {
           },
           "p05": 98.9,
           "p10": 105.4,
-          "p20": 121.0,
-          "p25": 124.9,
+          "p20": 122.4,
+          "p25": 127.3,
           "p50": 161.2,
-          "p75": 175.6,
-          "p80": 183.4,
-          "p90": 196.1,
-          "p95": 200.7,
-          "compression_threshold_pips": 121.0,
-          "expansion_threshold_pips": 183.4
+          "p75": 189.9,
+          "p80": 195.4,
+          "p90": 204.7,
+          "p95": 210.9,
+          "compression_threshold_pips": 122.4,
+          "expansion_threshold_pips": 195.4
         }
       }
     },
@@ -279,16 +279,16 @@ const USDCAD_DATA = {
       "windowed_distribution": {
         "full": {
           "n": 348,
-          "mean": 435.8,
+          "mean": 436.4,
           "median": 400.0,
-          "std": 215.9,
-          "min": 112.9,
+          "std": 215.3,
+          "min": 122.4,
           "max": 2469.0,
           "mode_binned": {
-            "bin_low": 346.5,
-            "bin_high": 374.5,
-            "count": 32,
-            "pct_of_n": 9.2
+            "bin_low": 292.3,
+            "bin_high": 320.2,
+            "count": 34,
+            "pct_of_n": 9.8
           },
           "mode_raw": {
             "value": 492.0,
@@ -296,109 +296,109 @@ const USDCAD_DATA = {
             "pct_of_n": 0.9,
             "n_values_tied": 2
           },
-          "p05": 206.6,
-          "p10": 245.5,
-          "p20": 293.4,
-          "p25": 309.2,
+          "p05": 208.7,
+          "p10": 246.4,
+          "p20": 294.3,
+          "p25": 310.5,
           "p50": 400.0,
           "p75": 498.4,
           "p80": 526.5,
           "p90": 640.7,
           "p95": 766.1,
-          "compression_threshold_pips": 293.4,
+          "compression_threshold_pips": 294.3,
           "expansion_threshold_pips": 526.5
         },
         "5y": {
           "n": 61,
-          "mean": 371.6,
+          "mean": 375.0,
           "median": 358.1,
-          "std": 132.4,
-          "min": 112.9,
+          "std": 128.3,
+          "min": 188.9,
           "max": 879.4,
           "mode_binned": {
-            "bin_low": 348.8,
-            "bin_high": 368.3,
+            "bin_low": 349.4,
+            "bin_high": 368.8,
             "count": 8,
             "pct_of_n": 13.1
           },
           "mode_raw": {
-            "value": 112.9,
+            "value": 188.9,
             "count": 1,
             "pct_of_n": 1.6,
             "n_values_tied": 61
           },
-          "p05": 193.2,
-          "p10": 203.2,
-          "p20": 247.9,
-          "p25": 294.7,
+          "p05": 194.2,
+          "p10": 220.7,
+          "p20": 258.3,
+          "p25": 301.6,
           "p50": 358.1,
           "p75": 455.0,
           "p80": 468.5,
           "p90": 482.7,
           "p95": 582.3,
-          "compression_threshold_pips": 247.9,
+          "compression_threshold_pips": 258.3,
           "expansion_threshold_pips": 468.5
         },
         "1y": {
           "n": 13,
-          "mean": 356.4,
+          "mean": 372.1,
           "median": 369.9,
-          "std": 109.0,
-          "min": 112.9,
+          "std": 82.5,
+          "min": 220.7,
           "max": 477.0,
           "mode_binned": {
-            "bin_low": 366.9,
-            "bin_high": 381.5,
+            "bin_low": 364.5,
+            "bin_high": 376.1,
             "count": 2,
             "pct_of_n": 15.4
           },
           "mode_raw": {
-            "value": 112.9,
+            "value": 220.7,
             "count": 1,
             "pct_of_n": 7.7,
             "n_values_tied": 13
           },
-          "p05": 177.6,
-          "p10": 226.1,
-          "p20": 276.7,
+          "p05": 237.0,
+          "p10": 261.6,
+          "p20": 317.8,
           "p25": 319.8,
           "p50": 369.9,
           "p75": 447.2,
           "p80": 451.9,
           "p90": 461.7,
           "p95": 468.8,
-          "compression_threshold_pips": 276.7,
+          "compression_threshold_pips": 317.8,
           "expansion_threshold_pips": 451.9
         },
         "3mo": {
           "n": 4,
-          "mean": 350.8,
+          "mean": 401.6,
           "median": 406.6,
-          "std": 166.8,
-          "min": 112.9,
+          "std": 76.8,
+          "min": 316.4,
           "max": 477.0,
           "mode_binned": {
-            "bin_low": 344.1,
-            "bin_high": 360.3,
+            "bin_low": 352.9,
+            "bin_high": 360.4,
             "count": 1,
             "pct_of_n": 25.0
           },
           "mode_raw": {
-            "value": 112.9,
+            "value": 316.4,
             "count": 1,
             "pct_of_n": 25.0,
             "n_values_tied": 4
           },
-          "p05": 149.7,
-          "p10": 186.5,
-          "p20": 260.0,
-          "p25": 296.8,
+          "p05": 322.7,
+          "p10": 328.9,
+          "p20": 341.4,
+          "p25": 347.7,
           "p50": 406.6,
           "p75": 460.5,
           "p80": 463.8,
           "p90": 470.4,
           "p95": 473.7,
-          "compression_threshold_pips": 260.0,
+          "compression_threshold_pips": 341.4,
           "expansion_threshold_pips": 463.8
         }
       }
@@ -406,9 +406,9 @@ const USDCAD_DATA = {
     "yearly_range": {
       "distribution": {
         "n": 29,
-        "mean": 1552.7,
+        "mean": 1556.4,
         "median": 1253.4,
-        "std": 738.8,
+        "std": 735.7,
         "min": 710.7,
         "max": 3306.0,
         "mode_binned": {
@@ -425,8 +425,8 @@ const USDCAD_DATA = {
         },
         "p05": 809.2,
         "p10": 858.6,
-        "p20": 924.9,
-        "p25": 956.8,
+        "p20": 944.8,
+        "p25": 1010.7,
         "p50": 1253.4,
         "p75": 1979.9,
         "p80": 2252.9,
@@ -437,7 +437,7 @@ const USDCAD_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7241,
+          "n": 7250,
           "mode_bucket_start_utc": "14:00",
           "mode_bucket_end_utc": "14:30",
           "mode_bucket_pct_of_days": 4.4,
@@ -487,8 +487,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "04:00",
-              "count": 42,
-              "pct": 0.58
+              "count": 43,
+              "pct": 0.59
             },
             {
               "bucket_start_utc": "04:30",
@@ -528,7 +528,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "08:00",
               "count": 133,
-              "pct": 1.84
+              "pct": 1.83
             },
             {
               "bucket_start_utc": "08:30",
@@ -558,7 +558,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "11:00",
               "count": 162,
-              "pct": 2.24
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "11:30",
@@ -567,8 +567,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 222,
-              "pct": 3.07
+              "count": 223,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "12:30",
@@ -578,12 +578,12 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "13:00",
               "count": 283,
-              "pct": 3.91
+              "pct": 3.9
             },
             {
               "bucket_start_utc": "13:30",
               "count": 293,
-              "pct": 4.05
+              "pct": 4.04
             },
             {
               "bucket_start_utc": "14:00",
@@ -597,23 +597,23 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 250,
-              "pct": 3.45
+              "count": 251,
+              "pct": 3.46
             },
             {
               "bucket_start_utc": "15:30",
               "count": 230,
-              "pct": 3.18
+              "pct": 3.17
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 163,
-              "pct": 2.25
+              "count": 164,
+              "pct": 2.26
             },
             {
               "bucket_start_utc": "16:30",
               "count": 180,
-              "pct": 2.49
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "17:00",
@@ -623,12 +623,12 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "17:30",
               "count": 170,
-              "pct": 2.35
+              "pct": 2.34
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 153,
-              "pct": 2.11
+              "count": 154,
+              "pct": 2.12
             },
             {
               "bucket_start_utc": "18:30",
@@ -637,13 +637,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 173,
-              "pct": 2.39
+              "count": 174,
+              "pct": 2.4
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 191,
-              "pct": 2.64
+              "count": 193,
+              "pct": 2.66
             },
             {
               "bucket_start_utc": "20:00",
@@ -653,7 +653,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "20:30",
               "count": 220,
-              "pct": 3.04
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:00",
@@ -667,8 +667,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 182,
-              "pct": 2.51
+              "count": 183,
+              "pct": 2.52
             },
             {
               "bucket_start_utc": "22:30",
@@ -692,19 +692,19 @@ const USDCAD_DATA = {
           "mode_bucket_start_utc": "14:00",
           "mode_bucket_end_utc": "14:30",
           "mode_bucket_pct_of_days": 4.7,
-          "circular_mean_utc": "16:41",
+          "circular_mean_utc": "16:40",
           "circular_median_utc": "16:10",
-          "concentration_R": 0.301,
+          "concentration_R": 0.303,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
-              "count": 30,
-              "pct": 2.31
+              "count": 29,
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "00:30",
-              "count": 28,
-              "pct": 2.16
+              "count": 27,
+              "pct": 2.08
             },
             {
               "bucket_start_utc": "01:00",
@@ -723,8 +723,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "02:30",
-              "count": 10,
-              "pct": 0.77
+              "count": 9,
+              "pct": 0.69
             },
             {
               "bucket_start_utc": "03:00",
@@ -738,8 +738,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "04:00",
-              "count": 11,
-              "pct": 0.85
+              "count": 12,
+              "pct": 0.92
             },
             {
               "bucket_start_utc": "04:30",
@@ -818,8 +818,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 21,
-              "pct": 1.62
+              "count": 22,
+              "pct": 1.69
             },
             {
               "bucket_start_utc": "12:30",
@@ -843,13 +843,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 55,
-              "pct": 4.24
+              "count": 54,
+              "pct": 4.16
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 46,
-              "pct": 3.54
+              "count": 47,
+              "pct": 3.62
             },
             {
               "bucket_start_utc": "15:30",
@@ -878,8 +878,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 32,
-              "pct": 2.47
+              "count": 33,
+              "pct": 2.54
             },
             {
               "bucket_start_utc": "18:30",
@@ -893,8 +893,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 38,
-              "pct": 2.93
+              "count": 39,
+              "pct": 3.0
             },
             {
               "bucket_start_utc": "20:00",
@@ -903,8 +903,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 53,
-              "pct": 4.08
+              "count": 52,
+              "pct": 4.01
             },
             {
               "bucket_start_utc": "21:00",
@@ -913,13 +913,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 26,
-              "pct": 2.0
+              "count": 25,
+              "pct": 1.93
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 28,
-              "pct": 2.16
+              "count": 29,
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "22:30",
@@ -942,10 +942,10 @@ const USDCAD_DATA = {
           "n": 260,
           "mode_bucket_start_utc": "15:00",
           "mode_bucket_end_utc": "15:30",
-          "mode_bucket_pct_of_days": 4.6,
+          "mode_bucket_pct_of_days": 5.0,
           "circular_mean_utc": "17:54",
           "circular_median_utc": "17:40",
-          "concentration_R": 0.282,
+          "concentration_R": 0.289,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -964,8 +964,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "02:00",
@@ -989,8 +989,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "04:00",
-              "count": 3,
-              "pct": 1.15
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "04:30",
@@ -1024,8 +1024,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "08:00",
@@ -1069,8 +1069,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "12:30",
@@ -1079,8 +1079,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "13:30",
@@ -1094,13 +1094,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 8,
-              "pct": 3.08
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 12,
-              "pct": 4.62
+              "count": 13,
+              "pct": 5.0
             },
             {
               "bucket_start_utc": "15:30",
@@ -1109,13 +1109,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "17:00",
@@ -1134,18 +1134,18 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "18:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "20:00",
@@ -1159,8 +1159,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "21:30",
@@ -1169,8 +1169,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "22:30",
@@ -1184,8 +1184,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 1,
+              "pct": 0.38
             }
           ]
         },
@@ -1194,9 +1194,9 @@ const USDCAD_DATA = {
           "mode_bucket_start_utc": "21:30",
           "mode_bucket_end_utc": "22:00",
           "mode_bucket_pct_of_days": 7.6,
-          "circular_mean_utc": "18:05",
-          "circular_median_utc": "17:40",
-          "concentration_R": 0.29,
+          "circular_mean_utc": "18:45",
+          "circular_median_utc": "19:00",
+          "concentration_R": 0.326,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1225,8 +1225,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "02:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "03:00",
@@ -1240,8 +1240,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "04:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "04:30",
@@ -1305,8 +1305,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "10:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "11:00",
@@ -1320,13 +1320,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 4,
-              "pct": 6.06
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "13:00",
@@ -1340,8 +1340,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 4,
-              "pct": 6.06
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "14:30",
@@ -1350,8 +1350,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 4,
-              "pct": 6.06
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "15:30",
@@ -1360,8 +1360,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "16:30",
@@ -1380,8 +1380,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "18:30",
@@ -1395,13 +1395,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "20:30",
@@ -1420,8 +1420,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "22:30",
@@ -1443,15 +1443,15 @@ const USDCAD_DATA = {
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 2157,
+          "n": 2159,
           "pct": 29.8
         },
         "New_York": {
-          "n": 1699,
+          "n": 1704,
           "pct": 23.5
         },
         "Asian": {
-          "n": 1374,
+          "n": 1375,
           "pct": 19.0
         },
         "London": {
@@ -1459,7 +1459,7 @@ const USDCAD_DATA = {
           "pct": 15.1
         },
         "Other": {
-          "n": 653,
+          "n": 654,
           "pct": 9.0
         },
         "Asian_London_Overlap": {
@@ -1471,13 +1471,13 @@ const USDCAD_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7241,
+          "n": 7250,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 6.0,
           "circular_mean_utc": "15:38",
           "circular_median_utc": "15:00",
-          "concentration_R": 0.26,
+          "concentration_R": 0.259,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1492,7 +1492,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "01:00",
               "count": 83,
-              "pct": 1.15
+              "pct": 1.14
             },
             {
               "bucket_start_utc": "01:30",
@@ -1537,12 +1537,12 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "05:30",
               "count": 88,
-              "pct": 1.22
+              "pct": 1.21
             },
             {
               "bucket_start_utc": "06:00",
               "count": 138,
-              "pct": 1.91
+              "pct": 1.9
             },
             {
               "bucket_start_utc": "06:30",
@@ -1552,7 +1552,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "07:00",
               "count": 138,
-              "pct": 1.91
+              "pct": 1.9
             },
             {
               "bucket_start_utc": "07:30",
@@ -1566,13 +1566,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 102,
-              "pct": 1.41
+              "count": 103,
+              "pct": 1.42
             },
             {
               "bucket_start_utc": "09:00",
               "count": 130,
-              "pct": 1.8
+              "pct": 1.79
             },
             {
               "bucket_start_utc": "09:30",
@@ -1581,8 +1581,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 145,
-              "pct": 2.0
+              "count": 146,
+              "pct": 2.01
             },
             {
               "bucket_start_utc": "10:30",
@@ -1607,7 +1607,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "12:30",
               "count": 301,
-              "pct": 4.16
+              "pct": 4.15
             },
             {
               "bucket_start_utc": "13:00",
@@ -1626,8 +1626,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 253,
-              "pct": 3.49
+              "count": 255,
+              "pct": 3.52
             },
             {
               "bucket_start_utc": "15:00",
@@ -1642,7 +1642,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "16:00",
               "count": 170,
-              "pct": 2.35
+              "pct": 2.34
             },
             {
               "bucket_start_utc": "16:30",
@@ -1652,7 +1652,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "17:00",
               "count": 146,
-              "pct": 2.02
+              "pct": 2.01
             },
             {
               "bucket_start_utc": "17:30",
@@ -1667,7 +1667,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "18:30",
               "count": 175,
-              "pct": 2.42
+              "pct": 2.41
             },
             {
               "bucket_start_utc": "19:00",
@@ -1677,7 +1677,7 @@ const USDCAD_DATA = {
             {
               "bucket_start_utc": "19:30",
               "count": 180,
-              "pct": 2.49
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "20:00",
@@ -1691,8 +1691,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 434,
-              "pct": 5.99
+              "count": 435,
+              "pct": 6.0
             },
             {
               "bucket_start_utc": "21:30",
@@ -1701,13 +1701,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 269,
-              "pct": 3.71
+              "count": 271,
+              "pct": 3.74
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 85,
-              "pct": 1.17
+              "count": 87,
+              "pct": 1.2
             },
             {
               "bucket_start_utc": "23:00",
@@ -1725,10 +1725,10 @@ const USDCAD_DATA = {
           "n": 1298,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
-          "mode_bucket_pct_of_days": 10.8,
+          "mode_bucket_pct_of_days": 10.9,
           "circular_mean_utc": "17:29",
           "circular_median_utc": "17:10",
-          "concentration_R": 0.312,
+          "concentration_R": 0.311,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1747,8 +1747,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 14,
-              "pct": 1.08
+              "count": 13,
+              "pct": 1.0
             },
             {
               "bucket_start_utc": "02:00",
@@ -1817,8 +1817,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 18,
-              "pct": 1.39
+              "count": 19,
+              "pct": 1.46
             },
             {
               "bucket_start_utc": "09:00",
@@ -1832,8 +1832,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 23,
-              "pct": 1.77
+              "count": 24,
+              "pct": 1.85
             },
             {
               "bucket_start_utc": "10:30",
@@ -1867,8 +1867,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 58,
-              "pct": 4.47
+              "count": 57,
+              "pct": 4.39
             },
             {
               "bucket_start_utc": "14:00",
@@ -1877,8 +1877,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 65,
-              "pct": 5.01
+              "count": 66,
+              "pct": 5.08
             },
             {
               "bucket_start_utc": "15:00",
@@ -1887,13 +1887,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 37,
-              "pct": 2.85
+              "count": 36,
+              "pct": 2.77
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 29,
-              "pct": 2.23
+              "count": 28,
+              "pct": 2.16
             },
             {
               "bucket_start_utc": "16:30",
@@ -1942,13 +1942,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 140,
-              "pct": 10.79
+              "count": 141,
+              "pct": 10.86
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 46,
-              "pct": 3.54
+              "count": 44,
+              "pct": 3.39
             },
             {
               "bucket_start_utc": "22:00",
@@ -1957,8 +1957,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 10,
-              "pct": 0.77
+              "count": 12,
+              "pct": 0.92
             },
             {
               "bucket_start_utc": "23:00",
@@ -1976,10 +1976,10 @@ const USDCAD_DATA = {
           "n": 260,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
-          "mode_bucket_pct_of_days": 14.2,
-          "circular_mean_utc": "17:50",
-          "circular_median_utc": "17:00",
-          "concentration_R": 0.358,
+          "mode_bucket_pct_of_days": 14.6,
+          "circular_mean_utc": "18:02",
+          "circular_median_utc": "18:30",
+          "concentration_R": 0.345,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2068,8 +2068,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "09:00",
@@ -2083,8 +2083,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "10:30",
@@ -2108,13 +2108,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 10,
-              "pct": 3.85
+              "count": 9,
+              "pct": 3.46
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "13:30",
@@ -2128,8 +2128,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 16,
-              "pct": 6.15
+              "count": 15,
+              "pct": 5.77
             },
             {
               "bucket_start_utc": "15:00",
@@ -2138,13 +2138,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 8,
-              "pct": 3.08
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "16:30",
@@ -2188,28 +2188,28 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 11,
-              "pct": 4.23
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 37,
-              "pct": 14.23
+              "count": 38,
+              "pct": 14.62
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 16,
-              "pct": 6.15
+              "count": 15,
+              "pct": 5.77
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 20,
-              "pct": 7.69
+              "count": 22,
+              "pct": 8.46
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "23:00",
@@ -2227,10 +2227,10 @@ const USDCAD_DATA = {
           "n": 66,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
-          "mode_bucket_pct_of_days": 19.7,
-          "circular_mean_utc": "17:46",
-          "circular_median_utc": "20:40",
-          "concentration_R": 0.329,
+          "mode_bucket_pct_of_days": 15.2,
+          "circular_mean_utc": "17:38",
+          "circular_median_utc": "15:10",
+          "concentration_R": 0.286,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2319,8 +2319,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:00",
@@ -2334,8 +2334,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "10:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "10:30",
@@ -2354,8 +2354,8 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "12:30",
@@ -2374,13 +2374,13 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 4,
-              "pct": 6.06
+              "count": 5,
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "15:00",
@@ -2444,23 +2444,23 @@ const USDCAD_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 13,
-              "pct": 19.7
+              "count": 10,
+              "pct": 15.15
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 5,
-              "pct": 7.58
+              "count": 7,
+              "pct": 10.61
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "23:00",
@@ -2477,7 +2477,7 @@ const USDCAD_DATA = {
       },
       "session_distribution": {
         "London_NY_Overlap": {
-          "n": 1950,
+          "n": 1952,
           "pct": 26.9
         },
         "New_York": {
@@ -2489,11 +2489,11 @@ const USDCAD_DATA = {
           "pct": 16.4
         },
         "London": {
-          "n": 1166,
+          "n": 1168,
           "pct": 16.1
         },
         "Other": {
-          "n": 961,
+          "n": 966,
           "pct": 13.3
         },
         "Asian_London_Overlap": {
@@ -2503,9 +2503,9 @@ const USDCAD_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 7241,
-      "same_session_n": 458,
-      "same_session_pct": 6.33,
+      "n_days": 7250,
+      "same_session_n": 460,
+      "same_session_pct": 6.34,
       "pairs": {
         "Asian": {
           "Asian": {
@@ -2522,11 +2522,11 @@ const USDCAD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 535,
-            "pct": 7.39
+            "pct": 7.38
           },
           "New_York": {
             "n": 446,
-            "pct": 6.16
+            "pct": 6.15
           },
           "Other": {
             "n": 39,
@@ -2561,8 +2561,8 @@ const USDCAD_DATA = {
         },
         "London": {
           "Asian": {
-            "n": 169,
-            "pct": 2.33
+            "n": 170,
+            "pct": 2.34
           },
           "Asian_London_Overlap": {
             "n": 22,
@@ -2570,14 +2570,14 @@ const USDCAD_DATA = {
           },
           "London": {
             "n": 46,
-            "pct": 0.64
+            "pct": 0.63
           },
           "London_NY_Overlap": {
             "n": 395,
-            "pct": 5.46
+            "pct": 5.45
           },
           "New_York": {
-            "n": 419,
+            "n": 420,
             "pct": 5.79
           },
           "Other": {
@@ -2588,7 +2588,7 @@ const USDCAD_DATA = {
         "London_NY_Overlap": {
           "Asian": {
             "n": 568,
-            "pct": 7.84
+            "pct": 7.83
           },
           "Asian_London_Overlap": {
             "n": 103,
@@ -2596,37 +2596,37 @@ const USDCAD_DATA = {
           },
           "London": {
             "n": 344,
-            "pct": 4.75
+            "pct": 4.74
           },
           "London_NY_Overlap": {
-            "n": 290,
-            "pct": 4.0
+            "n": 291,
+            "pct": 4.01
           },
           "New_York": {
-            "n": 396,
-            "pct": 5.47
+            "n": 397,
+            "pct": 5.48
           },
           "Other": {
             "n": 249,
-            "pct": 3.44
+            "pct": 3.43
           }
         },
         "New_York": {
           "Asian": {
             "n": 529,
-            "pct": 7.31
+            "pct": 7.3
           },
           "Asian_London_Overlap": {
             "n": 112,
-            "pct": 1.55
+            "pct": 1.54
           },
           "London": {
             "n": 398,
-            "pct": 5.5
+            "pct": 5.49
           },
           "London_NY_Overlap": {
             "n": 403,
-            "pct": 5.57
+            "pct": 5.56
           },
           "New_York": {
             "n": 53,
@@ -2634,13 +2634,13 @@ const USDCAD_DATA = {
           },
           "Other": {
             "n": 191,
-            "pct": 2.64
+            "pct": 2.63
           }
         },
         "Other": {
           "Asian": {
             "n": 75,
-            "pct": 1.04
+            "pct": 1.03
           },
           "Asian_London_Overlap": {
             "n": 14,
@@ -2651,22 +2651,22 @@ const USDCAD_DATA = {
             "pct": 2.07
           },
           "London_NY_Overlap": {
-            "n": 403,
+            "n": 404,
             "pct": 5.57
           },
           "New_York": {
-            "n": 274,
-            "pct": 3.78
+            "n": 277,
+            "pct": 3.82
           },
           "Other": {
-            "n": 45,
-            "pct": 0.62
+            "n": 46,
+            "pct": 0.63
           }
         }
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 7241,
+      "n_days": 7250,
       "same_hour_n": 34,
       "same_hour_pct": 0.47,
       "pairs": {
@@ -2729,7 +2729,7 @@ const USDCAD_DATA = {
           },
           "14": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "15": {
             "n": 14,
@@ -3532,8 +3532,8 @@ const USDCAD_DATA = {
             "pct": 0.21
           },
           "19": {
-            "n": 13,
-            "pct": 0.18
+            "n": 14,
+            "pct": 0.19
           },
           "20": {
             "n": 20,
@@ -3668,8 +3668,8 @@ const USDCAD_DATA = {
             "pct": 0.06
           },
           "4": {
-            "n": 4,
-            "pct": 0.06
+            "n": 5,
+            "pct": 0.07
           },
           "5": {
             "n": 4,
@@ -3705,7 +3705,7 @@ const USDCAD_DATA = {
           },
           "13": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "14": {
             "n": 22,
@@ -3725,7 +3725,7 @@ const USDCAD_DATA = {
           },
           "18": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "19": {
             "n": 31,
@@ -3815,7 +3815,7 @@ const USDCAD_DATA = {
           },
           "16": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "17": {
             "n": 22,
@@ -4092,8 +4092,8 @@ const USDCAD_DATA = {
             "pct": 0.39
           },
           "12": {
-            "n": 38,
-            "pct": 0.52
+            "n": 39,
+            "pct": 0.54
           },
           "13": {
             "n": 17,
@@ -4120,8 +4120,8 @@ const USDCAD_DATA = {
             "pct": 0.19
           },
           "19": {
-            "n": 24,
-            "pct": 0.33
+            "n": 25,
+            "pct": 0.34
           },
           "20": {
             "n": 16,
@@ -4281,7 +4281,7 @@ const USDCAD_DATA = {
           },
           "10": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "11": {
             "n": 21,
@@ -4387,7 +4387,7 @@ const USDCAD_DATA = {
           },
           "12": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "13": {
             "n": 22,
@@ -4489,7 +4489,7 @@ const USDCAD_DATA = {
           },
           "13": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "14": {
             "n": 19,
@@ -4681,7 +4681,7 @@ const USDCAD_DATA = {
           },
           "12": {
             "n": 46,
-            "pct": 0.64
+            "pct": 0.63
           },
           "13": {
             "n": 32,
@@ -4787,11 +4787,11 @@ const USDCAD_DATA = {
           },
           "14": {
             "n": 67,
-            "pct": 0.93
+            "pct": 0.92
           },
           "15": {
             "n": 54,
-            "pct": 0.75
+            "pct": 0.74
           },
           "16": {
             "n": 29,
@@ -4818,8 +4818,8 @@ const USDCAD_DATA = {
             "pct": 0.11
           },
           "22": {
-            "n": 14,
-            "pct": 0.19
+            "n": 15,
+            "pct": 0.21
           },
           "23": {
             "n": 16,
@@ -4888,24 +4888,24 @@ const USDCAD_DATA = {
             "pct": 0.62
           },
           "15": {
-            "n": 39,
-            "pct": 0.54
+            "n": 40,
+            "pct": 0.55
           },
           "16": {
-            "n": 21,
-            "pct": 0.29
+            "n": 22,
+            "pct": 0.3
           },
           "17": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "18": {
-            "n": 24,
-            "pct": 0.33
+            "n": 25,
+            "pct": 0.34
           },
           "19": {
-            "n": 19,
-            "pct": 0.26
+            "n": 20,
+            "pct": 0.28
           },
           "20": {
             "n": 28,
@@ -5032,10 +5032,10 @@ const USDCAD_DATA = {
         "extreme_in_release_window_pct": 34.7
       },
       "other_fridays": {
-        "n": 1116,
+        "n": 1117,
         "mean_range_pips": 96.0,
         "median_range_pips": 86.0,
-        "extreme_in_release_window_pct": 31.4
+        "extreme_in_release_window_pct": 31.3
       },
       "all_days_mean_range_pips": 94.7,
       "release_window_minutes_before": 15,
@@ -5045,20 +5045,20 @@ const USDCAD_DATA = {
       "Friday": 421,
       "Monday": 385,
       "Tuesday": 264,
-      "Thursday": 230,
-      "Wednesday": 206
+      "Thursday": 231,
+      "Wednesday": 207
     },
     "weekly_low_day": {
       "Friday": 433,
-      "Monday": 403,
+      "Monday": 405,
       "Thursday": 244,
       "Tuesday": 226,
       "Wednesday": 200
     },
     "monthly_high_week_of_month": {
-      "1": 118,
+      "1": 117,
       "2": 38,
-      "3": 67,
+      "3": 68,
       "4": 73,
       "5": 52
     },
@@ -5077,8 +5077,8 @@ const USDCAD_DATA = {
       "6": 1,
       "8": 1,
       "10": 3,
-      "11": 3,
-      "12": 7
+      "11": 2,
+      "12": 8
     },
     "yearly_low_month": {
       "1": 8,
@@ -5110,8 +5110,7 @@ const USDCAD_DATA = {
       "41": 1,
       "44": 2,
       "46": 1,
-      "48": 1,
-      "51": 5,
+      "51": 6,
       "52": 1
     },
     "yearly_low_week": {
@@ -5139,20 +5138,20 @@ const USDCAD_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 7442,
+    "n_labeled_days": 7451,
     "n_data_gap_days": 10,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 4311,
-        "pct": 57.93
+        "n": 4315,
+        "pct": 57.91
       },
       "Compression Day": {
         "n": 1372,
-        "pct": 18.44
+        "pct": 18.41
       },
       "Volatile Day": {
-        "n": 677,
+        "n": 678,
         "pct": 9.1
       },
       "Trend Day (Down)": {
@@ -5160,12 +5159,12 @@ const USDCAD_DATA = {
         "pct": 4.35
       },
       "Trend Day (Up)": {
-        "n": 292,
-        "pct": 3.92
+        "n": 294,
+        "pct": 3.95
       },
       "Volatile Reversal Day": {
-        "n": 217,
-        "pct": 2.92
+        "n": 219,
+        "pct": 2.94
       },
       "Quiet Drift Day (Down)": {
         "n": 155,
@@ -5178,9 +5177,9 @@ const USDCAD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
-        "Late_Push": 2157,
-        "Late_Resolution": 1435,
-        "Fade_Risk": 543,
+        "Late_Push": 2159,
+        "Late_Resolution": 1436,
+        "Fade_Risk": 544,
         "Insufficient_History": 100,
         "Early_Resolution": 76
       },
@@ -5192,7 +5191,7 @@ const USDCAD_DATA = {
         "Insufficient_History": 33
       },
       "Volatile Day": {
-        "Late_Push": 437,
+        "Late_Push": 438,
         "Late_Resolution": 162,
         "Fade_Risk": 35,
         "Insufficient_History": 30,
@@ -5206,7 +5205,7 @@ const USDCAD_DATA = {
         "Fade_Risk": 2
       },
       "Trend Day (Up)": {
-        "Late_Push": 184,
+        "Late_Push": 186,
         "Late_Resolution": 87,
         "Insufficient_History": 18,
         "Fade_Risk": 2,
@@ -5214,8 +5213,8 @@ const USDCAD_DATA = {
       },
       "Volatile Reversal Day": {
         "Late_Push": 106,
-        "Fade_Risk": 54,
-        "Late_Resolution": 46,
+        "Fade_Risk": 55,
+        "Late_Resolution": 47,
         "Insufficient_History": 8,
         "Early_Resolution": 3
       },
@@ -5255,21 +5254,21 @@ const USDCAD_DATA = {
         "median": 149.0
       },
       "Trend Day (Up)": {
-        "mean": 161.9,
-        "median": 146.9
+        "mean": 161.6,
+        "median": 146.6
       },
       "Volatile Day": {
-        "mean": 156.5,
+        "mean": 156.4,
         "median": 142.0
       },
       "Volatile Reversal Day": {
-        "mean": 153.7,
+        "mean": 153.4,
         "median": 135.3
       }
     },
     "nfp": {
       "n_nfp_days": 339,
-      "n_other_fridays": 1147,
+      "n_other_fridays": 1148,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 185,
@@ -5323,13 +5322,13 @@ const USDCAD_DATA = {
       "other_friday_profile_distribution": {
         "Normal Day": {
           "n": 680,
-          "pct": 59.29,
+          "pct": 59.23,
           "mean_range_pips": 89.5,
           "median_range_pips": 85.3
         },
         "Compression Day": {
           "n": 189,
-          "pct": 16.48,
+          "pct": 16.46,
           "mean_range_pips": 52.2,
           "median_range_pips": 50.0
         },
@@ -5352,10 +5351,10 @@ const USDCAD_DATA = {
           "median_range_pips": 141.1
         },
         "Volatile Reversal Day": {
-          "n": 39,
-          "pct": 3.4,
-          "mean_range_pips": 157.3,
-          "median_range_pips": 134.0
+          "n": 40,
+          "pct": 3.48,
+          "mean_range_pips": 155.5,
+          "median_range_pips": 133.0
         },
         "Quiet Drift Day (Down)": {
           "n": 20,
@@ -5374,21 +5373,21 @@ const USDCAD_DATA = {
     "asset": "USDCAD"
   },
   "weekly": {
-    "n_labeled_weeks": 1491,
+    "n_labeled_weeks": 1493,
     "n_short_weeks": 1,
     "n_insufficient_history_weeks": 14,
     "profile_distribution": {
       "Normal Week": {
-        "n": 869,
-        "pct": 58.28
+        "n": 870,
+        "pct": 58.27
       },
       "Compression Week": {
         "n": 264,
-        "pct": 17.71
+        "pct": 17.68
       },
       "Volatile Week": {
-        "n": 129,
-        "pct": 8.65
+        "n": 130,
+        "pct": 8.71
       },
       "Trend Week (Down)": {
         "n": 61,
@@ -5396,7 +5395,7 @@ const USDCAD_DATA = {
       },
       "Volatile Reversal Week": {
         "n": 59,
-        "pct": 3.96
+        "pct": 3.95
       },
       "Trend Week (Up)": {
         "n": 53,
@@ -5404,7 +5403,7 @@ const USDCAD_DATA = {
       },
       "Quiet Drift Week (Down)": {
         "n": 32,
-        "pct": 2.15
+        "pct": 2.14
       },
       "Quiet Drift Week (Up)": {
         "n": 24,
@@ -5413,7 +5412,7 @@ const USDCAD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Week": {
-        "Late_Push": 523,
+        "Late_Push": 524,
         "Late_Resolution": 181,
         "Fade_Risk": 117,
         "Early_Resolution": 48
@@ -5425,7 +5424,7 @@ const USDCAD_DATA = {
         "Early_Resolution": 30
       },
       "Volatile Week": {
-        "Late_Push": 101,
+        "Late_Push": 102,
         "Late_Resolution": 19,
         "Fade_Risk": 5,
         "Early_Resolution": 4
@@ -5458,7 +5457,7 @@ const USDCAD_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Week": {
-        "Spread": 705,
+        "Spread": 706,
         "Adjacent": 145,
         "Same_Day": 19
       },
@@ -5468,7 +5467,7 @@ const USDCAD_DATA = {
         "Same_Day": 6
       },
       "Volatile Week": {
-        "Spread": 120,
+        "Spread": 121,
         "Adjacent": 8,
         "Same_Day": 1
       },
@@ -5502,7 +5501,7 @@ const USDCAD_DATA = {
         "median": 121.3
       },
       "Normal Week": {
-        "mean": 198.3,
+        "mean": 198.2,
         "median": 187.0
       },
       "Quiet Drift Week (Down)": {
@@ -5526,12 +5525,12 @@ const USDCAD_DATA = {
         "median": 287.1
       },
       "Volatile Week": {
-        "mean": 346.0,
-        "median": 308.0
+        "mean": 345.0,
+        "median": 306.8
       }
     },
     "weekday_pair_distribution": {
-      "n_weeks": 1505,
+      "n_weeks": 1507,
       "same_day_n": 33,
       "same_day_pct": 2.19,
       "pairs": {
@@ -5545,16 +5544,16 @@ const USDCAD_DATA = {
             "pct": 2.99
           },
           "Wednesday": {
-            "n": 71,
-            "pct": 4.72
+            "n": 72,
+            "pct": 4.78
           },
           "Thursday": {
-            "n": 95,
-            "pct": 6.31
+            "n": 96,
+            "pct": 6.37
           },
           "Friday": {
             "n": 183,
-            "pct": 12.16
+            "pct": 12.14
           }
         },
         "Tuesday": {
@@ -5572,11 +5571,11 @@ const USDCAD_DATA = {
           },
           "Thursday": {
             "n": 60,
-            "pct": 3.99
+            "pct": 3.98
           },
           "Friday": {
             "n": 105,
-            "pct": 6.98
+            "pct": 6.97
           }
         },
         "Wednesday": {
@@ -5586,11 +5585,11 @@ const USDCAD_DATA = {
           },
           "Tuesday": {
             "n": 18,
-            "pct": 1.2
+            "pct": 1.19
           },
           "Wednesday": {
             "n": 7,
-            "pct": 0.47
+            "pct": 0.46
           },
           "Thursday": {
             "n": 33,
@@ -5604,11 +5603,11 @@ const USDCAD_DATA = {
         "Thursday": {
           "Monday": {
             "n": 105,
-            "pct": 6.98
+            "pct": 6.97
           },
           "Tuesday": {
             "n": 68,
-            "pct": 4.52
+            "pct": 4.51
           },
           "Wednesday": {
             "n": 22,
@@ -5620,21 +5619,21 @@ const USDCAD_DATA = {
           },
           "Friday": {
             "n": 46,
-            "pct": 3.06
+            "pct": 3.05
           }
         },
         "Friday": {
           "Monday": {
             "n": 176,
-            "pct": 11.69
+            "pct": 11.68
           },
           "Tuesday": {
             "n": 127,
-            "pct": 8.44
+            "pct": 8.43
           },
           "Wednesday": {
             "n": 82,
-            "pct": 5.45
+            "pct": 5.44
           },
           "Thursday": {
             "n": 39,
@@ -5652,37 +5651,37 @@ const USDCAD_DATA = {
     "asset": "USDCAD"
   },
   "monthly": {
-    "n_labeled_months": 337,
-    "n_short_months": 2,
+    "n_labeled_months": 338,
+    "n_short_months": 1,
     "n_insufficient_history_months": 9,
     "profile_distribution": {
       "Normal Month": {
-        "n": 197,
-        "pct": 58.46
+        "n": 198,
+        "pct": 58.58
       },
       "Compression Month": {
         "n": 53,
-        "pct": 15.73
+        "pct": 15.68
       },
       "Volatile Month": {
         "n": 26,
-        "pct": 7.72
+        "pct": 7.69
       },
       "Trend Month (Down)": {
         "n": 16,
-        "pct": 4.75
+        "pct": 4.73
       },
       "Volatile Reversal Month": {
         "n": 14,
-        "pct": 4.15
+        "pct": 4.14
       },
       "Quiet Drift Month (Down)": {
         "n": 13,
-        "pct": 3.86
+        "pct": 3.85
       },
       "Trend Month (Up)": {
         "n": 13,
-        "pct": 3.86
+        "pct": 3.85
       },
       "Quiet Drift Month (Up)": {
         "n": 5,
@@ -5691,7 +5690,7 @@ const USDCAD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Month": {
-        "Late_Push": 132,
+        "Late_Push": 133,
         "Fade_Risk": 28,
         "Late_Resolution": 26,
         "Early_Resolution": 11
@@ -5731,7 +5730,7 @@ const USDCAD_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Month": {
-        "Spread": 172,
+        "Spread": 173,
         "Adjacent": 22,
         "Same_Week": 3
       },
@@ -5771,8 +5770,8 @@ const USDCAD_DATA = {
         "median": 271.1
       },
       "Normal Month": {
-        "mean": 411.1,
-        "median": 401.7
+        "mean": 410.6,
+        "median": 401.5
       },
       "Quiet Drift Month (Down)": {
         "mean": 288.8,
@@ -5800,36 +5799,36 @@ const USDCAD_DATA = {
       }
     },
     "week_of_month_pair_distribution": {
-      "n_months": 346,
+      "n_months": 347,
       "same_week_n": 7,
       "same_week_pct": 2.02,
       "pairs": {
         "1": {
           "1": {
             "n": 3,
-            "pct": 0.87
+            "pct": 0.86
           },
           "2": {
             "n": 7,
             "pct": 2.02
           },
           "3": {
-            "n": 34,
-            "pct": 9.83
+            "n": 35,
+            "pct": 10.09
           },
           "4": {
             "n": 44,
-            "pct": 12.72
+            "pct": 12.68
           },
           "5": {
             "n": 29,
-            "pct": 8.38
+            "pct": 8.36
           }
         },
         "2": {
           "1": {
             "n": 12,
-            "pct": 3.47
+            "pct": 3.46
           },
           "2": {
             "n": 2,
@@ -5837,21 +5836,21 @@ const USDCAD_DATA = {
           },
           "3": {
             "n": 10,
-            "pct": 2.89
+            "pct": 2.88
           },
           "4": {
             "n": 20,
-            "pct": 5.78
+            "pct": 5.76
           },
           "5": {
             "n": 11,
-            "pct": 3.18
+            "pct": 3.17
           }
         },
         "3": {
           "1": {
             "n": 34,
-            "pct": 9.83
+            "pct": 9.8
           },
           "2": {
             "n": 2,
@@ -5873,15 +5872,15 @@ const USDCAD_DATA = {
         "4": {
           "1": {
             "n": 30,
-            "pct": 8.67
+            "pct": 8.65
           },
           "2": {
             "n": 13,
-            "pct": 3.76
+            "pct": 3.75
           },
           "3": {
             "n": 4,
-            "pct": 1.16
+            "pct": 1.15
           },
           "4": {
             "n": 0,
@@ -5889,21 +5888,21 @@ const USDCAD_DATA = {
           },
           "5": {
             "n": 3,
-            "pct": 0.87
+            "pct": 0.86
           }
         },
         "5": {
           "1": {
             "n": 38,
-            "pct": 10.98
+            "pct": 10.95
           },
           "2": {
             "n": 14,
-            "pct": 4.05
+            "pct": 4.03
           },
           "3": {
             "n": 17,
-            "pct": 4.91
+            "pct": 4.9
           },
           "4": {
             "n": 2,
@@ -5926,12 +5925,12 @@ const USDCAD_DATA = {
     "n_insufficient_history_years": 7,
     "profile_distribution": {
       "Normal Year": {
-        "n": 12,
-        "pct": 54.55
+        "n": 13,
+        "pct": 59.09
       },
       "Compression Year": {
-        "n": 5,
-        "pct": 22.73
+        "n": 4,
+        "pct": 18.18
       },
       "Volatile Year": {
         "n": 2,
@@ -5948,12 +5947,12 @@ const USDCAD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Year": {
-        "Late_Push": 9,
+        "Late_Push": 10,
         "Early_Resolution": 2,
         "Late_Resolution": 1
       },
       "Compression Year": {
-        "Late_Push": 3,
+        "Late_Push": 2,
         "Early_Resolution": 1,
         "Late_Resolution": 1
       },
@@ -5969,10 +5968,10 @@ const USDCAD_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Year": {
-        "Spread": 12
+        "Spread": 13
       },
       "Compression Year": {
-        "Spread": 5
+        "Spread": 4
       },
       "Volatile Year": {
         "Spread": 2
@@ -5986,12 +5985,12 @@ const USDCAD_DATA = {
     },
     "avg_range_pips_by_profile": {
       "Compression Year": {
-        "mean": 862.9,
-        "median": 870.0
+        "mean": 852.9,
+        "median": 841.5
       },
       "Normal Year": {
-        "mean": 1531.8,
-        "median": 1361.4
+        "mean": 1491.7,
+        "median": 1309.0
       },
       "Quiet Drift Year (Down)": {
         "mean": 818.8,
@@ -6053,12 +6052,12 @@ const USDCAD_DATA = {
             "pct": 0.0
           },
           "11": {
-            "n": 2,
-            "pct": 6.9
+            "n": 1,
+            "pct": 3.45
           },
           "12": {
-            "n": 6,
-            "pct": 20.69
+            "n": 7,
+            "pct": 24.14
           }
         },
         "2": {
@@ -6620,124 +6619,124 @@ const USDCAD_DATA = {
   "hourly_activity": {
     "hourly": {
       "0": {
-        "mean_range_pips": 13.93,
-        "mean_activity_pips": 52.99,
-        "n_days": 5691
+        "mean_range_pips": 13.92,
+        "mean_activity_pips": 52.96,
+        "n_days": 5700
       },
       "1": {
         "mean_range_pips": 13.59,
-        "mean_activity_pips": 52.65,
-        "n_days": 5603
+        "mean_activity_pips": 52.64,
+        "n_days": 5612
       },
       "2": {
         "mean_range_pips": 11.82,
-        "mean_activity_pips": 46.18,
-        "n_days": 5547
+        "mean_activity_pips": 46.17,
+        "n_days": 5556
       },
       "3": {
         "mean_range_pips": 10.63,
-        "mean_activity_pips": 42.77,
-        "n_days": 5575
+        "mean_activity_pips": 42.75,
+        "n_days": 5584
       },
       "4": {
-        "mean_range_pips": 10.78,
-        "mean_activity_pips": 43.27,
-        "n_days": 5669
+        "mean_range_pips": 10.77,
+        "mean_activity_pips": 43.24,
+        "n_days": 5678
       },
       "5": {
-        "mean_range_pips": 14.37,
-        "mean_activity_pips": 55.72,
-        "n_days": 6258
+        "mean_range_pips": 14.36,
+        "mean_activity_pips": 55.68,
+        "n_days": 6267
       },
       "6": {
-        "mean_range_pips": 18.39,
-        "mean_activity_pips": 71.29,
-        "n_days": 6661
+        "mean_range_pips": 18.38,
+        "mean_activity_pips": 71.24,
+        "n_days": 6670
       },
       "7": {
-        "mean_range_pips": 20.34,
-        "mean_activity_pips": 78.79,
-        "n_days": 6762
+        "mean_range_pips": 20.33,
+        "mean_activity_pips": 78.76,
+        "n_days": 6771
       },
       "8": {
         "mean_range_pips": 20.25,
-        "mean_activity_pips": 78.19,
-        "n_days": 6732
+        "mean_activity_pips": 78.17,
+        "n_days": 6741
       },
       "9": {
         "mean_range_pips": 19.38,
-        "mean_activity_pips": 75.21,
-        "n_days": 6737
+        "mean_activity_pips": 75.18,
+        "n_days": 6746
       },
       "10": {
-        "mean_range_pips": 20.47,
-        "mean_activity_pips": 78.43,
-        "n_days": 6888
+        "mean_range_pips": 20.46,
+        "mean_activity_pips": 78.39,
+        "n_days": 6897
       },
       "11": {
-        "mean_range_pips": 25.23,
-        "mean_activity_pips": 92.48,
-        "n_days": 7086
+        "mean_range_pips": 25.22,
+        "mean_activity_pips": 92.42,
+        "n_days": 7095
       },
       "12": {
-        "mean_range_pips": 29.48,
-        "mean_activity_pips": 107.24,
-        "n_days": 7156
+        "mean_range_pips": 29.46,
+        "mean_activity_pips": 107.19,
+        "n_days": 7165
       },
       "13": {
-        "mean_range_pips": 31.11,
-        "mean_activity_pips": 114.48,
-        "n_days": 7121
+        "mean_range_pips": 31.1,
+        "mean_activity_pips": 114.45,
+        "n_days": 7130
       },
       "14": {
         "mean_range_pips": 30.52,
-        "mean_activity_pips": 113.6,
-        "n_days": 7124
+        "mean_activity_pips": 113.58,
+        "n_days": 7133
       },
       "15": {
-        "mean_range_pips": 26.43,
-        "mean_activity_pips": 100.85,
-        "n_days": 6963
+        "mean_range_pips": 26.42,
+        "mean_activity_pips": 100.84,
+        "n_days": 6972
       },
       "16": {
         "mean_range_pips": 21.72,
-        "mean_activity_pips": 83.21,
-        "n_days": 6715
+        "mean_activity_pips": 83.19,
+        "n_days": 6724
       },
       "17": {
         "mean_range_pips": 20.04,
-        "mean_activity_pips": 75.43,
-        "n_days": 6528
+        "mean_activity_pips": 75.39,
+        "n_days": 6537
       },
       "18": {
-        "mean_range_pips": 19.3,
-        "mean_activity_pips": 73.06,
-        "n_days": 6347
+        "mean_range_pips": 19.29,
+        "mean_activity_pips": 73.02,
+        "n_days": 6356
       },
       "19": {
-        "mean_range_pips": 17.34,
-        "mean_activity_pips": 66.12,
-        "n_days": 6336
+        "mean_range_pips": 17.33,
+        "mean_activity_pips": 66.11,
+        "n_days": 6345
       },
       "20": {
-        "mean_range_pips": 15.18,
-        "mean_activity_pips": 57.39,
-        "n_days": 5360
+        "mean_range_pips": 15.17,
+        "mean_activity_pips": 57.37,
+        "n_days": 5369
       },
       "21": {
         "mean_range_pips": 12.33,
-        "mean_activity_pips": 44.52,
-        "n_days": 5056
+        "mean_activity_pips": 44.5,
+        "n_days": 5065
       },
       "22": {
         "mean_range_pips": 11.51,
-        "mean_activity_pips": 41.14,
-        "n_days": 5506
+        "mean_activity_pips": 41.12,
+        "n_days": 5514
       },
       "23": {
-        "mean_range_pips": 12.55,
-        "mean_activity_pips": 45.84,
-        "n_days": 5741
+        "mean_range_pips": 12.54,
+        "mean_activity_pips": 45.81,
+        "n_days": 5750
       }
     },
     "session_windows": {
@@ -6752,15 +6751,15 @@ const USDCAD_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 13.26,
-        "mean_activity_pips": 51.34
+        "mean_range_pips": 13.25,
+        "mean_activity_pips": 51.31
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 20.34,
-        "mean_activity_pips": 78.79
+        "mean_range_pips": 20.33,
+        "mean_activity_pips": 78.76
       },
       "london_only": {
         "hours": [
@@ -6770,7 +6769,7 @@ const USDCAD_DATA = {
           11
         ],
         "mean_range_pips": 21.33,
-        "mean_activity_pips": 81.08
+        "mean_activity_pips": 81.04
       },
       "london_ny_overlap": {
         "hours": [
@@ -6780,7 +6779,7 @@ const USDCAD_DATA = {
           15
         ],
         "mean_range_pips": 29.38,
-        "mean_activity_pips": 109.04
+        "mean_activity_pips": 109.01
       },
       "ny_only": {
         "hours": [
@@ -6790,53 +6789,53 @@ const USDCAD_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 18.72,
-        "mean_activity_pips": 71.04
+        "mean_range_pips": 18.71,
+        "mean_activity_pips": 71.02
       }
     },
     "asset": "USDCAD"
   },
   "range_forecast": {
     "asset": "USDCAD",
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-17",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 66.3,
+    "adr20": 75.6,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-07",
-        "mean": 65.4,
-        "q10": 41.4,
-        "q90": 99.0,
-        "q10_raw": 38.9,
-        "q90_raw": 93.9
+        "target_date": "2026-12-18",
+        "mean": 65.6,
+        "q10": 40.9,
+        "q90": 100.7,
+        "q10_raw": 38.4,
+        "q90_raw": 94.7
       },
       "h5": {
-        "mean": 63.7
+        "mean": 66.6
       },
       "h20": {
-        "mean": 62.6
+        "mean": 66.0
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.899,
-        "h5": 0.892,
-        "h20": 1.057
+        "h1": 0.901,
+        "h5": 0.894,
+        "h20": 1.041
       },
       "mae": {
         "h1": {
-          "timesfm": 20.8,
-          "adr20": 23.1
+          "timesfm": 20.9,
+          "adr20": 23.2
         },
         "h5": {
-          "timesfm": 13.7,
-          "adr20": 15.4
+          "timesfm": 13.9,
+          "adr20": 15.5
         },
         "h20": {
-          "timesfm": 10.1,
+          "timesfm": 9.9,
           "adr20": 9.5
         }
       },
@@ -6845,77 +6844,14 @@ const USDCAD_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2024-12-31",
-      "to": "2026-12-03",
+      "from": "2025-01-14",
+      "to": "2026-12-16",
       "band_n": 500,
       "band_coverage": 0.818,
-      "above_q90": 0.106,
-      "below_q10": 0.076
+      "above_q90": 0.108,
+      "below_q10": 0.074
     },
     "recent": [
-      {
-        "date": "2026-09-14",
-        "actual": 73.6,
-        "mean": 58.5,
-        "q10": 34.6,
-        "q90": 91.0
-      },
-      {
-        "date": "2026-09-15",
-        "actual": 32.8,
-        "mean": 60.0,
-        "q10": 36.3,
-        "q90": 92.4
-      },
-      {
-        "date": "2026-09-16",
-        "actual": 85.4,
-        "mean": 57.7,
-        "q10": 34.5,
-        "q90": 89.4
-      },
-      {
-        "date": "2026-09-17",
-        "actual": 27.7,
-        "mean": 59.6,
-        "q10": 35.3,
-        "q90": 92.4
-      },
-      {
-        "date": "2026-09-18",
-        "actual": 38.3,
-        "mean": 56.2,
-        "q10": 33.0,
-        "q90": 87.6
-      },
-      {
-        "date": "2026-09-21",
-        "actual": 60.4,
-        "mean": 54.0,
-        "q10": 32.1,
-        "q90": 83.9
-      },
-      {
-        "date": "2026-09-22",
-        "actual": 59.7,
-        "mean": 55.7,
-        "q10": 33.2,
-        "q90": 86.3
-      },
-      {
-        "date": "2026-09-23",
-        "actual": 54.8,
-        "mean": 57.6,
-        "q10": 34.6,
-        "q90": 88.8
-      },
-      {
-        "date": "2026-09-24",
-        "actual": 63.9,
-        "mean": 56.6,
-        "q10": 33.5,
-        "q90": 88.1
-      },
       {
         "date": "2026-09-25",
         "actual": 29.3,
@@ -7275,10 +7211,73 @@ const USDCAD_DATA = {
       },
       {
         "date": "2026-12-07",
-        "actual": null,
+        "actual": 61.2,
         "mean": 65.4,
         "q10": 41.4,
         "q90": 99.0
+      },
+      {
+        "date": "2026-12-08",
+        "actual": 47.0,
+        "mean": 63.8,
+        "q10": 40.5,
+        "q90": 96.4
+      },
+      {
+        "date": "2026-12-09",
+        "actual": 139.6,
+        "mean": 60.6,
+        "q10": 38.4,
+        "q90": 92.2
+      },
+      {
+        "date": "2026-12-10",
+        "actual": 134.4,
+        "mean": 69.2,
+        "q10": 43.6,
+        "q90": 104.6
+      },
+      {
+        "date": "2026-12-11",
+        "actual": 83.1,
+        "mean": 79.6,
+        "q10": 49.5,
+        "q90": 121.5
+      },
+      {
+        "date": "2026-12-14",
+        "actual": 87.0,
+        "mean": 76.1,
+        "q10": 48.3,
+        "q90": 115.2
+      },
+      {
+        "date": "2026-12-15",
+        "actual": 50.3,
+        "mean": 74.3,
+        "q10": 47.8,
+        "q90": 112.8
+      },
+      {
+        "date": "2026-12-16",
+        "actual": 92.6,
+        "mean": 67.6,
+        "q10": 42.2,
+        "q90": 103.7
+      },
+      {
+        "date": "2026-12-17",
+        "actual": 48.8,
+        "mean": 70.7,
+        "q10": 44.8,
+        "q90": 108.1
+      },
+      {
+        "date": "2026-12-18",
+        "actual": null,
+        "mean": 65.6,
+        "q10": 40.9,
+        "q90": 100.7
       }
     ]
   }

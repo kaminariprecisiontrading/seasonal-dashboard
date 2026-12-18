@@ -1,19 +1,19 @@
 {
-  "n_labeled_weeks": 1734,
+  "n_labeled_weeks": 1736,
   "n_short_weeks": 0,
   "n_insufficient_history_weeks": 14,
   "profile_distribution": {
     "Normal Week": {
-      "n": 984,
-      "pct": 56.75
+      "n": 986,
+      "pct": 56.8
     },
     "Compression Week": {
       "n": 318,
-      "pct": 18.34
+      "pct": 18.32
     },
     "Volatile Week": {
       "n": 169,
-      "pct": 9.75
+      "pct": 9.74
     },
     "Trend Week (Down)": {
       "n": 72,
@@ -21,7 +21,7 @@
     },
     "Trend Week (Up)": {
       "n": 69,
-      "pct": 3.98
+      "pct": 3.97
     },
     "Volatile Reversal Week": {
       "n": 55,
@@ -29,7 +29,7 @@
     },
     "Quiet Drift Week (Up)": {
       "n": 36,
-      "pct": 2.08
+      "pct": 2.07
     },
     "Quiet Drift Week (Down)": {
       "n": 31,
@@ -38,8 +38,8 @@
   },
   "extreme_timing_by_profile": {
     "Normal Week": {
-      "Late_Push": 622,
-      "Late_Resolution": 183,
+      "Late_Push": 623,
+      "Late_Resolution": 184,
       "Fade_Risk": 127,
       "Early_Resolution": 51,
       "Insufficient_History": 1
@@ -87,7 +87,7 @@
   },
   "extreme_spread_by_profile": {
     "Normal Week": {
-      "Spread": 820,
+      "Spread": 822,
       "Adjacent": 141,
       "Same_Day": 22,
       "Insufficient_History": 1
@@ -132,8 +132,8 @@
       "median": 166.0
     },
     "Normal Week": {
-      "mean": 266.5,
-      "median": 252.0
+      "mean": 266.3,
+      "median": 251.9
     },
     "Quiet Drift Week (Down)": {
       "mean": 182.0,
@@ -161,18 +161,18 @@
     }
   },
   "weekday_pair_distribution": {
-    "n_weeks": 1746,
+    "n_weeks": 1748,
     "same_day_n": 50,
     "same_day_pct": 2.86,
     "pairs": {
       "Monday": {
         "Monday": {
           "n": 9,
-          "pct": 0.52
+          "pct": 0.51
         },
         "Tuesday": {
           "n": 38,
-          "pct": 2.18
+          "pct": 2.17
         },
         "Wednesday": {
           "n": 87,
@@ -180,11 +180,11 @@
         },
         "Thursday": {
           "n": 125,
-          "pct": 7.16
+          "pct": 7.15
         },
         "Friday": {
           "n": 237,
-          "pct": 13.57
+          "pct": 13.56
         }
       },
       "Tuesday": {
@@ -206,17 +206,17 @@
         },
         "Friday": {
           "n": 136,
-          "pct": 7.79
+          "pct": 7.78
         }
       },
       "Wednesday": {
         "Monday": {
           "n": 71,
-          "pct": 4.07
+          "pct": 4.06
         },
         "Tuesday": {
           "n": 27,
-          "pct": 1.55
+          "pct": 1.54
         },
         "Wednesday": {
           "n": 10,
@@ -233,8 +233,8 @@
       },
       "Thursday": {
         "Monday": {
-          "n": 115,
-          "pct": 6.59
+          "n": 116,
+          "pct": 6.64
         },
         "Tuesday": {
           "n": 57,
@@ -256,15 +256,15 @@
       "Friday": {
         "Monday": {
           "n": 234,
-          "pct": 13.4
+          "pct": 13.39
         },
         "Tuesday": {
           "n": 120,
-          "pct": 6.87
+          "pct": 6.86
         },
         "Wednesday": {
-          "n": 99,
-          "pct": 5.67
+          "n": 100,
+          "pct": 5.72
         },
         "Thursday": {
           "n": 46,

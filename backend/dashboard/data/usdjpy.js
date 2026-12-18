@@ -4,16 +4,16 @@ const USDJPY_DATA = {
   "stats": {
     "asset": "USDJPY",
     "unit": "pips",
-    "as_of": "2026-12-04",
-    "n_days": 8806,
-    "n_weeks": 1767,
+    "as_of": "2026-12-17",
+    "n_days": 8815,
+    "n_weeks": 1769,
     "n_months": 408,
     "n_years": 34,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 8806,
-          "mean": 107.9,
+          "n": 8815,
+          "mean": 107.8,
           "median": 93.0,
           "std": 68.3,
           "min": 6.0,
@@ -21,8 +21,8 @@ const USDJPY_DATA = {
           "mode_binned": {
             "bin_low": 65.7,
             "bin_high": 75.2,
-            "count": 779,
-            "pct_of_n": 8.8
+            "count": 782,
+            "pct_of_n": 8.9
           },
           "mode_raw": {
             "value": 80.0,
@@ -37,21 +37,21 @@ const USDJPY_DATA = {
           "p50": 93.0,
           "p75": 132.0,
           "p80": 143.0,
-          "p90": 182.6,
+          "p90": 182.3,
           "p95": 227.0,
           "compression_threshold_pips": 59.4,
           "expansion_threshold_pips": 143.0
         },
         "5y": {
           "n": 1298,
-          "mean": 128.3,
-          "median": 111.8,
-          "std": 77.5,
+          "mean": 128.4,
+          "median": 111.9,
+          "std": 77.4,
           "min": 19.3,
           "max": 691.1,
           "mode_binned": {
-            "bin_low": 91.5,
-            "bin_high": 103.0,
+            "bin_low": 92.3,
+            "bin_high": 103.7,
             "count": 126,
             "pct_of_n": 9.7
           },
@@ -61,30 +61,30 @@ const USDJPY_DATA = {
             "pct_of_n": 0.4,
             "n_values_tied": 2
           },
-          "p05": 45.5,
-          "p10": 54.9,
-          "p20": 70.7,
-          "p25": 78.0,
-          "p50": 111.8,
+          "p05": 46.4,
+          "p10": 55.1,
+          "p20": 71.3,
+          "p25": 78.4,
+          "p50": 111.9,
           "p75": 156.8,
           "p80": 170.6,
           "p90": 214.7,
           "p95": 275.7,
-          "compression_threshold_pips": 70.7,
+          "compression_threshold_pips": 71.3,
           "expansion_threshold_pips": 170.6
         },
         "1y": {
           "n": 260,
-          "mean": 102.6,
-          "median": 84.9,
-          "std": 68.6,
+          "mean": 101.7,
+          "median": 83.5,
+          "std": 68.8,
           "min": 27.9,
           "max": 576.6,
           "mode_binned": {
-            "bin_low": 48.3,
-            "bin_high": 57.3,
-            "count": 30,
-            "pct_of_n": 11.5
+            "bin_low": 66.2,
+            "bin_high": 75.2,
+            "count": 31,
+            "pct_of_n": 11.9
           },
           "mode_raw": {
             "value": 73.8,
@@ -94,55 +94,55 @@ const USDJPY_DATA = {
           },
           "p05": 39.4,
           "p10": 46.9,
-          "p20": 55.1,
-          "p25": 59.6,
-          "p50": 84.9,
-          "p75": 121.3,
+          "p20": 55.0,
+          "p25": 58.8,
+          "p50": 83.5,
+          "p75": 118.7,
           "p80": 133.3,
           "p90": 180.4,
           "p95": 218.3,
-          "compression_threshold_pips": 55.1,
+          "compression_threshold_pips": 55.0,
           "expansion_threshold_pips": 133.3
         },
         "3mo": {
           "n": 66,
-          "mean": 100.0,
-          "median": 94.1,
-          "std": 40.2,
+          "mean": 90.8,
+          "median": 84.7,
+          "std": 34.4,
           "min": 38.6,
-          "max": 220.8,
+          "max": 218.2,
           "mode_binned": {
-            "bin_low": 83.3,
-            "bin_high": 89.1,
-            "count": 6,
-            "pct_of_n": 9.1
+            "bin_low": 66.4,
+            "bin_high": 71.1,
+            "count": 7,
+            "pct_of_n": 10.6
           },
           "mode_raw": {
             "value": 84.9,
             "count": 2,
             "pct_of_n": 3.0,
-            "n_values_tied": 3
+            "n_values_tied": 2
           },
-          "p05": 48.6,
-          "p10": 54.0,
-          "p20": 67.2,
-          "p25": 70.3,
-          "p50": 94.1,
-          "p75": 126.3,
-          "p80": 133.8,
-          "p90": 149.6,
-          "p95": 164.3,
-          "compression_threshold_pips": 67.2,
-          "expansion_threshold_pips": 133.8
+          "p05": 47.5,
+          "p10": 52.8,
+          "p20": 65.7,
+          "p25": 67.9,
+          "p50": 84.7,
+          "p75": 105.2,
+          "p80": 116.4,
+          "p90": 133.8,
+          "p95": 141.7,
+          "compression_threshold_pips": 65.7,
+          "expansion_threshold_pips": 116.4
         }
       },
       "latest_adr": {
-        "ADR_5": 90.3,
-        "ADR_14": 81.6,
-        "ADR_20": 82.4,
+        "ADR_5": 74.0,
+        "ADR_14": 83.8,
+        "ADR_20": 83.4,
         "fixed_multiple_thresholds": {
-          "compression_pips": 57.7,
-          "expansion_pips": 107.1,
+          "compression_pips": 58.4,
+          "expansion_pips": 108.4,
           "based_on": "ADR_20"
         }
       }
@@ -150,17 +150,17 @@ const USDJPY_DATA = {
     "weekly_range": {
       "windowed_distribution": {
         "full": {
-          "n": 1767,
-          "mean": 244.6,
-          "median": 212.8,
+          "n": 1769,
+          "mean": 244.5,
+          "median": 212.4,
           "std": 141.5,
           "min": 9.0,
           "max": 2440.0,
           "mode_binned": {
             "bin_low": 176.0,
             "bin_high": 196.0,
-            "count": 164,
-            "pct_of_n": 9.3
+            "count": 160,
+            "pct_of_n": 9.0
           },
           "mode_raw": {
             "value": 190.0,
@@ -170,37 +170,37 @@ const USDJPY_DATA = {
           },
           "p05": 96.0,
           "p10": 114.1,
-          "p20": 142.0,
+          "p20": 141.8,
           "p25": 153.0,
-          "p50": 212.8,
-          "p75": 299.6,
-          "p80": 324.8,
-          "p90": 411.1,
+          "p50": 212.4,
+          "p75": 299.2,
+          "p80": 324.4,
+          "p90": 411.0,
           "p95": 495.9,
-          "compression_threshold_pips": 142.0,
-          "expansion_threshold_pips": 324.8
+          "compression_threshold_pips": 141.8,
+          "expansion_threshold_pips": 324.4
         },
         "5y": {
           "n": 261,
-          "mean": 298.2,
+          "mean": 298.4,
           "median": 269.1,
-          "std": 143.8,
+          "std": 143.5,
           "min": 86.6,
           "max": 910.0,
           "mode_binned": {
-            "bin_low": 204.8,
-            "bin_high": 227.4,
+            "bin_low": 204.9,
+            "bin_high": 227.6,
             "count": 23,
             "pct_of_n": 8.8
           },
           "mode_raw": {
-            "value": 114.1,
+            "value": 209.4,
             "count": 2,
             "pct_of_n": 0.8,
-            "n_values_tied": 8
+            "n_values_tied": 7
           },
-          "p05": 114.1,
-          "p10": 143.8,
+          "p05": 114.3,
+          "p10": 145.5,
           "p20": 179.7,
           "p25": 196.9,
           "p50": 269.1,
@@ -213,16 +213,16 @@ const USDJPY_DATA = {
         },
         "1y": {
           "n": 53,
-          "mean": 236.5,
+          "mean": 234.5,
           "median": 214.4,
-          "std": 121.8,
+          "std": 123.0,
           "min": 86.6,
           "max": 644.8,
           "mode_binned": {
             "bin_low": 198.3,
             "bin_high": 219.5,
-            "count": 10,
-            "pct_of_n": 18.9
+            "count": 9,
+            "pct_of_n": 17.0
           },
           "mode_raw": {
             "value": 214.4,
@@ -232,28 +232,28 @@ const USDJPY_DATA = {
           },
           "p05": 92.7,
           "p10": 105.6,
-          "p20": 142.3,
-          "p25": 155.4,
+          "p20": 133.4,
+          "p25": 152.3,
           "p50": 214.4,
           "p75": 278.6,
           "p80": 301.6,
           "p90": 356.1,
           "p95": 515.2,
-          "compression_threshold_pips": 142.3,
+          "compression_threshold_pips": 133.4,
           "expansion_threshold_pips": 301.6
         },
         "3mo": {
           "n": 14,
-          "mean": 237.3,
-          "median": 209.1,
-          "std": 124.7,
+          "mean": 196.8,
+          "median": 164.5,
+          "std": 93.8,
           "min": 107.0,
-          "max": 509.8,
+          "max": 471.2,
           "mode_binned": {
-            "bin_low": 240.8,
-            "bin_high": 259.6,
-            "count": 3,
-            "pct_of_n": 21.4
+            "bin_low": 153.4,
+            "bin_high": 164.4,
+            "count": 2,
+            "pct_of_n": 14.3
           },
           "mode_raw": {
             "value": 107.0,
@@ -262,16 +262,16 @@ const USDJPY_DATA = {
             "n_values_tied": 14
           },
           "p05": 109.5,
-          "p10": 119.6,
-          "p20": 147.3,
-          "p25": 153.1,
-          "p50": 209.1,
-          "p75": 252.1,
-          "p80": 286.4,
-          "p90": 431.2,
-          "p95": 484.7,
-          "compression_threshold_pips": 147.3,
-          "expansion_threshold_pips": 286.4
+          "p10": 114.0,
+          "p20": 132.5,
+          "p25": 143.0,
+          "p50": 164.5,
+          "p75": 237.1,
+          "p80": 248.3,
+          "p90": 252.1,
+          "p95": 328.8,
+          "compression_threshold_pips": 132.5,
+          "expansion_threshold_pips": 248.3
         }
       }
     },
@@ -279,16 +279,16 @@ const USDJPY_DATA = {
       "windowed_distribution": {
         "full": {
           "n": 408,
-          "mean": 517.3,
+          "mean": 517.5,
           "median": 468.0,
-          "std": 259.4,
+          "std": 259.2,
           "min": 129.7,
           "max": 2528.0,
           "mode_binned": {
-            "bin_low": 437.5,
-            "bin_high": 475.6,
-            "count": 33,
-            "pct_of_n": 8.1
+            "bin_low": 439.0,
+            "bin_high": 477.0,
+            "count": 35,
+            "pct_of_n": 8.6
           },
           "mode_raw": {
             "value": 321.0,
@@ -296,8 +296,8 @@ const USDJPY_DATA = {
             "pct_of_n": 1.0,
             "n_values_tied": 1
           },
-          "p05": 208.8,
-          "p10": 250.0,
+          "p05": 211.0,
+          "p10": 253.4,
           "p20": 316.7,
           "p25": 337.8,
           "p50": 468.0,
@@ -310,10 +310,10 @@ const USDJPY_DATA = {
         },
         "5y": {
           "n": 61,
-          "mean": 657.1,
+          "mean": 658.3,
           "median": 664.0,
-          "std": 236.9,
-          "min": 197.2,
+          "std": 234.6,
+          "min": 218.4,
           "max": 1234.3,
           "mode_binned": {
             "bin_low": 441.7,
@@ -322,7 +322,7 @@ const USDJPY_DATA = {
             "pct_of_n": 8.2
           },
           "mode_raw": {
-            "value": 197.2,
+            "value": 218.4,
             "count": 1,
             "pct_of_n": 1.6,
             "n_values_tied": 61
@@ -341,24 +341,24 @@ const USDJPY_DATA = {
         },
         "1y": {
           "n": 13,
-          "mean": 466.5,
+          "mean": 472.6,
           "median": 461.6,
-          "std": 173.7,
-          "min": 197.2,
+          "std": 164.7,
+          "min": 275.7,
           "max": 750.4,
           "mode_binned": {
-            "bin_low": 275.6,
-            "bin_high": 300.1,
+            "bin_low": 282.5,
+            "bin_high": 305.4,
             "count": 2,
             "pct_of_n": 15.4
           },
           "mode_raw": {
-            "value": 197.2,
+            "value": 275.7,
             "count": 1,
             "pct_of_n": 7.7,
             "n_values_tied": 13
           },
-          "p05": 251.1,
+          "p05": 282.5,
           "p10": 288.5,
           "p20": 311.5,
           "p25": 337.1,
@@ -372,33 +372,33 @@ const USDJPY_DATA = {
         },
         "3mo": {
           "n": 4,
-          "mean": 382.3,
+          "mean": 401.9,
           "median": 290.7,
-          "std": 249.4,
-          "min": 197.2,
+          "std": 232.5,
+          "min": 275.7,
           "max": 750.4,
           "mode_binned": {
-            "bin_low": 281.4,
-            "bin_high": 304.9,
+            "bin_low": 277.4,
+            "bin_high": 297.6,
             "count": 2,
             "pct_of_n": 50.0
           },
           "mode_raw": {
-            "value": 197.2,
+            "value": 275.7,
             "count": 1,
             "pct_of_n": 25.0,
             "n_values_tied": 4
           },
-          "p05": 210.7,
-          "p10": 224.1,
-          "p20": 251.1,
-          "p25": 264.6,
+          "p05": 277.4,
+          "p10": 279.1,
+          "p20": 282.5,
+          "p25": 284.2,
           "p50": 290.7,
           "p75": 408.4,
           "p80": 476.8,
           "p90": 613.6,
           "p95": 682.0,
-          "compression_threshold_pips": 251.1,
+          "compression_threshold_pips": 282.5,
           "expansion_threshold_pips": 476.8
         }
       }
@@ -437,7 +437,7 @@ const USDJPY_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7244,
+          "n": 7253,
           "mode_bucket_start_utc": "22:00",
           "mode_bucket_end_utc": "22:30",
           "mode_bucket_pct_of_days": 5.1,
@@ -463,7 +463,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "01:30",
               "count": 104,
-              "pct": 1.44
+              "pct": 1.43
             },
             {
               "bucket_start_utc": "02:00",
@@ -477,13 +477,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "03:00",
-              "count": 63,
-              "pct": 0.87
+              "count": 64,
+              "pct": 0.88
             },
             {
               "bucket_start_utc": "03:30",
               "count": 62,
-              "pct": 0.86
+              "pct": 0.85
             },
             {
               "bucket_start_utc": "04:00",
@@ -492,8 +492,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "04:30",
-              "count": 50,
-              "pct": 0.69
+              "count": 51,
+              "pct": 0.7
             },
             {
               "bucket_start_utc": "05:00",
@@ -503,7 +503,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "05:30",
               "count": 83,
-              "pct": 1.15
+              "pct": 1.14
             },
             {
               "bucket_start_utc": "06:00",
@@ -528,7 +528,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "08:00",
               "count": 112,
-              "pct": 1.55
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "08:30",
@@ -543,7 +543,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "09:30",
               "count": 83,
-              "pct": 1.15
+              "pct": 1.14
             },
             {
               "bucket_start_utc": "10:00",
@@ -557,13 +557,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 135,
-              "pct": 1.86
+              "count": 136,
+              "pct": 1.88
             },
             {
               "bucket_start_utc": "11:30",
               "count": 191,
-              "pct": 2.64
+              "pct": 2.63
             },
             {
               "bucket_start_utc": "12:00",
@@ -573,7 +573,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "12:30",
               "count": 196,
-              "pct": 2.71
+              "pct": 2.7
             },
             {
               "bucket_start_utc": "13:00",
@@ -592,18 +592,18 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 187,
-              "pct": 2.58
+              "count": 188,
+              "pct": 2.59
             },
             {
               "bucket_start_utc": "15:00",
               "count": 209,
-              "pct": 2.89
+              "pct": 2.88
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 179,
-              "pct": 2.47
+              "count": 180,
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "16:00",
@@ -613,7 +613,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "16:30",
               "count": 125,
-              "pct": 1.73
+              "pct": 1.72
             },
             {
               "bucket_start_utc": "17:00",
@@ -622,13 +622,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "17:30",
-              "count": 123,
-              "pct": 1.7
+              "count": 124,
+              "pct": 1.71
             },
             {
               "bucket_start_utc": "18:00",
               "count": 138,
-              "pct": 1.91
+              "pct": 1.9
             },
             {
               "bucket_start_utc": "18:30",
@@ -637,23 +637,23 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 146,
-              "pct": 2.02
+              "count": 147,
+              "pct": 2.03
             },
             {
               "bucket_start_utc": "19:30",
               "count": 154,
-              "pct": 2.13
+              "pct": 2.12
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 120,
-              "pct": 1.66
+              "count": 121,
+              "pct": 1.67
             },
             {
               "bucket_start_utc": "20:30",
               "count": 154,
-              "pct": 2.13
+              "pct": 2.12
             },
             {
               "bucket_start_utc": "21:00",
@@ -673,12 +673,12 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "22:30",
               "count": 267,
-              "pct": 3.69
+              "pct": 3.68
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 293,
-              "pct": 4.04
+              "count": 294,
+              "pct": 4.05
             },
             {
               "bucket_start_utc": "23:30",
@@ -692,7 +692,7 @@ const USDJPY_DATA = {
           "mode_bucket_start_utc": "00:00",
           "mode_bucket_end_utc": "00:30",
           "mode_bucket_pct_of_days": 5.0,
-          "circular_mean_utc": "18:44",
+          "circular_mean_utc": "18:45",
           "circular_median_utc": "18:35",
           "concentration_R": 0.219,
           "histogram": [
@@ -703,13 +703,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "00:30",
-              "count": 57,
-              "pct": 4.39
+              "count": 56,
+              "pct": 4.31
             },
             {
               "bucket_start_utc": "01:00",
-              "count": 41,
-              "pct": 3.16
+              "count": 40,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "01:30",
@@ -728,8 +728,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "03:00",
-              "count": 7,
-              "pct": 0.54
+              "count": 8,
+              "pct": 0.62
             },
             {
               "bucket_start_utc": "03:30",
@@ -743,8 +743,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "04:30",
-              "count": 6,
-              "pct": 0.46
+              "count": 7,
+              "pct": 0.54
             },
             {
               "bucket_start_utc": "05:00",
@@ -788,8 +788,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 9,
-              "pct": 0.69
+              "count": 8,
+              "pct": 0.62
             },
             {
               "bucket_start_utc": "09:30",
@@ -808,13 +808,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 18,
-              "pct": 1.39
+              "count": 19,
+              "pct": 1.46
             },
             {
               "bucket_start_utc": "11:30",
-              "count": 18,
-              "pct": 1.39
+              "count": 17,
+              "pct": 1.31
             },
             {
               "bucket_start_utc": "12:00",
@@ -833,8 +833,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 47,
-              "pct": 3.62
+              "count": 46,
+              "pct": 3.54
             },
             {
               "bucket_start_utc": "14:00",
@@ -853,8 +853,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 42,
-              "pct": 3.24
+              "count": 43,
+              "pct": 3.31
             },
             {
               "bucket_start_utc": "16:00",
@@ -873,13 +873,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "17:30",
-              "count": 30,
-              "pct": 2.31
+              "count": 31,
+              "pct": 2.39
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 23,
-              "pct": 1.77
+              "count": 22,
+              "pct": 1.69
             },
             {
               "bucket_start_utc": "18:30",
@@ -888,13 +888,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 33,
-              "pct": 2.54
+              "count": 34,
+              "pct": 2.62
             },
             {
               "bucket_start_utc": "19:30",
-              "count": 40,
-              "pct": 3.08
+              "count": 39,
+              "pct": 3.0
             },
             {
               "bucket_start_utc": "20:00",
@@ -928,8 +928,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 37,
-              "pct": 2.85
+              "count": 38,
+              "pct": 2.93
             },
             {
               "bucket_start_utc": "23:30",
@@ -942,20 +942,20 @@ const USDJPY_DATA = {
           "n": 260,
           "mode_bucket_start_utc": "00:00",
           "mode_bucket_end_utc": "00:30",
-          "mode_bucket_pct_of_days": 6.2,
-          "circular_mean_utc": "18:58",
+          "mode_bucket_pct_of_days": 5.8,
+          "circular_mean_utc": "18:52",
           "circular_median_utc": "19:00",
-          "concentration_R": 0.224,
+          "concentration_R": 0.229,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
-              "count": 16,
-              "pct": 6.15
+              "count": 15,
+              "pct": 5.77
             },
             {
               "bucket_start_utc": "00:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "01:00",
@@ -979,13 +979,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "03:00",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "03:30",
-              "count": 5,
-              "pct": 1.92
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "04:00",
@@ -994,8 +994,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "04:30",
-              "count": 1,
-              "pct": 0.38
+              "count": 2,
+              "pct": 0.77
             },
             {
               "bucket_start_utc": "05:00",
@@ -1009,8 +1009,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 7,
-              "pct": 2.69
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "06:30",
@@ -1059,8 +1059,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "11:30",
@@ -1074,8 +1074,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 8,
-              "pct": 3.08
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "13:00",
@@ -1094,8 +1094,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "15:00",
@@ -1109,8 +1109,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 10,
-              "pct": 3.85
+              "count": 9,
+              "pct": 3.46
             },
             {
               "bucket_start_utc": "16:30",
@@ -1124,8 +1124,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "17:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 8,
+              "pct": 3.08
             },
             {
               "bucket_start_utc": "18:00",
@@ -1149,8 +1149,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 11,
-              "pct": 4.23
+              "count": 12,
+              "pct": 4.62
             },
             {
               "bucket_start_utc": "20:30",
@@ -1169,8 +1169,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 12,
-              "pct": 4.62
+              "count": 11,
+              "pct": 4.23
             },
             {
               "bucket_start_utc": "22:30",
@@ -1179,8 +1179,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 8,
-              "pct": 3.08
+              "count": 9,
+              "pct": 3.46
             },
             {
               "bucket_start_utc": "23:30",
@@ -1193,10 +1193,10 @@ const USDJPY_DATA = {
           "n": 66,
           "mode_bucket_start_utc": "15:30",
           "mode_bucket_end_utc": "16:00",
-          "mode_bucket_pct_of_days": 10.6,
-          "circular_mean_utc": "17:34",
-          "circular_median_utc": "16:00",
-          "concentration_R": 0.203,
+          "mode_bucket_pct_of_days": 12.1,
+          "circular_mean_utc": "17:59",
+          "circular_median_utc": "16:40",
+          "concentration_R": 0.221,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1230,8 +1230,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "03:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "03:30",
@@ -1245,8 +1245,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "04:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "05:00",
@@ -1280,8 +1280,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "08:30",
@@ -1325,8 +1325,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "13:00",
@@ -1335,8 +1335,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "14:00",
@@ -1345,8 +1345,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "15:00",
@@ -1355,8 +1355,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 7,
-              "pct": 10.61
+              "count": 8,
+              "pct": 12.12
             },
             {
               "bucket_start_utc": "16:00",
@@ -1375,8 +1375,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "17:30",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "18:00",
@@ -1390,8 +1390,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "19:30",
@@ -1420,38 +1420,38 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 4,
-              "pct": 6.06
+              "count": 5,
+              "pct": 7.58
             },
             {
               "bucket_start_utc": "23:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             }
           ]
         }
       },
       "session_distribution": {
         "Asian": {
-          "n": 2076,
+          "n": 2079,
           "pct": 28.7
         },
         "London_NY_Overlap": {
-          "n": 1561,
+          "n": 1563,
           "pct": 21.5
         },
         "New_York": {
-          "n": 1396,
+          "n": 1399,
           "pct": 19.3
         },
         "Other": {
@@ -1459,7 +1459,7 @@ const USDJPY_DATA = {
           "pct": 15.1
         },
         "London": {
-          "n": 889,
+          "n": 890,
           "pct": 12.3
         },
         "Asian_London_Overlap": {
@@ -1471,18 +1471,18 @@ const USDJPY_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 7244,
+          "n": 7253,
           "mode_bucket_start_utc": "22:00",
           "mode_bucket_end_utc": "22:30",
           "mode_bucket_pct_of_days": 5.5,
-          "circular_mean_utc": "19:07",
+          "circular_mean_utc": "19:08",
           "circular_median_utc": "21:05",
           "concentration_R": 0.126,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
-              "count": 223,
-              "pct": 3.08
+              "count": 224,
+              "pct": 3.09
             },
             {
               "bucket_start_utc": "00:30",
@@ -1492,12 +1492,12 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "01:00",
               "count": 162,
-              "pct": 2.24
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 121,
-              "pct": 1.67
+              "count": 122,
+              "pct": 1.68
             },
             {
               "bucket_start_utc": "02:00",
@@ -1512,7 +1512,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "03:00",
               "count": 62,
-              "pct": 0.86
+              "pct": 0.85
             },
             {
               "bucket_start_utc": "03:30",
@@ -1542,12 +1542,12 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "06:00",
               "count": 141,
-              "pct": 1.95
+              "pct": 1.94
             },
             {
               "bucket_start_utc": "06:30",
               "count": 128,
-              "pct": 1.77
+              "pct": 1.76
             },
             {
               "bucket_start_utc": "07:00",
@@ -1562,7 +1562,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "08:00",
               "count": 141,
-              "pct": 1.95
+              "pct": 1.94
             },
             {
               "bucket_start_utc": "08:30",
@@ -1571,8 +1571,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 119,
-              "pct": 1.64
+              "count": 120,
+              "pct": 1.65
             },
             {
               "bucket_start_utc": "09:30",
@@ -1597,7 +1597,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "11:30",
               "count": 165,
-              "pct": 2.28
+              "pct": 2.27
             },
             {
               "bucket_start_utc": "12:00",
@@ -1606,13 +1606,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 237,
-              "pct": 3.27
+              "count": 238,
+              "pct": 3.28
             },
             {
               "bucket_start_utc": "13:00",
               "count": 225,
-              "pct": 3.11
+              "pct": 3.1
             },
             {
               "bucket_start_utc": "13:30",
@@ -1622,12 +1622,12 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "14:00",
               "count": 233,
-              "pct": 3.22
+              "pct": 3.21
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 186,
-              "pct": 2.57
+              "count": 187,
+              "pct": 2.58
             },
             {
               "bucket_start_utc": "15:00",
@@ -1662,7 +1662,7 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "18:00",
               "count": 128,
-              "pct": 1.77
+              "pct": 1.76
             },
             {
               "bucket_start_utc": "18:30",
@@ -1692,27 +1692,27 @@ const USDJPY_DATA = {
             {
               "bucket_start_utc": "21:00",
               "count": 393,
-              "pct": 5.43
+              "pct": 5.42
             },
             {
               "bucket_start_utc": "21:30",
               "count": 154,
-              "pct": 2.13
+              "pct": 2.12
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 395,
-              "pct": 5.45
+              "count": 398,
+              "pct": 5.49
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 238,
-              "pct": 3.29
+              "count": 239,
+              "pct": 3.3
             },
             {
               "bucket_start_utc": "23:00",
               "count": 233,
-              "pct": 3.22
+              "pct": 3.21
             },
             {
               "bucket_start_utc": "23:30",
@@ -1726,9 +1726,9 @@ const USDJPY_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 6.4,
-          "circular_mean_utc": "20:25",
-          "circular_median_utc": "21:15",
-          "concentration_R": 0.154,
+          "circular_mean_utc": "20:29",
+          "circular_median_utc": "21:30",
+          "concentration_R": 0.155,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1747,8 +1747,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 36,
-              "pct": 2.77
+              "count": 37,
+              "pct": 2.85
             },
             {
               "bucket_start_utc": "02:00",
@@ -1797,8 +1797,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 23,
-              "pct": 1.77
+              "count": 22,
+              "pct": 1.69
             },
             {
               "bucket_start_utc": "07:00",
@@ -1822,8 +1822,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 18,
-              "pct": 1.39
+              "count": 19,
+              "pct": 1.46
             },
             {
               "bucket_start_utc": "09:30",
@@ -1842,8 +1842,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 13,
-              "pct": 1.0
+              "count": 12,
+              "pct": 0.92
             },
             {
               "bucket_start_utc": "11:30",
@@ -1857,18 +1857,18 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 41,
-              "pct": 3.16
+              "count": 42,
+              "pct": 3.24
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 34,
-              "pct": 2.62
+              "count": 33,
+              "pct": 2.54
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 53,
-              "pct": 4.08
+              "count": 52,
+              "pct": 4.01
             },
             {
               "bucket_start_utc": "14:00",
@@ -1877,13 +1877,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 36,
-              "pct": 2.77
+              "count": 37,
+              "pct": 2.85
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 40,
-              "pct": 3.08
+              "count": 39,
+              "pct": 3.0
             },
             {
               "bucket_start_utc": "15:30",
@@ -1892,8 +1892,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "16:00",
-              "count": 23,
-              "pct": 1.77
+              "count": 22,
+              "pct": 1.69
             },
             {
               "bucket_start_utc": "16:30",
@@ -1952,13 +1952,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 66,
-              "pct": 5.08
+              "count": 67,
+              "pct": 5.16
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 14,
-              "pct": 1.08
+              "count": 15,
+              "pct": 1.16
             },
             {
               "bucket_start_utc": "23:00",
@@ -1977,14 +1977,14 @@ const USDJPY_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 8.8,
-          "circular_mean_utc": "22:42",
+          "circular_mean_utc": "22:48",
           "circular_median_utc": "22:00",
-          "concentration_R": 0.116,
+          "concentration_R": 0.129,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
-              "count": 5,
-              "pct": 1.92
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "00:30",
@@ -1998,13 +1998,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 5,
-              "pct": 1.92
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "02:00",
-              "count": 9,
-              "pct": 3.46
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "02:30",
@@ -2058,8 +2058,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "07:30",
-              "count": 7,
-              "pct": 2.69
+              "count": 6,
+              "pct": 2.31
             },
             {
               "bucket_start_utc": "08:00",
@@ -2073,8 +2073,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 6,
-              "pct": 2.31
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "09:30",
@@ -2103,13 +2103,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 9,
-              "pct": 3.46
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "13:00",
@@ -2118,8 +2118,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 11,
-              "pct": 4.23
+              "count": 10,
+              "pct": 3.85
             },
             {
               "bucket_start_utc": "14:00",
@@ -2133,8 +2133,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 5,
-              "pct": 1.92
+              "count": 4,
+              "pct": 1.54
             },
             {
               "bucket_start_utc": "15:30",
@@ -2183,8 +2183,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 3,
-              "pct": 1.15
+              "count": 2,
+              "pct": 0.77
             },
             {
               "bucket_start_utc": "20:30",
@@ -2203,18 +2203,18 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 12,
-              "pct": 4.62
+              "count": 15,
+              "pct": 5.77
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 2,
-              "pct": 0.77
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 8,
-              "pct": 3.08
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "23:30",
@@ -2225,12 +2225,12 @@ const USDJPY_DATA = {
         },
         "3mo": {
           "n": 66,
-          "mode_bucket_start_utc": "02:00",
-          "mode_bucket_end_utc": "02:30",
-          "mode_bucket_pct_of_days": 7.6,
-          "circular_mean_utc": "00:39",
-          "circular_median_utc": "01:25",
-          "concentration_R": 0.128,
+          "mode_bucket_start_utc": "22:00",
+          "mode_bucket_end_utc": "22:30",
+          "mode_bucket_pct_of_days": 9.1,
+          "circular_mean_utc": "23:43",
+          "circular_median_utc": "22:55",
+          "concentration_R": 0.132,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2249,13 +2249,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "02:00",
-              "count": 5,
-              "pct": 7.58
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "02:30",
@@ -2294,8 +2294,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "06:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "06:30",
@@ -2319,13 +2319,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "08:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "09:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "09:30",
@@ -2359,13 +2359,13 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 3,
-              "pct": 4.55
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "13:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "13:30",
@@ -2379,8 +2379,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "14:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "15:00",
@@ -2414,8 +2414,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "18:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "18:30",
@@ -2444,8 +2444,8 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "21:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "21:30",
@@ -2454,18 +2454,18 @@ const USDJPY_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 6,
+              "pct": 9.09
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 4,
-              "pct": 6.06
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "23:30",
@@ -2477,11 +2477,11 @@ const USDJPY_DATA = {
       },
       "session_distribution": {
         "Asian": {
-          "n": 2031,
+          "n": 2033,
           "pct": 28.0
         },
         "London_NY_Overlap": {
-          "n": 1617,
+          "n": 1619,
           "pct": 22.3
         },
         "New_York": {
@@ -2489,11 +2489,11 @@ const USDJPY_DATA = {
           "pct": 16.9
         },
         "Other": {
-          "n": 1180,
+          "n": 1184,
           "pct": 16.3
         },
         "London": {
-          "n": 870,
+          "n": 871,
           "pct": 12.0
         },
         "Asian_London_Overlap": {
@@ -2503,9 +2503,9 @@ const USDJPY_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 7244,
+      "n_days": 7253,
       "same_session_n": 513,
-      "same_session_pct": 7.08,
+      "same_session_pct": 7.07,
       "pairs": {
         "Asian": {
           "Asian": {
@@ -2521,16 +2521,16 @@ const USDJPY_DATA = {
             "pct": 3.74
           },
           "London_NY_Overlap": {
-            "n": 659,
+            "n": 660,
             "pct": 9.1
           },
           "New_York": {
-            "n": 643,
+            "n": 644,
             "pct": 8.88
           },
           "Other": {
             "n": 175,
-            "pct": 2.42
+            "pct": 2.41
           }
         },
         "Asian_London_Overlap": {
@@ -2552,7 +2552,7 @@ const USDJPY_DATA = {
           },
           "New_York": {
             "n": 91,
-            "pct": 1.26
+            "pct": 1.25
           },
           "Other": {
             "n": 53,
@@ -2561,8 +2561,8 @@ const USDJPY_DATA = {
         },
         "London": {
           "Asian": {
-            "n": 319,
-            "pct": 4.4
+            "n": 320,
+            "pct": 4.41
           },
           "Asian_London_Overlap": {
             "n": 14,
@@ -2574,7 +2574,7 @@ const USDJPY_DATA = {
           },
           "London_NY_Overlap": {
             "n": 175,
-            "pct": 2.42
+            "pct": 2.41
           },
           "New_York": {
             "n": 158,
@@ -2587,8 +2587,8 @@ const USDJPY_DATA = {
         },
         "London_NY_Overlap": {
           "Asian": {
-            "n": 721,
-            "pct": 9.95
+            "n": 723,
+            "pct": 9.97
           },
           "Asian_London_Overlap": {
             "n": 56,
@@ -2596,7 +2596,7 @@ const USDJPY_DATA = {
           },
           "London": {
             "n": 191,
-            "pct": 2.64
+            "pct": 2.63
           },
           "London_NY_Overlap": {
             "n": 136,
@@ -2614,7 +2614,7 @@ const USDJPY_DATA = {
         "New_York": {
           "Asian": {
             "n": 559,
-            "pct": 7.72
+            "pct": 7.71
           },
           "Asian_London_Overlap": {
             "n": 63,
@@ -2622,7 +2622,7 @@ const USDJPY_DATA = {
           },
           "London": {
             "n": 183,
-            "pct": 2.53
+            "pct": 2.52
           },
           "London_NY_Overlap": {
             "n": 142,
@@ -2647,16 +2647,16 @@ const USDJPY_DATA = {
             "pct": 0.73
           },
           "London": {
-            "n": 204,
-            "pct": 2.82
+            "n": 205,
+            "pct": 2.83
           },
           "London_NY_Overlap": {
-            "n": 360,
-            "pct": 4.97
+            "n": 361,
+            "pct": 4.98
           },
           "New_York": {
-            "n": 335,
-            "pct": 4.62
+            "n": 337,
+            "pct": 4.65
           },
           "Other": {
             "n": 68,
@@ -2666,7 +2666,7 @@ const USDJPY_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 7244,
+      "n_days": 7253,
       "same_hour_n": 50,
       "same_hour_pct": 0.69,
       "pairs": {
@@ -2732,8 +2732,8 @@ const USDJPY_DATA = {
             "pct": 0.5
           },
           "15": {
-            "n": 36,
-            "pct": 0.5
+            "n": 37,
+            "pct": 0.51
           },
           "16": {
             "n": 30,
@@ -2850,8 +2850,8 @@ const USDJPY_DATA = {
             "pct": 0.23
           },
           "20": {
-            "n": 21,
-            "pct": 0.29
+            "n": 22,
+            "pct": 0.3
           },
           "21": {
             "n": 12,
@@ -2929,7 +2929,7 @@ const USDJPY_DATA = {
           },
           "15": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "16": {
             "n": 15,
@@ -3317,7 +3317,7 @@ const USDJPY_DATA = {
           },
           "14": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "15": {
             "n": 27,
@@ -3411,7 +3411,7 @@ const USDJPY_DATA = {
           },
           "13": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "14": {
             "n": 29,
@@ -3549,7 +3549,7 @@ const USDJPY_DATA = {
           },
           "23": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           }
         },
         "9": {
@@ -3570,8 +3570,8 @@ const USDJPY_DATA = {
             "pct": 0.07
           },
           "4": {
-            "n": 0,
-            "pct": 0.0
+            "n": 1,
+            "pct": 0.01
           },
           "5": {
             "n": 1,
@@ -3940,8 +3940,8 @@ const USDJPY_DATA = {
             "pct": 0.54
           },
           "23": {
-            "n": 39,
-            "pct": 0.54
+            "n": 40,
+            "pct": 0.55
           }
         },
         "13": {
@@ -4056,8 +4056,8 @@ const USDJPY_DATA = {
             "pct": 0.14
           },
           "3": {
-            "n": 10,
-            "pct": 0.14
+            "n": 11,
+            "pct": 0.15
           },
           "4": {
             "n": 16,
@@ -4525,7 +4525,7 @@ const USDJPY_DATA = {
           },
           "22": {
             "n": 33,
-            "pct": 0.46
+            "pct": 0.45
           },
           "23": {
             "n": 26,
@@ -4721,7 +4721,7 @@ const USDJPY_DATA = {
           },
           "22": {
             "n": 33,
-            "pct": 0.46
+            "pct": 0.45
           },
           "23": {
             "n": 26,
@@ -4803,7 +4803,7 @@ const USDJPY_DATA = {
           },
           "18": {
             "n": 25,
-            "pct": 0.35
+            "pct": 0.34
           },
           "19": {
             "n": 35,
@@ -4872,8 +4872,8 @@ const USDJPY_DATA = {
             "pct": 0.29
           },
           "11": {
-            "n": 40,
-            "pct": 0.55
+            "n": 41,
+            "pct": 0.57
           },
           "12": {
             "n": 36,
@@ -4884,8 +4884,8 @@ const USDJPY_DATA = {
             "pct": 0.55
           },
           "14": {
-            "n": 59,
-            "pct": 0.81
+            "n": 60,
+            "pct": 0.83
           },
           "15": {
             "n": 57,
@@ -4896,16 +4896,16 @@ const USDJPY_DATA = {
             "pct": 0.61
           },
           "17": {
-            "n": 33,
-            "pct": 0.46
+            "n": 34,
+            "pct": 0.47
           },
           "18": {
             "n": 31,
             "pct": 0.43
           },
           "19": {
-            "n": 42,
-            "pct": 0.58
+            "n": 43,
+            "pct": 0.59
           },
           "20": {
             "n": 40,
@@ -4987,7 +4987,7 @@ const USDJPY_DATA = {
           },
           "15": {
             "n": 33,
-            "pct": 0.46
+            "pct": 0.45
           },
           "16": {
             "n": 30,
@@ -5032,35 +5032,35 @@ const USDJPY_DATA = {
         "extreme_in_release_window_pct": 35.6
       },
       "other_fridays": {
-        "n": 1116,
+        "n": 1117,
         "mean_range_pips": 104.2,
         "median_range_pips": 89.0,
         "extreme_in_release_window_pct": 22.2
       },
-      "all_days_mean_range_pips": 102.2,
+      "all_days_mean_range_pips": 102.1,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
     "weekly_high_day": {
       "Friday": 540,
       "Monday": 476,
-      "Wednesday": 258,
-      "Thursday": 257,
+      "Wednesday": 259,
+      "Thursday": 258,
       "Tuesday": 233,
       "Sunday": 3
     },
     "weekly_low_day": {
       "Monday": 557,
       "Friday": 429,
-      "Tuesday": 275,
-      "Thursday": 260,
+      "Tuesday": 276,
+      "Thursday": 261,
       "Wednesday": 244,
       "Sunday": 2
     },
     "monthly_high_week_of_month": {
-      "1": 134,
+      "1": 133,
       "2": 75,
-      "3": 50,
+      "3": 51,
       "4": 70,
       "5": 79
     },
@@ -5155,21 +5155,21 @@ const USDJPY_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 8747,
+    "n_labeled_days": 8756,
     "n_data_gap_days": 7,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 4992,
-        "pct": 57.07
+        "n": 5000,
+        "pct": 57.1
       },
       "Compression Day": {
-        "n": 1620,
-        "pct": 18.52
+        "n": 1621,
+        "pct": 18.51
       },
       "Volatile Day": {
         "n": 882,
-        "pct": 10.08
+        "pct": 10.07
       },
       "Trend Day (Up)": {
         "n": 372,
@@ -5177,11 +5177,11 @@ const USDJPY_DATA = {
       },
       "Trend Day (Down)": {
         "n": 297,
-        "pct": 3.4
+        "pct": 3.39
       },
       "Volatile Reversal Day": {
         "n": 283,
-        "pct": 3.24
+        "pct": 3.23
       },
       "Quiet Drift Day (Up)": {
         "n": 180,
@@ -5194,16 +5194,16 @@ const USDJPY_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
-        "Late_Push": 2610,
+        "Late_Push": 2616,
         "Insufficient_History": 878,
         "Late_Resolution": 538,
-        "Early_Resolution": 506,
-        "Fade_Risk": 460
+        "Early_Resolution": 507,
+        "Fade_Risk": 461
       },
       "Compression Day": {
         "Late_Push": 598,
         "Early_Resolution": 352,
-        "Fade_Risk": 272,
+        "Fade_Risk": 273,
         "Insufficient_History": 206,
         "Late_Resolution": 192
       },
@@ -5285,7 +5285,7 @@ const USDJPY_DATA = {
     },
     "nfp": {
       "n_nfp_days": 395,
-      "n_other_fridays": 1347,
+      "n_other_fridays": 1348,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 210,
@@ -5338,14 +5338,14 @@ const USDJPY_DATA = {
       },
       "other_friday_profile_distribution": {
         "Normal Day": {
-          "n": 744,
-          "pct": 55.23,
+          "n": 745,
+          "pct": 55.27,
           "mean_range_pips": 99.3,
-          "median_range_pips": 96.7
+          "median_range_pips": 96.5
         },
         "Compression Day": {
           "n": 248,
-          "pct": 18.41,
+          "pct": 18.4,
           "mean_range_pips": 52.2,
           "median_range_pips": 51.1
         },
@@ -5390,25 +5390,25 @@ const USDJPY_DATA = {
     "asset": "USDJPY"
   },
   "weekly": {
-    "n_labeled_weeks": 1752,
+    "n_labeled_weeks": 1754,
     "n_short_weeks": 1,
     "n_insufficient_history_weeks": 14,
     "profile_distribution": {
       "Normal Week": {
-        "n": 1003,
-        "pct": 57.25
+        "n": 1004,
+        "pct": 57.24
       },
       "Compression Week": {
-        "n": 328,
-        "pct": 18.72
+        "n": 329,
+        "pct": 18.76
       },
       "Volatile Week": {
         "n": 163,
-        "pct": 9.3
+        "pct": 9.29
       },
       "Trend Week (Up)": {
         "n": 86,
-        "pct": 4.91
+        "pct": 4.9
       },
       "Volatile Reversal Week": {
         "n": 61,
@@ -5416,7 +5416,7 @@ const USDJPY_DATA = {
       },
       "Trend Week (Down)": {
         "n": 59,
-        "pct": 3.37
+        "pct": 3.36
       },
       "Quiet Drift Week (Up)": {
         "n": 34,
@@ -5429,7 +5429,7 @@ const USDJPY_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Week": {
-        "Late_Push": 612,
+        "Late_Push": 613,
         "Late_Resolution": 185,
         "Fade_Risk": 145,
         "Early_Resolution": 57,
@@ -5438,7 +5438,7 @@ const USDJPY_DATA = {
       "Compression Week": {
         "Late_Push": 147,
         "Fade_Risk": 79,
-        "Late_Resolution": 71,
+        "Late_Resolution": 72,
         "Early_Resolution": 31
       },
       "Volatile Week": {
@@ -5479,14 +5479,14 @@ const USDJPY_DATA = {
     },
     "extreme_spread_by_profile": {
       "Normal Week": {
-        "Spread": 822,
+        "Spread": 823,
         "Adjacent": 143,
         "Same_Day": 34,
         "Insufficient_History": 4
       },
       "Compression Week": {
         "Spread": 237,
-        "Adjacent": 70,
+        "Adjacent": 71,
         "Same_Day": 21
       },
       "Volatile Week": {
@@ -5527,7 +5527,7 @@ const USDJPY_DATA = {
         "median": 133.0
       },
       "Normal Week": {
-        "mean": 226.2,
+        "mean": 226.1,
         "median": 215.0
       },
       "Quiet Drift Week (Down)": {
@@ -5556,14 +5556,14 @@ const USDJPY_DATA = {
       }
     },
     "weekday_pair_distribution": {
-      "n_weeks": 1761,
+      "n_weeks": 1763,
       "same_day_n": 72,
-      "same_day_pct": 4.09,
+      "same_day_pct": 4.08,
       "pairs": {
         "Monday": {
           "Monday": {
             "n": 23,
-            "pct": 1.31
+            "pct": 1.3
           },
           "Tuesday": {
             "n": 40,
@@ -5575,11 +5575,11 @@ const USDJPY_DATA = {
           },
           "Thursday": {
             "n": 125,
-            "pct": 7.1
+            "pct": 7.09
           },
           "Friday": {
             "n": 274,
-            "pct": 15.56
+            "pct": 15.54
           }
         },
         "Tuesday": {
@@ -5596,12 +5596,12 @@ const USDJPY_DATA = {
             "pct": 1.59
           },
           "Thursday": {
-            "n": 63,
-            "pct": 3.58
+            "n": 64,
+            "pct": 3.63
           },
           "Friday": {
             "n": 141,
-            "pct": 8.01
+            "pct": 8.0
           }
         },
         "Wednesday": {
@@ -5619,25 +5619,25 @@ const USDJPY_DATA = {
           },
           "Thursday": {
             "n": 29,
-            "pct": 1.65
+            "pct": 1.64
           },
           "Friday": {
             "n": 84,
-            "pct": 4.77
+            "pct": 4.76
           }
         },
         "Thursday": {
           "Monday": {
             "n": 140,
-            "pct": 7.95
+            "pct": 7.94
           },
           "Tuesday": {
             "n": 55,
             "pct": 3.12
           },
           "Wednesday": {
-            "n": 37,
-            "pct": 2.1
+            "n": 38,
+            "pct": 2.16
           },
           "Thursday": {
             "n": 8,
@@ -5645,17 +5645,17 @@ const USDJPY_DATA = {
           },
           "Friday": {
             "n": 20,
-            "pct": 1.14
+            "pct": 1.13
           }
         },
         "Friday": {
           "Monday": {
             "n": 190,
-            "pct": 10.79
+            "pct": 10.78
           },
           "Tuesday": {
             "n": 97,
-            "pct": 5.51
+            "pct": 5.5
           },
           "Wednesday": {
             "n": 89,
@@ -5667,7 +5667,7 @@ const USDJPY_DATA = {
           },
           "Friday": {
             "n": 20,
-            "pct": 1.14
+            "pct": 1.13
           }
         }
       }
@@ -5677,29 +5677,29 @@ const USDJPY_DATA = {
     "asset": "USDJPY"
   },
   "monthly": {
-    "n_labeled_months": 397,
-    "n_short_months": 2,
+    "n_labeled_months": 398,
+    "n_short_months": 1,
     "n_insufficient_history_months": 9,
     "profile_distribution": {
       "Normal Month": {
         "n": 231,
-        "pct": 58.19
+        "pct": 58.04
       },
       "Compression Month": {
-        "n": 70,
-        "pct": 17.63
+        "n": 71,
+        "pct": 17.84
       },
       "Volatile Month": {
         "n": 29,
-        "pct": 7.3
+        "pct": 7.29
       },
       "Trend Month (Up)": {
         "n": 22,
-        "pct": 5.54
+        "pct": 5.53
       },
       "Volatile Reversal Month": {
         "n": 20,
-        "pct": 5.04
+        "pct": 5.03
       },
       "Trend Month (Down)": {
         "n": 12,
@@ -5707,7 +5707,7 @@ const USDJPY_DATA = {
       },
       "Quiet Drift Month (Up)": {
         "n": 8,
-        "pct": 2.02
+        "pct": 2.01
       },
       "Quiet Drift Month (Down)": {
         "n": 5,
@@ -5722,7 +5722,7 @@ const USDJPY_DATA = {
         "Late_Resolution": 21
       },
       "Compression Month": {
-        "Late_Push": 31,
+        "Late_Push": 32,
         "Fade_Risk": 21,
         "Early_Resolution": 11,
         "Late_Resolution": 7
@@ -5765,7 +5765,7 @@ const USDJPY_DATA = {
         "Same_Week": 11
       },
       "Compression Month": {
-        "Spread": 52,
+        "Spread": 53,
         "Adjacent": 14,
         "Same_Week": 4
       },
@@ -5797,8 +5797,8 @@ const USDJPY_DATA = {
     },
     "avg_range_pips_by_profile": {
       "Compression Month": {
-        "mean": 324.5,
-        "median": 318.8
+        "mean": 323.8,
+        "median": 316.5
       },
       "Normal Month": {
         "mean": 473.2,
@@ -5830,36 +5830,36 @@ const USDJPY_DATA = {
       }
     },
     "week_of_month_pair_distribution": {
-      "n_months": 406,
+      "n_months": 407,
       "same_week_n": 20,
-      "same_week_pct": 4.93,
+      "same_week_pct": 4.91,
       "pairs": {
         "1": {
           "1": {
             "n": 9,
-            "pct": 2.22
+            "pct": 2.21
           },
           "2": {
             "n": 16,
-            "pct": 3.94
+            "pct": 3.93
           },
           "3": {
-            "n": 31,
-            "pct": 7.64
+            "n": 32,
+            "pct": 7.86
           },
           "4": {
             "n": 46,
-            "pct": 11.33
+            "pct": 11.3
           },
           "5": {
             "n": 58,
-            "pct": 14.29
+            "pct": 14.25
           }
         },
         "2": {
           "1": {
             "n": 20,
-            "pct": 4.93
+            "pct": 4.91
           },
           "2": {
             "n": 2,
@@ -5871,7 +5871,7 @@ const USDJPY_DATA = {
           },
           "4": {
             "n": 14,
-            "pct": 3.45
+            "pct": 3.44
           },
           "5": {
             "n": 10,
@@ -5881,7 +5881,7 @@ const USDJPY_DATA = {
         "3": {
           "1": {
             "n": 35,
-            "pct": 8.62
+            "pct": 8.6
           },
           "2": {
             "n": 8,
@@ -5893,21 +5893,21 @@ const USDJPY_DATA = {
           },
           "4": {
             "n": 4,
-            "pct": 0.99
+            "pct": 0.98
           },
           "5": {
             "n": 9,
-            "pct": 2.22
+            "pct": 2.21
           }
         },
         "4": {
           "1": {
             "n": 35,
-            "pct": 8.62
+            "pct": 8.6
           },
           "2": {
             "n": 28,
-            "pct": 6.9
+            "pct": 6.88
           },
           "3": {
             "n": 2,
@@ -5925,11 +5925,11 @@ const USDJPY_DATA = {
         "5": {
           "1": {
             "n": 34,
-            "pct": 8.37
+            "pct": 8.35
           },
           "2": {
             "n": 21,
-            "pct": 5.17
+            "pct": 5.16
           },
           "3": {
             "n": 5,
@@ -6654,123 +6654,123 @@ const USDJPY_DATA = {
     "hourly": {
       "0": {
         "mean_range_pips": 22.66,
-        "mean_activity_pips": 82.12,
-        "n_days": 7097
+        "mean_activity_pips": 82.11,
+        "n_days": 7106
       },
       "1": {
         "mean_range_pips": 19.44,
-        "mean_activity_pips": 73.3,
-        "n_days": 7001
+        "mean_activity_pips": 73.29,
+        "n_days": 7010
       },
       "2": {
         "mean_range_pips": 16.45,
-        "mean_activity_pips": 63.15,
-        "n_days": 6777
+        "mean_activity_pips": 63.14,
+        "n_days": 6786
       },
       "3": {
-        "mean_range_pips": 16.12,
-        "mean_activity_pips": 61.58,
-        "n_days": 6986
+        "mean_range_pips": 16.11,
+        "mean_activity_pips": 61.55,
+        "n_days": 6995
       },
       "4": {
         "mean_range_pips": 16.57,
-        "mean_activity_pips": 63.98,
-        "n_days": 7107
+        "mean_activity_pips": 63.94,
+        "n_days": 7116
       },
       "5": {
         "mean_range_pips": 19.06,
-        "mean_activity_pips": 74.0,
-        "n_days": 7177
+        "mean_activity_pips": 73.96,
+        "n_days": 7186
       },
       "6": {
-        "mean_range_pips": 22.15,
-        "mean_activity_pips": 85.01,
-        "n_days": 7196
+        "mean_range_pips": 22.14,
+        "mean_activity_pips": 84.96,
+        "n_days": 7205
       },
       "7": {
-        "mean_range_pips": 23.24,
-        "mean_activity_pips": 89.04,
-        "n_days": 7198
+        "mean_range_pips": 23.23,
+        "mean_activity_pips": 89.0,
+        "n_days": 7207
       },
       "8": {
-        "mean_range_pips": 22.1,
-        "mean_activity_pips": 85.41,
-        "n_days": 7193
+        "mean_range_pips": 22.09,
+        "mean_activity_pips": 85.39,
+        "n_days": 7202
       },
       "9": {
         "mean_range_pips": 20.0,
-        "mean_activity_pips": 79.27,
-        "n_days": 7194
+        "mean_activity_pips": 79.24,
+        "n_days": 7203
       },
       "10": {
-        "mean_range_pips": 19.07,
-        "mean_activity_pips": 76.33,
-        "n_days": 7196
+        "mean_range_pips": 19.06,
+        "mean_activity_pips": 76.29,
+        "n_days": 7205
       },
       "11": {
-        "mean_range_pips": 22.65,
-        "mean_activity_pips": 85.29,
-        "n_days": 7197
+        "mean_range_pips": 22.63,
+        "mean_activity_pips": 85.23,
+        "n_days": 7206
       },
       "12": {
-        "mean_range_pips": 26.9,
-        "mean_activity_pips": 98.37,
-        "n_days": 7201
+        "mean_range_pips": 26.89,
+        "mean_activity_pips": 98.32,
+        "n_days": 7210
       },
       "13": {
-        "mean_range_pips": 28.19,
-        "mean_activity_pips": 105.02,
-        "n_days": 7200
+        "mean_range_pips": 28.17,
+        "mean_activity_pips": 104.97,
+        "n_days": 7209
       },
       "14": {
         "mean_range_pips": 27.1,
-        "mean_activity_pips": 102.71,
-        "n_days": 7202
+        "mean_activity_pips": 102.68,
+        "n_days": 7211
       },
       "15": {
         "mean_range_pips": 23.07,
-        "mean_activity_pips": 88.63,
-        "n_days": 7144
+        "mean_activity_pips": 88.61,
+        "n_days": 7153
       },
       "16": {
         "mean_range_pips": 19.02,
-        "mean_activity_pips": 73.78,
-        "n_days": 7010
+        "mean_activity_pips": 73.76,
+        "n_days": 7019
       },
       "17": {
         "mean_range_pips": 17.95,
-        "mean_activity_pips": 68.54,
-        "n_days": 6885
+        "mean_activity_pips": 68.52,
+        "n_days": 6894
       },
       "18": {
-        "mean_range_pips": 16.81,
-        "mean_activity_pips": 64.37,
-        "n_days": 6680
+        "mean_range_pips": 16.8,
+        "mean_activity_pips": 64.34,
+        "n_days": 6689
       },
       "19": {
         "mean_range_pips": 14.94,
-        "mean_activity_pips": 58.02,
-        "n_days": 6615
+        "mean_activity_pips": 58.01,
+        "n_days": 6624
       },
       "20": {
         "mean_range_pips": 13.55,
-        "mean_activity_pips": 51.81,
-        "n_days": 5805
+        "mean_activity_pips": 51.79,
+        "n_days": 5814
       },
       "21": {
         "mean_range_pips": 13.45,
-        "mean_activity_pips": 48.01,
-        "n_days": 5876
+        "mean_activity_pips": 47.98,
+        "n_days": 5885
       },
       "22": {
-        "mean_range_pips": 16.26,
-        "mean_activity_pips": 57.0,
-        "n_days": 6826
+        "mean_range_pips": 16.25,
+        "mean_activity_pips": 56.97,
+        "n_days": 6835
       },
       "23": {
-        "mean_range_pips": 20.48,
-        "mean_activity_pips": 72.68,
-        "n_days": 7135
+        "mean_range_pips": 20.47,
+        "mean_activity_pips": 72.65,
+        "n_days": 7144
       }
     },
     "session_windows": {
@@ -6785,15 +6785,15 @@ const USDJPY_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 19.12,
-        "mean_activity_pips": 71.98
+        "mean_range_pips": 19.11,
+        "mean_activity_pips": 71.95
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 23.24,
-        "mean_activity_pips": 89.04
+        "mean_range_pips": 23.23,
+        "mean_activity_pips": 89.0
       },
       "london_only": {
         "hours": [
@@ -6803,7 +6803,7 @@ const USDJPY_DATA = {
           11
         ],
         "mean_range_pips": 20.95,
-        "mean_activity_pips": 81.58
+        "mean_activity_pips": 81.54
       },
       "london_ny_overlap": {
         "hours": [
@@ -6813,7 +6813,7 @@ const USDJPY_DATA = {
           15
         ],
         "mean_range_pips": 26.31,
-        "mean_activity_pips": 98.68
+        "mean_activity_pips": 98.65
       },
       "ny_only": {
         "hours": [
@@ -6824,53 +6824,53 @@ const USDJPY_DATA = {
           20
         ],
         "mean_range_pips": 16.45,
-        "mean_activity_pips": 63.3
+        "mean_activity_pips": 63.28
       }
     },
     "asset": "USDJPY"
   },
   "range_forecast": {
     "asset": "USDJPY",
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-17",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 82.4,
+    "adr20": 83.4,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-07",
-        "mean": 84.2,
-        "q10": 44.6,
-        "q90": 137.8,
-        "q10_raw": 43.0,
-        "q90_raw": 130.8
+        "target_date": "2026-12-18",
+        "mean": 94.0,
+        "q10": 52.1,
+        "q90": 149.0,
+        "q10_raw": 50.0,
+        "q90_raw": 141.5
       },
       "h5": {
-        "mean": 87.0
+        "mean": 90.1
       },
       "h20": {
-        "mean": 88.0
+        "mean": 89.5
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
         "h1": 0.938,
-        "h5": 0.922,
-        "h20": 0.915
+        "h5": 0.93,
+        "h20": 0.925
       },
       "mae": {
         "h1": {
-          "timesfm": 40.6,
-          "adr20": 43.3
+          "timesfm": 40.3,
+          "adr20": 43.0
         },
         "h5": {
-          "timesfm": 26.6,
-          "adr20": 28.9
+          "timesfm": 26.5,
+          "adr20": 28.5
         },
         "h20": {
-          "timesfm": 20.3,
-          "adr20": 22.2
+          "timesfm": 20.2,
+          "adr20": 21.9
         }
       },
       "n": {
@@ -6878,77 +6878,14 @@ const USDJPY_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2024-12-31",
-      "to": "2026-12-03",
+      "from": "2025-01-14",
+      "to": "2026-12-16",
       "band_n": 500,
-      "band_coverage": 0.808,
+      "band_coverage": 0.81,
       "above_q90": 0.096,
-      "below_q10": 0.096
+      "below_q10": 0.094
     },
     "recent": [
-      {
-        "date": "2026-09-14",
-        "actual": 165.9,
-        "mean": 124.3,
-        "q10": 67.5,
-        "q90": 202.7
-      },
-      {
-        "date": "2026-09-15",
-        "actual": 103.0,
-        "mean": 131.9,
-        "q10": 71.9,
-        "q90": 212.7
-      },
-      {
-        "date": "2026-09-16",
-        "actual": 159.4,
-        "mean": 112.9,
-        "q10": 59.9,
-        "q90": 185.2
-      },
-      {
-        "date": "2026-09-17",
-        "actual": 98.7,
-        "mean": 134.9,
-        "q10": 76.2,
-        "q90": 213.0
-      },
-      {
-        "date": "2026-09-18",
-        "actual": 218.2,
-        "mean": 113.4,
-        "q10": 60.3,
-        "q90": 186.5
-      },
-      {
-        "date": "2026-09-21",
-        "actual": 95.1,
-        "mean": 150.5,
-        "q10": 81.3,
-        "q90": 239.9
-      },
-      {
-        "date": "2026-09-22",
-        "actual": 94.9,
-        "mean": 123.3,
-        "q10": 66.7,
-        "q90": 198.6
-      },
-      {
-        "date": "2026-09-23",
-        "actual": 111.9,
-        "mean": 113.1,
-        "q10": 62.6,
-        "q90": 182.0
-      },
-      {
-        "date": "2026-09-24",
-        "actual": 123.9,
-        "mean": 112.7,
-        "q10": 62.1,
-        "q90": 181.4
-      },
       {
         "date": "2026-09-25",
         "actual": 195.9,
@@ -7308,10 +7245,73 @@ const USDJPY_DATA = {
       },
       {
         "date": "2026-12-07",
-        "actual": null,
+        "actual": 76.8,
         "mean": 84.2,
         "q10": 44.6,
         "q90": 137.8
+      },
+      {
+        "date": "2026-12-08",
+        "actual": 70.5,
+        "mean": 82.9,
+        "q10": 44.2,
+        "q90": 136.2
+      },
+      {
+        "date": "2026-12-09",
+        "actual": 104.5,
+        "mean": 86.9,
+        "q10": 47.4,
+        "q90": 140.3
+      },
+      {
+        "date": "2026-12-10",
+        "actual": 100.5,
+        "mean": 97.7,
+        "q10": 55.2,
+        "q90": 153.5
+      },
+      {
+        "date": "2026-12-11",
+        "actual": 74.7,
+        "mean": 91.6,
+        "q10": 49.2,
+        "q90": 148.0
+      },
+      {
+        "date": "2026-12-14",
+        "actual": 70.4,
+        "mean": 85.5,
+        "q10": 46.8,
+        "q90": 138.4
+      },
+      {
+        "date": "2026-12-15",
+        "actual": 47.6,
+        "mean": 83.3,
+        "q10": 46.9,
+        "q90": 133.3
+      },
+      {
+        "date": "2026-12-16",
+        "actual": 58.9,
+        "mean": 75.8,
+        "q10": 40.0,
+        "q90": 124.6
+      },
+      {
+        "date": "2026-12-17",
+        "actual": 118.2,
+        "mean": 75.6,
+        "q10": 39.0,
+        "q90": 125.5
+      },
+      {
+        "date": "2026-12-18",
+        "actual": null,
+        "mean": 94.0,
+        "q10": 52.1,
+        "q90": 149.0
       }
     ]
   }

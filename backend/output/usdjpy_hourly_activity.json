@@ -2,123 +2,123 @@
   "hourly": {
     "0": {
       "mean_range_pips": 22.66,
-      "mean_activity_pips": 82.12,
-      "n_days": 7097
+      "mean_activity_pips": 82.11,
+      "n_days": 7106
     },
     "1": {
       "mean_range_pips": 19.44,
-      "mean_activity_pips": 73.3,
-      "n_days": 7001
+      "mean_activity_pips": 73.29,
+      "n_days": 7010
     },
     "2": {
       "mean_range_pips": 16.45,
-      "mean_activity_pips": 63.15,
-      "n_days": 6777
+      "mean_activity_pips": 63.14,
+      "n_days": 6786
     },
     "3": {
-      "mean_range_pips": 16.12,
-      "mean_activity_pips": 61.58,
-      "n_days": 6986
+      "mean_range_pips": 16.11,
+      "mean_activity_pips": 61.55,
+      "n_days": 6995
     },
     "4": {
       "mean_range_pips": 16.57,
-      "mean_activity_pips": 63.98,
-      "n_days": 7107
+      "mean_activity_pips": 63.94,
+      "n_days": 7116
     },
     "5": {
       "mean_range_pips": 19.06,
-      "mean_activity_pips": 74.0,
-      "n_days": 7177
+      "mean_activity_pips": 73.96,
+      "n_days": 7186
     },
     "6": {
-      "mean_range_pips": 22.15,
-      "mean_activity_pips": 85.01,
-      "n_days": 7196
+      "mean_range_pips": 22.14,
+      "mean_activity_pips": 84.96,
+      "n_days": 7205
     },
     "7": {
-      "mean_range_pips": 23.24,
-      "mean_activity_pips": 89.04,
-      "n_days": 7198
+      "mean_range_pips": 23.23,
+      "mean_activity_pips": 89.0,
+      "n_days": 7207
     },
     "8": {
-      "mean_range_pips": 22.1,
-      "mean_activity_pips": 85.41,
-      "n_days": 7193
+      "mean_range_pips": 22.09,
+      "mean_activity_pips": 85.39,
+      "n_days": 7202
     },
     "9": {
       "mean_range_pips": 20.0,
-      "mean_activity_pips": 79.27,
-      "n_days": 7194
+      "mean_activity_pips": 79.24,
+      "n_days": 7203
     },
     "10": {
-      "mean_range_pips": 19.07,
-      "mean_activity_pips": 76.33,
-      "n_days": 7196
+      "mean_range_pips": 19.06,
+      "mean_activity_pips": 76.29,
+      "n_days": 7205
     },
     "11": {
-      "mean_range_pips": 22.65,
-      "mean_activity_pips": 85.29,
-      "n_days": 7197
+      "mean_range_pips": 22.63,
+      "mean_activity_pips": 85.23,
+      "n_days": 7206
     },
     "12": {
-      "mean_range_pips": 26.9,
-      "mean_activity_pips": 98.37,
-      "n_days": 7201
+      "mean_range_pips": 26.89,
+      "mean_activity_pips": 98.32,
+      "n_days": 7210
     },
     "13": {
-      "mean_range_pips": 28.19,
-      "mean_activity_pips": 105.02,
-      "n_days": 7200
+      "mean_range_pips": 28.17,
+      "mean_activity_pips": 104.97,
+      "n_days": 7209
     },
     "14": {
       "mean_range_pips": 27.1,
-      "mean_activity_pips": 102.71,
-      "n_days": 7202
+      "mean_activity_pips": 102.68,
+      "n_days": 7211
     },
     "15": {
       "mean_range_pips": 23.07,
-      "mean_activity_pips": 88.63,
-      "n_days": 7144
+      "mean_activity_pips": 88.61,
+      "n_days": 7153
     },
     "16": {
       "mean_range_pips": 19.02,
-      "mean_activity_pips": 73.78,
-      "n_days": 7010
+      "mean_activity_pips": 73.76,
+      "n_days": 7019
     },
     "17": {
       "mean_range_pips": 17.95,
-      "mean_activity_pips": 68.54,
-      "n_days": 6885
+      "mean_activity_pips": 68.52,
+      "n_days": 6894
     },
     "18": {
-      "mean_range_pips": 16.81,
-      "mean_activity_pips": 64.37,
-      "n_days": 6680
+      "mean_range_pips": 16.8,
+      "mean_activity_pips": 64.34,
+      "n_days": 6689
     },
     "19": {
       "mean_range_pips": 14.94,
-      "mean_activity_pips": 58.02,
-      "n_days": 6615
+      "mean_activity_pips": 58.01,
+      "n_days": 6624
     },
     "20": {
       "mean_range_pips": 13.55,
-      "mean_activity_pips": 51.81,
-      "n_days": 5805
+      "mean_activity_pips": 51.79,
+      "n_days": 5814
     },
     "21": {
       "mean_range_pips": 13.45,
-      "mean_activity_pips": 48.01,
-      "n_days": 5876
+      "mean_activity_pips": 47.98,
+      "n_days": 5885
     },
     "22": {
-      "mean_range_pips": 16.26,
-      "mean_activity_pips": 57.0,
-      "n_days": 6826
+      "mean_range_pips": 16.25,
+      "mean_activity_pips": 56.97,
+      "n_days": 6835
     },
     "23": {
-      "mean_range_pips": 20.48,
-      "mean_activity_pips": 72.68,
-      "n_days": 7135
+      "mean_range_pips": 20.47,
+      "mean_activity_pips": 72.65,
+      "n_days": 7144
     }
   },
   "session_windows": {
@@ -133,15 +133,15 @@
         5,
         6
       ],
-      "mean_range_pips": 19.12,
-      "mean_activity_pips": 71.98
+      "mean_range_pips": 19.11,
+      "mean_activity_pips": 71.95
     },
     "asian_london_overlap": {
       "hours": [
         7
       ],
-      "mean_range_pips": 23.24,
-      "mean_activity_pips": 89.04
+      "mean_range_pips": 23.23,
+      "mean_activity_pips": 89.0
     },
     "london_only": {
       "hours": [
@@ -151,7 +151,7 @@
         11
       ],
       "mean_range_pips": 20.95,
-      "mean_activity_pips": 81.58
+      "mean_activity_pips": 81.54
     },
     "london_ny_overlap": {
       "hours": [
@@ -161,7 +161,7 @@
         15
       ],
       "mean_range_pips": 26.31,
-      "mean_activity_pips": 98.68
+      "mean_activity_pips": 98.65
     },
     "ny_only": {
       "hours": [
@@ -172,7 +172,7 @@
         20
       ],
       "mean_range_pips": 16.45,
-      "mean_activity_pips": 63.3
+      "mean_activity_pips": 63.28
     }
   },
   "asset": "USDJPY"

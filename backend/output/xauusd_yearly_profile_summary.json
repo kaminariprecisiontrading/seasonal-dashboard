@@ -8,8 +8,8 @@
       "pct": 42.86
     },
     "Volatile Year": {
-      "n": 5,
-      "pct": 23.81
+      "n": 4,
+      "pct": 19.05
     },
     "Volatile Reversal Year": {
       "n": 3,
@@ -20,8 +20,8 @@
       "pct": 14.29
     },
     "Trend Year (Down)": {
-      "n": 1,
-      "pct": 4.76
+      "n": 2,
+      "pct": 9.52
     }
   },
   "extreme_timing_by_profile": {
@@ -31,7 +31,7 @@
       "Early_Resolution": 1
     },
     "Volatile Year": {
-      "Late_Push": 4,
+      "Late_Push": 3,
       "Fade_Risk": 1
     },
     "Volatile Reversal Year": {
@@ -43,7 +43,8 @@
       "Late_Push": 3
     },
     "Trend Year (Down)": {
-      "Early_Resolution": 1
+      "Early_Resolution": 1,
+      "Late_Push": 1
     }
   },
   "extreme_spread_by_profile": {
@@ -51,7 +52,7 @@
       "Spread": 9
     },
     "Volatile Year": {
-      "Spread": 5
+      "Spread": 4
     },
     "Volatile Reversal Year": {
       "Spread": 3
@@ -60,7 +61,7 @@
       "Spread": 3
     },
     "Trend Year (Down)": {
-      "Spread": 1
+      "Spread": 2
     }
   },
   "avg_range_pips_by_profile": {
@@ -69,8 +70,8 @@
       "median": 26877.0
     },
     "Trend Year (Down)": {
-      "mean": 51708.0,
-      "median": 51708.0
+      "mean": 134343.0,
+      "median": 134343.0
     },
     "Trend Year (Up)": {
       "mean": 85518.0,
@@ -81,8 +82,8 @@
       "median": 35080.0
     },
     "Volatile Year": {
-      "mean": 92724.6,
-      "median": 62333.0
+      "mean": 61661.2,
+      "median": 61803.0
     }
   },
   "month_pair_distribution": {
