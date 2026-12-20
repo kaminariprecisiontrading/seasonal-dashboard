@@ -1,44 +1,44 @@
 {
  "asset": "AUDUSD",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "model": "google/timesfm-2.5-200m-pytorch",
  "context_days": 1024,
  "calibration_window": 500,
  "trades_weekends": false,
- "adr20": 59.5,
+ "adr20": 58.1,
  "forecast": {
   "h1": {
-   "target_date": "2026-12-18",
-   "mean": 54.6,
-   "q10": 32.7,
-   "q90": 83.1,
-   "q10_raw": 31.6,
-   "q90_raw": 79.1
+   "target_date": "2026-12-21",
+   "mean": 52.5,
+   "q10": 31.3,
+   "q90": 80.2,
+   "q10_raw": 30.3,
+   "q90_raw": 76.3
   },
   "h5": {
-   "mean": 54.3
+   "mean": 52.9
   },
   "h20": {
-   "mean": 53.4
+   "mean": 52.5
   }
  },
  "track_record": {
   "rel_mae_vs_adr20": {
    "h1": 0.913,
    "h5": 0.874,
-   "h20": 0.882
+   "h20": 0.883
   },
   "mae": {
    "h1": {
     "timesfm": 16.8,
-    "adr20": 18.4
+    "adr20": 18.5
    },
    "h5": {
-    "timesfm": 10.8,
+    "timesfm": 10.9,
     "adr20": 12.4
    },
    "h20": {
-    "timesfm": 8.6,
+    "timesfm": 8.7,
     "adr20": 9.8
    }
   },
@@ -47,21 +47,14 @@
    "h5": 500,
    "h20": 500
   },
-  "from": "2025-01-14",
-  "to": "2026-12-16",
+  "from": "2025-01-15",
+  "to": "2026-12-17",
   "band_n": 500,
   "band_coverage": 0.798,
   "above_q90": 0.106,
   "below_q10": 0.096
  },
  "recent": [
-  {
-   "date": "2026-09-25",
-   "actual": 38.9,
-   "mean": 46.3,
-   "q10": 26.7,
-   "q90": 71.0
-  },
   {
    "date": "2026-09-28",
    "actual": 34.8,
@@ -477,10 +470,17 @@
   },
   {
    "date": "2026-12-18",
-   "actual": null,
+   "actual": 44.9,
    "mean": 54.6,
    "q10": 32.7,
    "q90": 83.1
+  },
+  {
+   "date": "2026-12-21",
+   "actual": null,
+   "mean": 52.5,
+   "q10": 31.3,
+   "q90": 80.2
   }
  ]
 }

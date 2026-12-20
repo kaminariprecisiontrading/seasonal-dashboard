@@ -4,23 +4,23 @@ const BTCUSD_DATA = {
   "stats": {
     "asset": "BTCUSD",
     "unit": "points",
-    "as_of": "2026-12-17",
-    "n_days": 2986,
+    "as_of": "2026-12-19",
+    "n_days": 2988,
     "n_weeks": 475,
     "n_months": 111,
     "n_years": 10,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 2986,
-          "mean": 184967.4,
-          "median": 138427.0,
-          "std": 168210.8,
+          "n": 2988,
+          "mean": 184988.0,
+          "median": 138474.5,
+          "std": 168157.6,
           "min": 5029.0,
           "max": 1335134.0,
           "mode_binned": {
-            "bin_low": 18471.0,
-            "bin_high": 42693.5,
+            "bin_low": 18471.4,
+            "bin_high": 42688.2,
             "count": 414,
             "pct_of_n": 13.9
           },
@@ -30,23 +30,23 @@ const BTCUSD_DATA = {
             "pct_of_n": 0.1,
             "n_values_tied": 2
           },
-          "p05": 18471.0,
-          "p10": 27156.5,
-          "p20": 44933.0,
-          "p25": 55015.8,
-          "p50": 138427.0,
-          "p75": 263894.5,
-          "p80": 294725.0,
-          "p90": 403022.5,
-          "p95": 502921.0,
-          "compression_threshold_pips": 44933.0,
-          "expansion_threshold_pips": 294725.0
+          "p05": 18471.4,
+          "p10": 27173.5,
+          "p20": 44943.8,
+          "p25": 55023.2,
+          "p50": 138474.5,
+          "p75": 263831.5,
+          "p80": 294631.0,
+          "p90": 402949.5,
+          "p95": 502807.0,
+          "compression_threshold_pips": 44943.8,
+          "expansion_threshold_pips": 294631.0
         },
         "5y": {
           "n": 1825,
-          "mean": 218834.1,
+          "mean": 218820.9,
           "median": 178589.0,
-          "std": 166814.7,
+          "std": 166810.5,
           "min": 7360.0,
           "max": 1335134.0,
           "mode_binned": {
@@ -75,16 +75,16 @@ const BTCUSD_DATA = {
         },
         "1y": {
           "n": 366,
-          "mean": 249103.1,
-          "median": 222685.5,
-          "std": 153536.3,
+          "mean": 247519.8,
+          "median": 221420.5,
+          "std": 152380.8,
           "min": 37887.0,
           "max": 1160204.0,
           "mode_binned": {
-            "bin_low": 116965.8,
-            "bin_high": 138644.3,
-            "count": 31,
-            "pct_of_n": 8.5
+            "bin_low": 116424.3,
+            "bin_high": 137832.1,
+            "count": 32,
+            "pct_of_n": 8.7
           },
           "mode_raw": {
             "value": 37887.0,
@@ -96,24 +96,24 @@ const BTCUSD_DATA = {
           "p10": 94530.0,
           "p20": 127625.0,
           "p25": 140113.8,
-          "p50": 222685.5,
-          "p75": 310654.5,
-          "p80": 332387.0,
-          "p90": 417819.0,
-          "p95": 507179.2,
+          "p50": 221420.5,
+          "p75": 308974.2,
+          "p80": 330826.0,
+          "p90": 414724.0,
+          "p95": 501764.5,
           "compression_threshold_pips": 127625.0,
-          "expansion_threshold_pips": 332387.0
+          "expansion_threshold_pips": 330826.0
         },
         "3mo": {
           "n": 92,
-          "mean": 268526.8,
+          "mean": 265928.2,
           "median": 227077.0,
-          "std": 158193.8,
+          "std": 155785.3,
           "min": 61427.0,
           "max": 879879.0,
           "mode_binned": {
-            "bin_low": 151640.4,
-            "bin_high": 175889.2,
+            "bin_low": 175889.2,
+            "bin_high": 200138.0,
             "count": 9,
             "pct_of_n": 9.8
           },
@@ -125,24 +125,24 @@ const BTCUSD_DATA = {
           },
           "p05": 78894.0,
           "p10": 114098.2,
-          "p20": 150092.0,
-          "p25": 162551.8,
+          "p20": 150700.0,
+          "p25": 167491.8,
           "p50": 227077.0,
-          "p75": 321307.0,
-          "p80": 348562.2,
-          "p90": 473618.5,
+          "p75": 320583.2,
+          "p80": 343675.0,
+          "p90": 452850.3,
           "p95": 563869.8,
-          "compression_threshold_pips": 150092.0,
-          "expansion_threshold_pips": 348562.2
+          "compression_threshold_pips": 150700.0,
+          "expansion_threshold_pips": 343675.0
         }
       },
       "latest_adr": {
-        "ADR_5": 232506.6,
-        "ADR_14": 339106.3,
-        "ADR_20": 338154.2,
+        "ADR_5": 254250.4,
+        "ADR_14": 264768.3,
+        "ADR_20": 339316.2,
         "fixed_multiple_thresholds": {
-          "compression_pips": 236707.9,
-          "expansion_pips": 439600.5,
+          "compression_pips": 237521.3,
+          "expansion_pips": 441111.1,
           "based_on": "ADR_20"
         }
       }
@@ -437,7 +437,7 @@ const BTCUSD_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2986,
+          "n": 2988,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 6.6,
@@ -498,7 +498,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "05:00",
               "count": 33,
-              "pct": 1.11
+              "pct": 1.1
             },
             {
               "bucket_start_utc": "05:30",
@@ -527,8 +527,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 31,
-              "pct": 1.04
+              "count": 32,
+              "pct": 1.07
             },
             {
               "bucket_start_utc": "08:30",
@@ -538,7 +538,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "09:00",
               "count": 33,
-              "pct": 1.11
+              "pct": 1.1
             },
             {
               "bucket_start_utc": "09:30",
@@ -568,7 +568,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "12:00",
               "count": 62,
-              "pct": 2.08
+              "pct": 2.07
             },
             {
               "bucket_start_utc": "12:30",
@@ -618,7 +618,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "17:00",
               "count": 62,
-              "pct": 2.08
+              "pct": 2.07
             },
             {
               "bucket_start_utc": "17:30",
@@ -628,7 +628,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "18:00",
               "count": 82,
-              "pct": 2.75
+              "pct": 2.74
             },
             {
               "bucket_start_utc": "18:30",
@@ -638,7 +638,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "19:00",
               "count": 76,
-              "pct": 2.55
+              "pct": 2.54
             },
             {
               "bucket_start_utc": "19:30",
@@ -648,12 +648,12 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "20:00",
               "count": 105,
-              "pct": 3.52
+              "pct": 3.51
             },
             {
               "bucket_start_utc": "20:30",
               "count": 122,
-              "pct": 4.09
+              "pct": 4.08
             },
             {
               "bucket_start_utc": "21:00",
@@ -662,13 +662,13 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 153,
-              "pct": 5.12
+              "count": 154,
+              "pct": 5.15
             },
             {
               "bucket_start_utc": "22:00",
               "count": 174,
-              "pct": 5.83
+              "pct": 5.82
             },
             {
               "bucket_start_utc": "22:30",
@@ -778,8 +778,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 17,
-              "pct": 0.93
+              "count": 18,
+              "pct": 0.99
             },
             {
               "bucket_start_utc": "08:30",
@@ -808,8 +808,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "11:00",
-              "count": 18,
-              "pct": 0.99
+              "count": 17,
+              "pct": 0.93
             },
             {
               "bucket_start_utc": "11:30",
@@ -913,13 +913,13 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 79,
-              "pct": 4.33
+              "count": 80,
+              "pct": 4.38
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 95,
-              "pct": 5.21
+              "count": 94,
+              "pct": 5.15
             },
             {
               "bucket_start_utc": "22:30",
@@ -943,9 +943,9 @@ const BTCUSD_DATA = {
           "mode_bucket_start_utc": "22:00",
           "mode_bucket_end_utc": "22:30",
           "mode_bucket_pct_of_days": 7.7,
-          "circular_mean_utc": "18:58",
-          "circular_median_utc": "18:35",
-          "concentration_R": 0.254,
+          "circular_mean_utc": "19:04",
+          "circular_median_utc": "18:45",
+          "concentration_R": 0.251,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1029,8 +1029,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 7,
-              "pct": 1.91
+              "count": 8,
+              "pct": 2.19
             },
             {
               "bucket_start_utc": "08:30",
@@ -1089,8 +1089,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "14:00",
-              "count": 16,
-              "pct": 4.37
+              "count": 15,
+              "pct": 4.1
             },
             {
               "bucket_start_utc": "14:30",
@@ -1099,8 +1099,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 17,
-              "pct": 4.64
+              "count": 16,
+              "pct": 4.37
             },
             {
               "bucket_start_utc": "15:30",
@@ -1164,8 +1164,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 15,
-              "pct": 4.1
+              "count": 16,
+              "pct": 4.37
             },
             {
               "bucket_start_utc": "22:00",
@@ -1194,9 +1194,9 @@ const BTCUSD_DATA = {
           "mode_bucket_start_utc": "22:00",
           "mode_bucket_end_utc": "22:30",
           "mode_bucket_pct_of_days": 7.6,
-          "circular_mean_utc": "18:46",
+          "circular_mean_utc": "19:04",
           "circular_median_utc": "17:45",
-          "concentration_R": 0.177,
+          "concentration_R": 0.165,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1280,8 +1280,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 3,
-              "pct": 3.26
+              "count": 4,
+              "pct": 4.35
             },
             {
               "bucket_start_utc": "08:30",
@@ -1325,8 +1325,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 3,
-              "pct": 3.26
+              "count": 2,
+              "pct": 2.17
             },
             {
               "bucket_start_utc": "13:00",
@@ -1390,8 +1390,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 1,
-              "pct": 1.09
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "19:30",
@@ -1415,8 +1415,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 3,
-              "pct": 3.26
+              "count": 4,
+              "pct": 4.35
             },
             {
               "bucket_start_utc": "22:00",
@@ -1451,7 +1451,7 @@ const BTCUSD_DATA = {
           "pct": 24.6
         },
         "Other": {
-          "n": 609,
+          "n": 610,
           "pct": 20.4
         },
         "London_NY_Overlap": {
@@ -1459,7 +1459,7 @@ const BTCUSD_DATA = {
           "pct": 17.5
         },
         "London": {
-          "n": 259,
+          "n": 260,
           "pct": 8.7
         },
         "Asian_London_Overlap": {
@@ -1471,7 +1471,7 @@ const BTCUSD_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2986,
+          "n": 2988,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 8.4,
@@ -1487,7 +1487,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "00:30",
               "count": 76,
-              "pct": 2.55
+              "pct": 2.54
             },
             {
               "bucket_start_utc": "01:00",
@@ -1616,8 +1616,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 76,
-              "pct": 2.55
+              "count": 77,
+              "pct": 2.58
             },
             {
               "bucket_start_utc": "14:00",
@@ -1657,7 +1657,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "17:30",
               "count": 59,
-              "pct": 1.98
+              "pct": 1.97
             },
             {
               "bucket_start_utc": "18:00",
@@ -1682,7 +1682,7 @@ const BTCUSD_DATA = {
             {
               "bucket_start_utc": "20:00",
               "count": 102,
-              "pct": 3.42
+              "pct": 3.41
             },
             {
               "bucket_start_utc": "20:30",
@@ -1706,8 +1706,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 83,
-              "pct": 2.78
+              "count": 84,
+              "pct": 2.81
             },
             {
               "bucket_start_utc": "23:00",
@@ -1752,8 +1752,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "02:00",
-              "count": 30,
-              "pct": 1.64
+              "count": 29,
+              "pct": 1.59
             },
             {
               "bucket_start_utc": "02:30",
@@ -1867,8 +1867,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 58,
-              "pct": 3.18
+              "count": 59,
+              "pct": 3.23
             },
             {
               "bucket_start_utc": "14:00",
@@ -1882,8 +1882,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 47,
-              "pct": 2.58
+              "count": 46,
+              "pct": 2.52
             },
             {
               "bucket_start_utc": "15:30",
@@ -1957,8 +1957,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 47,
-              "pct": 2.58
+              "count": 48,
+              "pct": 2.63
             },
             {
               "bucket_start_utc": "23:00",
@@ -1977,9 +1977,9 @@ const BTCUSD_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 6.8,
-          "circular_mean_utc": "19:20",
+          "circular_mean_utc": "19:19",
           "circular_median_utc": "20:05",
-          "concentration_R": 0.288,
+          "concentration_R": 0.285,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2118,8 +2118,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 19,
-              "pct": 5.19
+              "count": 20,
+              "pct": 5.46
             },
             {
               "bucket_start_utc": "14:00",
@@ -2173,8 +2173,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "19:00",
-              "count": 9,
-              "pct": 2.46
+              "count": 8,
+              "pct": 2.19
             },
             {
               "bucket_start_utc": "19:30",
@@ -2183,8 +2183,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "20:00",
-              "count": 8,
-              "pct": 2.19
+              "count": 7,
+              "pct": 1.91
             },
             {
               "bucket_start_utc": "20:30",
@@ -2208,8 +2208,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 12,
-              "pct": 3.28
+              "count": 13,
+              "pct": 3.55
             },
             {
               "bucket_start_utc": "23:00",
@@ -2228,9 +2228,9 @@ const BTCUSD_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 9.8,
-          "circular_mean_utc": "19:31",
-          "circular_median_utc": "21:00",
-          "concentration_R": 0.293,
+          "circular_mean_utc": "19:16",
+          "circular_median_utc": "20:45",
+          "concentration_R": 0.286,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2369,8 +2369,8 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 3,
-              "pct": 3.26
+              "count": 4,
+              "pct": 4.35
             },
             {
               "bucket_start_utc": "14:00",
@@ -2454,18 +2454,18 @@ const BTCUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 3,
-              "pct": 3.26
+              "count": 2,
+              "pct": 2.17
             },
             {
               "bucket_start_utc": "22:30",
-              "count": 3,
-              "pct": 3.26
+              "count": 4,
+              "pct": 4.35
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 3,
-              "pct": 3.26
+              "count": 2,
+              "pct": 2.17
             },
             {
               "bucket_start_utc": "23:30",
@@ -2485,11 +2485,11 @@ const BTCUSD_DATA = {
           "pct": 24.2
         },
         "Other": {
-          "n": 656,
+          "n": 657,
           "pct": 22.0
         },
         "London_NY_Overlap": {
-          "n": 511,
+          "n": 512,
           "pct": 17.1
         },
         "London": {
@@ -2503,14 +2503,14 @@ const BTCUSD_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 2986,
+      "n_days": 2988,
       "same_session_n": 207,
       "same_session_pct": 6.93,
       "pairs": {
         "Asian": {
           "Asian": {
             "n": 59,
-            "pct": 1.98
+            "pct": 1.97
           },
           "Asian_London_Overlap": {
             "n": 8,
@@ -2522,15 +2522,15 @@ const BTCUSD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 182,
-            "pct": 6.1
+            "pct": 6.09
           },
           "New_York": {
             "n": 315,
-            "pct": 10.55
+            "pct": 10.54
           },
           "Other": {
             "n": 96,
-            "pct": 3.22
+            "pct": 3.21
           }
         },
         "Asian_London_Overlap": {
@@ -2578,17 +2578,17 @@ const BTCUSD_DATA = {
           },
           "New_York": {
             "n": 79,
-            "pct": 2.65
+            "pct": 2.64
           },
           "Other": {
             "n": 76,
-            "pct": 2.55
+            "pct": 2.54
           }
         },
         "London_NY_Overlap": {
           "Asian": {
             "n": 203,
-            "pct": 6.8
+            "pct": 6.79
           },
           "Asian_London_Overlap": {
             "n": 15,
@@ -2600,21 +2600,21 @@ const BTCUSD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 33,
-            "pct": 1.11
+            "pct": 1.1
           },
           "New_York": {
             "n": 82,
-            "pct": 2.75
+            "pct": 2.74
           },
           "Other": {
-            "n": 140,
-            "pct": 4.69
+            "n": 141,
+            "pct": 4.72
           }
         },
         "New_York": {
           "Asian": {
             "n": 271,
-            "pct": 9.08
+            "pct": 9.07
           },
           "Asian_London_Overlap": {
             "n": 25,
@@ -2647,16 +2647,16 @@ const BTCUSD_DATA = {
             "pct": 0.33
           },
           "London": {
-            "n": 67,
-            "pct": 2.24
+            "n": 68,
+            "pct": 2.28
           },
           "London_NY_Overlap": {
             "n": 154,
-            "pct": 5.16
+            "pct": 5.15
           },
           "New_York": {
             "n": 255,
-            "pct": 8.54
+            "pct": 8.53
           },
           "Other": {
             "n": 63,
@@ -2666,7 +2666,7 @@ const BTCUSD_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 2986,
+      "n_days": 2988,
       "same_hour_n": 35,
       "same_hour_pct": 1.17,
       "pairs": {
@@ -4030,8 +4030,8 @@ const BTCUSD_DATA = {
             "pct": 0.37
           },
           "21": {
-            "n": 17,
-            "pct": 0.57
+            "n": 18,
+            "pct": 0.6
           },
           "22": {
             "n": 11,
@@ -4717,7 +4717,7 @@ const BTCUSD_DATA = {
           },
           "21": {
             "n": 33,
-            "pct": 1.11
+            "pct": 1.1
           },
           "22": {
             "n": 26,
@@ -4795,7 +4795,7 @@ const BTCUSD_DATA = {
           },
           "16": {
             "n": 33,
-            "pct": 1.11
+            "pct": 1.1
           },
           "17": {
             "n": 23,
@@ -4811,7 +4811,7 @@ const BTCUSD_DATA = {
           },
           "20": {
             "n": 33,
-            "pct": 1.11
+            "pct": 1.1
           },
           "21": {
             "n": 8,
@@ -4860,8 +4860,8 @@ const BTCUSD_DATA = {
             "pct": 0.13
           },
           "8": {
-            "n": 6,
-            "pct": 0.2
+            "n": 7,
+            "pct": 0.23
           },
           "9": {
             "n": 9,
@@ -5032,12 +5032,12 @@ const BTCUSD_DATA = {
         "extreme_in_release_window_pct": 17.6
       },
       "other_fridays": {
-        "n": 363,
-        "mean_range_pips": 191327.6,
-        "median_range_pips": 142158.0,
-        "extreme_in_release_window_pct": 17.9
+        "n": 364,
+        "mean_range_pips": 191461.3,
+        "median_range_pips": 142572.0,
+        "extreme_in_release_window_pct": 18.1
       },
-      "all_days_mean_range_pips": 184967.4,
+      "all_days_mean_range_pips": 184988.0,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
@@ -5115,21 +5115,21 @@ const BTCUSD_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 2927,
+    "n_labeled_days": 2929,
     "n_data_gap_days": 0,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 1583,
-        "pct": 54.08
+        "n": 1585,
+        "pct": 54.11
       },
       "Compression Day": {
         "n": 587,
-        "pct": 20.05
+        "pct": 20.04
       },
       "Volatile Day": {
         "n": 298,
-        "pct": 10.18
+        "pct": 10.17
       },
       "Trend Day (Up)": {
         "n": 151,
@@ -5137,7 +5137,7 @@ const BTCUSD_DATA = {
       },
       "Volatile Reversal Day": {
         "n": 119,
-        "pct": 4.07
+        "pct": 4.06
       },
       "Trend Day (Down)": {
         "n": 99,
@@ -5149,15 +5149,15 @@ const BTCUSD_DATA = {
       },
       "Quiet Drift Day (Down)": {
         "n": 35,
-        "pct": 1.2
+        "pct": 1.19
       }
     },
     "extreme_timing_by_profile": {
       "Normal Day": {
         "Late_Push": 988,
-        "Late_Resolution": 250,
+        "Late_Resolution": 251,
         "Fade_Risk": 188,
-        "Early_Resolution": 157
+        "Early_Resolution": 158
       },
       "Compression Day": {
         "Late_Push": 290,
@@ -5208,8 +5208,8 @@ const BTCUSD_DATA = {
         "median": 64237.0
       },
       "Normal Day": {
-        "mean": 166903.9,
-        "median": 164536.0
+        "mean": 166965.6,
+        "median": 164774.0
       },
       "Quiet Drift Day (Down)": {
         "mean": 72426.2,
@@ -5238,7 +5238,7 @@ const BTCUSD_DATA = {
     },
     "nfp": {
       "n_nfp_days": 105,
-      "n_other_fridays": 354,
+      "n_other_fridays": 355,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 47,
@@ -5285,44 +5285,44 @@ const BTCUSD_DATA = {
       },
       "other_friday_profile_distribution": {
         "Normal Day": {
-          "n": 194,
-          "pct": 54.8,
-          "mean_range_pips": 163857.8,
-          "median_range_pips": 154168.5
+          "n": 195,
+          "pct": 54.93,
+          "mean_range_pips": 164248.3,
+          "median_range_pips": 154896.0
         },
         "Compression Day": {
           "n": 63,
-          "pct": 17.8,
+          "pct": 17.75,
           "mean_range_pips": 60708.6,
           "median_range_pips": 32831.0
         },
         "Volatile Day": {
           "n": 32,
-          "pct": 9.04,
+          "pct": 9.01,
           "mean_range_pips": 384121.8,
           "median_range_pips": 404669.0
         },
         "Trend Day (Up)": {
           "n": 23,
-          "pct": 6.5,
+          "pct": 6.48,
           "mean_range_pips": 330964.3,
           "median_range_pips": 352195.0
         },
         "Volatile Reversal Day": {
           "n": 18,
-          "pct": 5.08,
+          "pct": 5.07,
           "mean_range_pips": 294235.2,
           "median_range_pips": 217615.5
         },
         "Trend Day (Down)": {
           "n": 15,
-          "pct": 4.24,
+          "pct": 4.23,
           "mean_range_pips": 453329.1,
           "median_range_pips": 458413.0
         },
         "Quiet Drift Day (Up)": {
           "n": 7,
-          "pct": 1.98,
+          "pct": 1.97,
           "mean_range_pips": 52765.1,
           "median_range_pips": 22544.0
         },
@@ -6533,124 +6533,124 @@ const BTCUSD_DATA = {
   "hourly_activity": {
     "hourly": {
       "0": {
-        "mean_range_pips": 37769.71,
-        "mean_activity_pips": 129859.56,
-        "n_days": 2896
+        "mean_range_pips": 37789.28,
+        "mean_activity_pips": 129928.2,
+        "n_days": 2898
       },
       "1": {
-        "mean_range_pips": 36013.22,
-        "mean_activity_pips": 123244.44,
-        "n_days": 2880
-      },
-      "2": {
-        "mean_range_pips": 32951.52,
-        "mean_activity_pips": 112266.67,
-        "n_days": 2891
-      },
-      "3": {
-        "mean_range_pips": 29539.08,
-        "mean_activity_pips": 102087.2,
-        "n_days": 2880
-      },
-      "4": {
-        "mean_range_pips": 27986.92,
-        "mean_activity_pips": 95650.3,
-        "n_days": 2887
-      },
-      "5": {
-        "mean_range_pips": 27436.87,
-        "mean_activity_pips": 94918.2,
-        "n_days": 2886
-      },
-      "6": {
-        "mean_range_pips": 28288.88,
-        "mean_activity_pips": 95791.42,
-        "n_days": 2888
-      },
-      "7": {
-        "mean_range_pips": 29597.85,
-        "mean_activity_pips": 99049.06,
-        "n_days": 2895
-      },
-      "8": {
-        "mean_range_pips": 31742.45,
-        "mean_activity_pips": 106275.86,
-        "n_days": 2900
-      },
-      "9": {
-        "mean_range_pips": 30352.73,
-        "mean_activity_pips": 103395.83,
-        "n_days": 2887
-      },
-      "10": {
-        "mean_range_pips": 29014.42,
-        "mean_activity_pips": 100382.07,
-        "n_days": 2896
-      },
-      "11": {
-        "mean_range_pips": 29330.37,
-        "mean_activity_pips": 101812.76,
-        "n_days": 2901
-      },
-      "12": {
-        "mean_range_pips": 36081.63,
-        "mean_activity_pips": 121120.03,
-        "n_days": 2918
-      },
-      "13": {
-        "mean_range_pips": 42881.1,
-        "mean_activity_pips": 145528.32,
-        "n_days": 2922
-      },
-      "14": {
-        "mean_range_pips": 50280.69,
-        "mean_activity_pips": 171582.54,
-        "n_days": 2926
-      },
-      "15": {
-        "mean_range_pips": 46273.26,
-        "mean_activity_pips": 161588.78,
-        "n_days": 2924
-      },
-      "16": {
-        "mean_range_pips": 41783.64,
-        "mean_activity_pips": 149765.83,
-        "n_days": 2915
-      },
-      "17": {
-        "mean_range_pips": 38698.52,
-        "mean_activity_pips": 137155.33,
-        "n_days": 2901
-      },
-      "18": {
-        "mean_range_pips": 37114.81,
-        "mean_activity_pips": 131717.37,
-        "n_days": 2897
-      },
-      "19": {
-        "mean_range_pips": 36375.68,
-        "mean_activity_pips": 128370.87,
-        "n_days": 2892
-      },
-      "20": {
-        "mean_range_pips": 38026.82,
-        "mean_activity_pips": 130500.36,
-        "n_days": 2798
-      },
-      "21": {
-        "mean_range_pips": 36426.92,
-        "mean_activity_pips": 121801.2,
-        "n_days": 2796
-      },
-      "22": {
-        "mean_range_pips": 35865.84,
-        "mean_activity_pips": 120072.48,
+        "mean_range_pips": 36038.85,
+        "mean_activity_pips": 123328.29,
         "n_days": 2882
       },
-      "23": {
-        "mean_range_pips": 31789.03,
-        "mean_activity_pips": 111962.88,
+      "2": {
+        "mean_range_pips": 32977.05,
+        "mean_activity_pips": 112341.51,
+        "n_days": 2893
+      },
+      "3": {
+        "mean_range_pips": 29543.28,
+        "mean_activity_pips": 102122.49,
+        "n_days": 2882
+      },
+      "4": {
+        "mean_range_pips": 27988.92,
+        "mean_activity_pips": 95673.61,
+        "n_days": 2889
+      },
+      "5": {
+        "mean_range_pips": 27445.76,
+        "mean_activity_pips": 94948.35,
+        "n_days": 2888
+      },
+      "6": {
+        "mean_range_pips": 28292.85,
+        "mean_activity_pips": 95816.56,
         "n_days": 2890
+      },
+      "7": {
+        "mean_range_pips": 29596.09,
+        "mean_activity_pips": 99075.24,
+        "n_days": 2897
+      },
+      "8": {
+        "mean_range_pips": 31752.85,
+        "mean_activity_pips": 106310.68,
+        "n_days": 2902
+      },
+      "9": {
+        "mean_range_pips": 30350.18,
+        "mean_activity_pips": 103418.97,
+        "n_days": 2889
+      },
+      "10": {
+        "mean_range_pips": 29021.81,
+        "mean_activity_pips": 100403.62,
+        "n_days": 2898
+      },
+      "11": {
+        "mean_range_pips": 29326.57,
+        "mean_activity_pips": 101828.61,
+        "n_days": 2903
+      },
+      "12": {
+        "mean_range_pips": 36074.53,
+        "mean_activity_pips": 121106.32,
+        "n_days": 2920
+      },
+      "13": {
+        "mean_range_pips": 42876.41,
+        "mean_activity_pips": 145533.78,
+        "n_days": 2924
+      },
+      "14": {
+        "mean_range_pips": 50305.48,
+        "mean_activity_pips": 171613.88,
+        "n_days": 2928
+      },
+      "15": {
+        "mean_range_pips": 46273.0,
+        "mean_activity_pips": 161621.4,
+        "n_days": 2926
+      },
+      "16": {
+        "mean_range_pips": 41789.9,
+        "mean_activity_pips": 149817.57,
+        "n_days": 2917
+      },
+      "17": {
+        "mean_range_pips": 38714.28,
+        "mean_activity_pips": 137201.76,
+        "n_days": 2903
+      },
+      "18": {
+        "mean_range_pips": 37113.6,
+        "mean_activity_pips": 131744.0,
+        "n_days": 2899
+      },
+      "19": {
+        "mean_range_pips": 36372.84,
+        "mean_activity_pips": 128371.25,
+        "n_days": 2894
+      },
+      "20": {
+        "mean_range_pips": 38020.08,
+        "mean_activity_pips": 130477.28,
+        "n_days": 2800
+      },
+      "21": {
+        "mean_range_pips": 36438.98,
+        "mean_activity_pips": 121829.29,
+        "n_days": 2798
+      },
+      "22": {
+        "mean_range_pips": 35875.9,
+        "mean_activity_pips": 120112.34,
+        "n_days": 2884
+      },
+      "23": {
+        "mean_range_pips": 31818.71,
+        "mean_activity_pips": 112023.85,
+        "n_days": 2892
       }
     },
     "session_windows": {
@@ -6665,15 +6665,15 @@ const BTCUSD_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 31471.9,
-        "mean_activity_pips": 108222.58
+        "mean_range_pips": 31486.84,
+        "mean_activity_pips": 108272.86
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 29597.85,
-        "mean_activity_pips": 99049.06
+        "mean_range_pips": 29596.09,
+        "mean_activity_pips": 99075.24
       },
       "london_only": {
         "hours": [
@@ -6682,8 +6682,8 @@ const BTCUSD_DATA = {
           10,
           11
         ],
-        "mean_range_pips": 30109.99,
-        "mean_activity_pips": 102966.63
+        "mean_range_pips": 30112.85,
+        "mean_activity_pips": 102990.47
       },
       "london_ny_overlap": {
         "hours": [
@@ -6692,8 +6692,8 @@ const BTCUSD_DATA = {
           14,
           15
         ],
-        "mean_range_pips": 43879.17,
-        "mean_activity_pips": 149954.92
+        "mean_range_pips": 43882.36,
+        "mean_activity_pips": 149968.85
       },
       "ny_only": {
         "hours": [
@@ -6703,54 +6703,54 @@ const BTCUSD_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 38399.89,
-        "mean_activity_pips": 135501.95
+        "mean_range_pips": 38402.14,
+        "mean_activity_pips": 135522.37
       }
     },
     "asset": "BTCUSD"
   },
   "range_forecast": {
     "asset": "BTCUSD",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-19",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": true,
-    "adr20": 338154.2,
+    "adr20": 339316.2,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-18",
-        "mean": 276164.9,
-        "q10": 168255.4,
-        "q90": 425689.3,
-        "q10_raw": 157873.1,
-        "q90_raw": 400266.1
+        "target_date": "2026-12-20",
+        "mean": 170791.8,
+        "q10": 73223.5,
+        "q90": 307536.8,
+        "q10_raw": 68705.2,
+        "q90_raw": 289169.9
       },
       "h5": {
-        "mean": 232323.8
+        "mean": 259303.0
       },
       "h20": {
-        "mean": 247566.6
+        "mean": 254049.1
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.83,
-        "h5": 0.869,
+        "h1": 0.826,
+        "h5": 0.867,
         "h20": 0.9
       },
       "mae": {
         "h1": {
-          "timesfm": 96894.7,
-          "adr20": 116772.9
+          "timesfm": 96836.3,
+          "adr20": 117225.8
         },
         "h5": {
-          "timesfm": 65499.1,
-          "adr20": 75372.7
+          "timesfm": 65498.0,
+          "adr20": 75539.9
         },
         "h20": {
-          "timesfm": 58675.1,
-          "adr20": 65217.2
+          "timesfm": 58819.4,
+          "adr20": 65328.2
         }
       },
       "n": {
@@ -6758,28 +6758,14 @@ const BTCUSD_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2025-08-04",
-      "to": "2026-12-16",
+      "from": "2025-08-06",
+      "to": "2026-12-18",
       "band_n": 500,
       "band_coverage": 0.818,
       "above_q90": 0.096,
       "below_q10": 0.086
     },
     "recent": [
-      {
-        "date": "2026-10-19",
-        "actual": 227189.0,
-        "mean": 264974.3,
-        "q10": 154664.1,
-        "q90": 395825.5
-      },
-      {
-        "date": "2026-10-20",
-        "actual": 226965.0,
-        "mean": 254011.5,
-        "q10": 130612.5,
-        "q90": 409223.8
-      },
       {
         "date": "2026-10-21",
         "actual": 226803.0,
@@ -7188,10 +7174,24 @@ const BTCUSD_DATA = {
       },
       {
         "date": "2026-12-18",
-        "actual": null,
+        "actual": 240000.0,
         "mean": 276164.9,
         "q10": 168255.4,
         "q90": 425689.3
+      },
+      {
+        "date": "2026-12-19",
+        "actual": 191532.0,
+        "mean": 168855.8,
+        "q10": 72687.6,
+        "q90": 304884.2
+      },
+      {
+        "date": "2026-12-20",
+        "actual": null,
+        "mean": 170791.8,
+        "q10": 73223.5,
+        "q90": 307536.8
       }
     ]
   }

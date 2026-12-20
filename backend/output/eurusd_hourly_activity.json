@@ -3,122 +3,122 @@
     "0": {
       "mean_range_pips": 15.78,
       "mean_activity_pips": 61.87,
-      "n_days": 6949
+      "n_days": 6950
     },
     "1": {
       "mean_range_pips": 14.39,
-      "mean_activity_pips": 58.45,
-      "n_days": 6856
+      "mean_activity_pips": 58.44,
+      "n_days": 6857
     },
     "2": {
       "mean_range_pips": 12.62,
       "mean_activity_pips": 52.83,
-      "n_days": 6726
+      "n_days": 6727
     },
     "3": {
-      "mean_range_pips": 12.14,
+      "mean_range_pips": 12.13,
       "mean_activity_pips": 50.91,
-      "n_days": 6886
+      "n_days": 6887
     },
     "4": {
       "mean_range_pips": 13.35,
       "mean_activity_pips": 54.51,
-      "n_days": 7062
+      "n_days": 7063
     },
     "5": {
-      "mean_range_pips": 18.31,
+      "mean_range_pips": 18.3,
       "mean_activity_pips": 70.67,
-      "n_days": 7185
+      "n_days": 7186
     },
     "6": {
       "mean_range_pips": 23.31,
       "mean_activity_pips": 87.85,
-      "n_days": 7205
+      "n_days": 7206
     },
     "7": {
       "mean_range_pips": 25.25,
       "mean_activity_pips": 94.73,
-      "n_days": 7207
+      "n_days": 7208
     },
     "8": {
       "mean_range_pips": 23.71,
-      "mean_activity_pips": 91.14,
-      "n_days": 7206
+      "mean_activity_pips": 91.13,
+      "n_days": 7207
     },
     "9": {
       "mean_range_pips": 21.68,
-      "mean_activity_pips": 85.23,
-      "n_days": 7202
+      "mean_activity_pips": 85.22,
+      "n_days": 7203
     },
     "10": {
       "mean_range_pips": 21.05,
       "mean_activity_pips": 83.12,
-      "n_days": 7205
+      "n_days": 7206
     },
     "11": {
       "mean_range_pips": 25.42,
-      "mean_activity_pips": 94.17,
-      "n_days": 7216
+      "mean_activity_pips": 94.16,
+      "n_days": 7217
     },
     "12": {
-      "mean_range_pips": 29.36,
+      "mean_range_pips": 29.35,
       "mean_activity_pips": 107.19,
-      "n_days": 7216
+      "n_days": 7217
     },
     "13": {
       "mean_range_pips": 30.66,
-      "mean_activity_pips": 113.5,
-      "n_days": 7218
+      "mean_activity_pips": 113.49,
+      "n_days": 7219
     },
     "14": {
-      "mean_range_pips": 29.45,
+      "mean_range_pips": 29.44,
       "mean_activity_pips": 111.29,
-      "n_days": 7219
+      "n_days": 7220
     },
     "15": {
       "mean_range_pips": 25.07,
       "mean_activity_pips": 96.57,
-      "n_days": 7179
+      "n_days": 7180
     },
     "16": {
       "mean_range_pips": 20.71,
-      "mean_activity_pips": 80.37,
-      "n_days": 7121
+      "mean_activity_pips": 80.36,
+      "n_days": 7122
     },
     "17": {
       "mean_range_pips": 19.22,
       "mean_activity_pips": 73.48,
-      "n_days": 7000
+      "n_days": 7001
     },
     "18": {
       "mean_range_pips": 17.41,
-      "mean_activity_pips": 67.45,
-      "n_days": 6870
+      "mean_activity_pips": 67.44,
+      "n_days": 6871
     },
     "19": {
       "mean_range_pips": 14.52,
       "mean_activity_pips": 57.33,
-      "n_days": 6810
+      "n_days": 6811
     },
     "20": {
       "mean_range_pips": 12.38,
       "mean_activity_pips": 49.38,
-      "n_days": 6023
+      "n_days": 6024
     },
     "21": {
       "mean_range_pips": 11.54,
       "mean_activity_pips": 45.08,
-      "n_days": 6028
+      "n_days": 6029
     },
     "22": {
       "mean_range_pips": 12.64,
       "mean_activity_pips": 47.75,
-      "n_days": 6644
+      "n_days": 6645
     },
     "23": {
       "mean_range_pips": 14.92,
-      "mean_activity_pips": 56.55,
-      "n_days": 6973
+      "mean_activity_pips": 56.54,
+      "n_days": 6974
     }
   },
   "session_windows": {
@@ -151,7 +151,7 @@
         11
       ],
       "mean_range_pips": 22.96,
-      "mean_activity_pips": 88.42
+      "mean_activity_pips": 88.41
     },
     "london_ny_overlap": {
       "hours": [

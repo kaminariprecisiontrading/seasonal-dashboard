@@ -124,7 +124,7 @@
       "median": 238.0
     },
     "Normal Week": {
-      "mean": 461.2,
+      "mean": 461.5,
       "median": 399.0
     },
     "Quiet Drift Week (Down)": {
@@ -193,12 +193,12 @@
           "pct": 0.86
         },
         "Thursday": {
-          "n": 25,
-          "pct": 4.32
+          "n": 24,
+          "pct": 4.15
         },
         "Friday": {
-          "n": 41,
-          "pct": 7.08
+          "n": 42,
+          "pct": 7.25
         }
       },
       "Wednesday": {

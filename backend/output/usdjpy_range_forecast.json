@@ -1,37 +1,37 @@
 {
  "asset": "USDJPY",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "model": "google/timesfm-2.5-200m-pytorch",
  "context_days": 1024,
  "calibration_window": 500,
  "trades_weekends": false,
- "adr20": 83.4,
+ "adr20": 81.7,
  "forecast": {
   "h1": {
-   "target_date": "2026-12-18",
-   "mean": 94.0,
-   "q10": 52.1,
-   "q90": 149.0,
-   "q10_raw": 50.0,
-   "q90_raw": 141.5
+   "target_date": "2026-12-21",
+   "mean": 97.4,
+   "q10": 54.4,
+   "q90": 153.7,
+   "q10_raw": 52.2,
+   "q90_raw": 146.5
   },
   "h5": {
-   "mean": 90.1
+   "mean": 91.5
   },
   "h20": {
-   "mean": 89.5
+   "mean": 91.4
   }
  },
  "track_record": {
   "rel_mae_vs_adr20": {
-   "h1": 0.938,
+   "h1": 0.937,
    "h5": 0.93,
-   "h20": 0.925
+   "h20": 0.926
   },
   "mae": {
    "h1": {
-    "timesfm": 40.3,
-    "adr20": 43.0
+    "timesfm": 40.1,
+    "adr20": 42.9
    },
    "h5": {
     "timesfm": 26.5,
@@ -47,21 +47,14 @@
    "h5": 500,
    "h20": 500
   },
-  "from": "2025-01-14",
-  "to": "2026-12-16",
+  "from": "2025-01-15",
+  "to": "2026-12-17",
   "band_n": 500,
-  "band_coverage": 0.81,
-  "above_q90": 0.096,
+  "band_coverage": 0.812,
+  "above_q90": 0.094,
   "below_q10": 0.094
  },
  "recent": [
-  {
-   "date": "2026-09-25",
-   "actual": 195.9,
-   "mean": 121.0,
-   "q10": 67.7,
-   "q90": 191.7
-  },
   {
    "date": "2026-09-28",
    "actual": 134.3,
@@ -477,10 +470,17 @@
   },
   {
    "date": "2026-12-18",
-   "actual": null,
+   "actual": 109.1,
    "mean": 94.0,
    "q10": 52.1,
    "q90": 149.0
+  },
+  {
+   "date": "2026-12-21",
+   "actual": null,
+   "mean": 97.4,
+   "q10": 54.4,
+   "q90": 153.7
   }
  ]
 }

@@ -4,15 +4,15 @@ const NZDUSD_DATA = {
   "stats": {
     "asset": "NZDUSD",
     "unit": "pips",
-    "as_of": "2026-12-17",
-    "n_days": 6730,
+    "as_of": "2026-12-18",
+    "n_days": 6731,
     "n_weeks": 1351,
     "n_months": 312,
     "n_years": 26,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 6730,
+          "n": 6731,
           "mean": 77.2,
           "median": 68.0,
           "std": 41.6,
@@ -20,7 +20,7 @@ const NZDUSD_DATA = {
           "max": 601.2,
           "mode_binned": {
             "bin_low": 56.1,
-            "bin_high": 62.2,
+            "bin_high": 62.1,
             "count": 588,
             "pct_of_n": 8.7
           },
@@ -44,7 +44,7 @@ const NZDUSD_DATA = {
         },
         "5y": {
           "n": 1298,
-          "mean": 61.0,
+          "mean": 60.9,
           "median": 54.9,
           "std": 27.6,
           "min": 17.6,
@@ -63,14 +63,14 @@ const NZDUSD_DATA = {
           },
           "p05": 28.9,
           "p10": 32.4,
-          "p20": 39.4,
+          "p20": 39.3,
           "p25": 42.1,
           "p50": 54.9,
           "p75": 73.5,
           "p80": 79.2,
           "p90": 96.0,
           "p95": 111.1,
-          "compression_threshold_pips": 39.4,
+          "compression_threshold_pips": 39.3,
           "expansion_threshold_pips": 79.2
         },
         "1y": {
@@ -93,21 +93,21 @@ const NZDUSD_DATA = {
             "n_values_tied": 1
           },
           "p05": 25.0,
-          "p10": 28.1,
-          "p20": 34.0,
+          "p10": 28.8,
+          "p20": 34.2,
           "p25": 36.4,
           "p50": 47.2,
           "p75": 61.8,
           "p80": 64.2,
           "p90": 78.2,
           "p95": 94.1,
-          "compression_threshold_pips": 34.0,
+          "compression_threshold_pips": 34.2,
           "expansion_threshold_pips": 64.2
         },
         "3mo": {
           "n": 66,
-          "mean": 45.0,
-          "median": 40.9,
+          "mean": 44.9,
+          "median": 40.4,
           "std": 16.9,
           "min": 22.4,
           "max": 112.9,
@@ -127,7 +127,7 @@ const NZDUSD_DATA = {
           "p10": 27.8,
           "p20": 31.7,
           "p25": 32.9,
-          "p50": 40.9,
+          "p50": 40.4,
           "p75": 53.1,
           "p80": 55.2,
           "p90": 65.0,
@@ -137,12 +137,12 @@ const NZDUSD_DATA = {
         }
       },
       "latest_adr": {
-        "ADR_5": 45.9,
-        "ADR_14": 45.2,
-        "ADR_20": 45.1,
+        "ADR_5": 41.0,
+        "ADR_14": 43.8,
+        "ADR_20": 44.4,
         "fixed_multiple_thresholds": {
-          "compression_pips": 31.6,
-          "expansion_pips": 58.6,
+          "compression_pips": 31.1,
+          "expansion_pips": 57.7,
           "based_on": "ADR_20"
         }
       }
@@ -437,13 +437,13 @@ const NZDUSD_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 6730,
+          "n": 6731,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 10.4,
           "circular_mean_utc": "19:54",
           "circular_median_utc": "21:00",
-          "concentration_R": 0.235,
+          "concentration_R": 0.234,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -512,8 +512,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 114,
-              "pct": 1.69
+              "count": 115,
+              "pct": 1.71
             },
             {
               "bucket_start_utc": "07:00",
@@ -618,7 +618,7 @@ const NZDUSD_DATA = {
             {
               "bucket_start_utc": "17:00",
               "count": 106,
-              "pct": 1.58
+              "pct": 1.57
             },
             {
               "bucket_start_utc": "17:30",
@@ -694,7 +694,7 @@ const NZDUSD_DATA = {
           "mode_bucket_pct_of_days": 4.5,
           "circular_mean_utc": "19:58",
           "circular_median_utc": "20:30",
-          "concentration_R": 0.153,
+          "concentration_R": 0.152,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -763,8 +763,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 27,
-              "pct": 2.08
+              "count": 28,
+              "pct": 2.16
             },
             {
               "bucket_start_utc": "07:00",
@@ -928,8 +928,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 32,
-              "pct": 2.47
+              "count": 31,
+              "pct": 2.39
             },
             {
               "bucket_start_utc": "23:30",
@@ -943,9 +943,9 @@ const NZDUSD_DATA = {
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 7.3,
-          "circular_mean_utc": "21:08",
-          "circular_median_utc": "21:40",
-          "concentration_R": 0.162,
+          "circular_mean_utc": "21:17",
+          "circular_median_utc": "21:45",
+          "concentration_R": 0.159,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1014,8 +1014,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 10,
-              "pct": 3.85
+              "count": 11,
+              "pct": 4.23
             },
             {
               "bucket_start_utc": "07:00",
@@ -1104,8 +1104,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "16:00",
@@ -1194,9 +1194,9 @@ const NZDUSD_DATA = {
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 9.1,
-          "circular_mean_utc": "22:37",
-          "circular_median_utc": "22:30",
-          "concentration_R": 0.124,
+          "circular_mean_utc": "23:12",
+          "circular_median_utc": "22:45",
+          "concentration_R": 0.131,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1265,8 +1265,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "06:30",
-              "count": 2,
-              "pct": 3.03
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "07:00",
@@ -1320,8 +1320,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "12:30",
@@ -1443,7 +1443,7 @@ const NZDUSD_DATA = {
       },
       "session_distribution": {
         "Asian": {
-          "n": 1612,
+          "n": 1613,
           "pct": 24.0
         },
         "Other": {
@@ -1464,14 +1464,14 @@ const NZDUSD_DATA = {
         },
         "Asian_London_Overlap": {
           "n": 212,
-          "pct": 3.2
+          "pct": 3.1
         }
       }
     },
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 6730,
+          "n": 6731,
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 13.9,
@@ -1701,8 +1701,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 680,
-              "pct": 10.1
+              "count": 681,
+              "pct": 10.12
             },
             {
               "bucket_start_utc": "22:30",
@@ -1712,7 +1712,7 @@ const NZDUSD_DATA = {
             {
               "bucket_start_utc": "23:00",
               "count": 141,
-              "pct": 2.1
+              "pct": 2.09
             },
             {
               "bucket_start_utc": "23:30",
@@ -1937,8 +1937,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 43,
-              "pct": 3.31
+              "count": 42,
+              "pct": 3.24
             },
             {
               "bucket_start_utc": "21:00",
@@ -1952,8 +1952,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 94,
-              "pct": 7.24
+              "count": 95,
+              "pct": 7.32
             },
             {
               "bucket_start_utc": "22:30",
@@ -1977,9 +1977,9 @@ const NZDUSD_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 13.8,
-          "circular_mean_utc": "20:05",
+          "circular_mean_utc": "20:06",
           "circular_median_utc": "21:05",
-          "concentration_R": 0.391,
+          "concentration_R": 0.398,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2053,8 +2053,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "07:00",
-              "count": 4,
-              "pct": 1.54
+              "count": 3,
+              "pct": 1.15
             },
             {
               "bucket_start_utc": "07:30",
@@ -2203,8 +2203,8 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 15,
-              "pct": 5.77
+              "count": 16,
+              "pct": 6.15
             },
             {
               "bucket_start_utc": "22:30",
@@ -2228,9 +2228,9 @@ const NZDUSD_DATA = {
           "mode_bucket_start_utc": "21:00",
           "mode_bucket_end_utc": "21:30",
           "mode_bucket_pct_of_days": 12.1,
-          "circular_mean_utc": "19:58",
+          "circular_mean_utc": "19:59",
           "circular_median_utc": "21:00",
-          "concentration_R": 0.402,
+          "concentration_R": 0.401,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2449,13 +2449,13 @@ const NZDUSD_DATA = {
             },
             {
               "bucket_start_utc": "21:30",
-              "count": 7,
-              "pct": 10.61
+              "count": 6,
+              "pct": 9.09
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 0,
-              "pct": 0.0
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "22:30",
@@ -2477,7 +2477,7 @@ const NZDUSD_DATA = {
       },
       "session_distribution": {
         "Other": {
-          "n": 2028,
+          "n": 2029,
           "pct": 30.1
         },
         "Asian": {
@@ -2503,7 +2503,7 @@ const NZDUSD_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 6730,
+      "n_days": 6731,
       "same_session_n": 887,
       "same_session_pct": 13.18,
       "pairs": {
@@ -2574,7 +2574,7 @@ const NZDUSD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 106,
-            "pct": 1.58
+            "pct": 1.57
           },
           "New_York": {
             "n": 154,
@@ -2639,8 +2639,8 @@ const NZDUSD_DATA = {
         },
         "Other": {
           "Asian": {
-            "n": 235,
-            "pct": 3.49
+            "n": 236,
+            "pct": 3.51
           },
           "Asian_London_Overlap": {
             "n": 55,
@@ -2666,7 +2666,7 @@ const NZDUSD_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 6730,
+      "n_days": 6731,
       "same_hour_n": 535,
       "same_hour_pct": 7.95,
       "pairs": {
@@ -4852,8 +4852,8 @@ const NZDUSD_DATA = {
             "pct": 0.18
           },
           "6": {
-            "n": 19,
-            "pct": 0.28
+            "n": 20,
+            "pct": 0.3
           },
           "7": {
             "n": 23,
@@ -5032,9 +5032,9 @@ const NZDUSD_DATA = {
         "extreme_in_release_window_pct": 31.8
       },
       "other_fridays": {
-        "n": 1036,
+        "n": 1037,
         "mean_range_pips": 73.5,
-        "median_range_pips": 65.7,
+        "median_range_pips": 65.6,
         "extreme_in_release_window_pct": 19.0
       },
       "all_days_mean_range_pips": 77.2,
@@ -5143,12 +5143,12 @@ const NZDUSD_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 6671,
+    "n_labeled_days": 6672,
     "n_data_gap_days": 7,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 3865,
+        "n": 3866,
         "pct": 57.94
       },
       "Compression Day": {
@@ -5183,7 +5183,7 @@ const NZDUSD_DATA = {
     "extreme_timing_by_profile": {
       "Normal Day": {
         "Late_Push": 2238,
-        "Early_Resolution": 702,
+        "Early_Resolution": 703,
         "Fade_Risk": 467,
         "Late_Resolution": 458
       },
@@ -5266,7 +5266,7 @@ const NZDUSD_DATA = {
     },
     "nfp": {
       "n_nfp_days": 305,
-      "n_other_fridays": 1028,
+      "n_other_fridays": 1029,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 183,
@@ -5319,26 +5319,26 @@ const NZDUSD_DATA = {
       },
       "other_friday_profile_distribution": {
         "Normal Day": {
-          "n": 599,
-          "pct": 58.27,
-          "mean_range_pips": 72.5,
+          "n": 600,
+          "pct": 58.31,
+          "mean_range_pips": 72.4,
           "median_range_pips": 69.0
         },
         "Compression Day": {
           "n": 213,
-          "pct": 20.72,
+          "pct": 20.7,
           "mean_range_pips": 41.4,
           "median_range_pips": 39.0
         },
         "Volatile Day": {
           "n": 59,
-          "pct": 5.74,
+          "pct": 5.73,
           "mean_range_pips": 124.6,
           "median_range_pips": 110.0
         },
         "Trend Day (Down)": {
           "n": 45,
-          "pct": 4.38,
+          "pct": 4.37,
           "mean_range_pips": 126.9,
           "median_range_pips": 118.6
         },
@@ -5410,9 +5410,9 @@ const NZDUSD_DATA = {
     },
     "extreme_timing_by_profile": {
       "Normal Week": {
-        "Late_Push": 461,
+        "Late_Push": 460,
         "Late_Resolution": 167,
-        "Fade_Risk": 107,
+        "Fade_Risk": 108,
         "Early_Resolution": 26,
         "Insufficient_History": 1
       },
@@ -6621,122 +6621,122 @@ const NZDUSD_DATA = {
       "0": {
         "mean_range_pips": 16.43,
         "mean_activity_pips": 59.58,
-        "n_days": 5798
+        "n_days": 5799
       },
       "1": {
         "mean_range_pips": 15.8,
         "mean_activity_pips": 58.38,
-        "n_days": 5641
+        "n_days": 5642
       },
       "2": {
         "mean_range_pips": 14.01,
         "mean_activity_pips": 52.22,
-        "n_days": 5577
+        "n_days": 5578
       },
       "3": {
         "mean_range_pips": 12.63,
         "mean_activity_pips": 48.2,
-        "n_days": 5582
+        "n_days": 5583
       },
       "4": {
         "mean_range_pips": 12.11,
-        "mean_activity_pips": 46.87,
-        "n_days": 5667
+        "mean_activity_pips": 46.86,
+        "n_days": 5668
       },
       "5": {
         "mean_range_pips": 14.49,
         "mean_activity_pips": 55.34,
-        "n_days": 6131
+        "n_days": 6132
       },
       "6": {
         "mean_range_pips": 17.09,
-        "mean_activity_pips": 65.64,
-        "n_days": 6406
+        "mean_activity_pips": 65.63,
+        "n_days": 6407
       },
       "7": {
         "mean_range_pips": 17.84,
-        "mean_activity_pips": 69.15,
-        "n_days": 6471
+        "mean_activity_pips": 69.14,
+        "n_days": 6472
       },
       "8": {
         "mean_range_pips": 17.14,
-        "mean_activity_pips": 66.6,
-        "n_days": 6395
+        "mean_activity_pips": 66.59,
+        "n_days": 6396
       },
       "9": {
         "mean_range_pips": 15.69,
-        "mean_activity_pips": 62.17,
-        "n_days": 6330
+        "mean_activity_pips": 62.16,
+        "n_days": 6331
       },
       "10": {
         "mean_range_pips": 15.17,
         "mean_activity_pips": 60.29,
-        "n_days": 6302
+        "n_days": 6303
       },
       "11": {
-        "mean_range_pips": 17.3,
-        "mean_activity_pips": 66.64,
-        "n_days": 6409
+        "mean_range_pips": 17.29,
+        "mean_activity_pips": 66.63,
+        "n_days": 6410
       },
       "12": {
         "mean_range_pips": 20.17,
         "mean_activity_pips": 76.48,
-        "n_days": 6484
+        "n_days": 6485
       },
       "13": {
         "mean_range_pips": 21.59,
-        "mean_activity_pips": 82.63,
-        "n_days": 6436
+        "mean_activity_pips": 82.62,
+        "n_days": 6437
       },
       "14": {
         "mean_range_pips": 21.1,
-        "mean_activity_pips": 81.04,
-        "n_days": 6414
+        "mean_activity_pips": 81.03,
+        "n_days": 6415
       },
       "15": {
         "mean_range_pips": 18.25,
         "mean_activity_pips": 71.08,
-        "n_days": 6117
+        "n_days": 6118
       },
       "16": {
         "mean_range_pips": 14.93,
         "mean_activity_pips": 58.47,
-        "n_days": 5753
+        "n_days": 5754
       },
       "17": {
         "mean_range_pips": 14.27,
         "mean_activity_pips": 54.12,
-        "n_days": 5624
+        "n_days": 5625
       },
       "18": {
-        "mean_range_pips": 14.61,
+        "mean_range_pips": 14.6,
         "mean_activity_pips": 53.26,
-        "n_days": 5591
+        "n_days": 5592
       },
       "19": {
-        "mean_range_pips": 13.47,
+        "mean_range_pips": 13.46,
         "mean_activity_pips": 48.82,
-        "n_days": 5451
+        "n_days": 5452
       },
       "20": {
         "mean_range_pips": 13.02,
-        "mean_activity_pips": 44.95,
-        "n_days": 4843
+        "mean_activity_pips": 44.94,
+        "n_days": 4844
       },
       "21": {
         "mean_range_pips": 18.95,
-        "mean_activity_pips": 49.8,
-        "n_days": 5019
+        "mean_activity_pips": 49.79,
+        "n_days": 5020
       },
       "22": {
         "mean_range_pips": 17.74,
         "mean_activity_pips": 48.14,
-        "n_days": 5541
+        "n_days": 5542
       },
       "23": {
         "mean_range_pips": 14.53,
         "mean_activity_pips": 51.75,
-        "n_days": 5819
+        "n_days": 5820
       }
     },
     "session_windows": {
@@ -6752,14 +6752,14 @@ const NZDUSD_DATA = {
           6
         ],
         "mean_range_pips": 14.64,
-        "mean_activity_pips": 54.75
+        "mean_activity_pips": 54.74
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
         "mean_range_pips": 17.84,
-        "mean_activity_pips": 69.15
+        "mean_activity_pips": 69.14
       },
       "london_only": {
         "hours": [
@@ -6779,7 +6779,7 @@ const NZDUSD_DATA = {
           15
         ],
         "mean_range_pips": 20.28,
-        "mean_activity_pips": 77.81
+        "mean_activity_pips": 77.8
       },
       "ny_only": {
         "hours": [
@@ -6797,33 +6797,33 @@ const NZDUSD_DATA = {
   },
   "range_forecast": {
     "asset": "NZDUSD",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 45.1,
+    "adr20": 44.4,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-18",
-        "mean": 44.6,
-        "q10": 26.8,
-        "q90": 67.0,
-        "q10_raw": 25.8,
-        "q90_raw": 64.5
+        "target_date": "2026-12-21",
+        "mean": 43.4,
+        "q10": 26.1,
+        "q90": 65.2,
+        "q10_raw": 25.1,
+        "q90_raw": 62.8
       },
       "h5": {
-        "mean": 44.8
+        "mean": 44.0
       },
       "h20": {
-        "mean": 44.9
+        "mean": 44.4
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
         "h1": 0.932,
         "h5": 0.907,
-        "h20": 0.848
+        "h20": 0.847
       },
       "mae": {
         "h1": {
@@ -6844,21 +6844,14 @@ const NZDUSD_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2025-01-14",
-      "to": "2026-12-16",
+      "from": "2025-01-15",
+      "to": "2026-12-17",
       "band_n": 500,
       "band_coverage": 0.778,
       "above_q90": 0.118,
       "below_q10": 0.104
     },
     "recent": [
-      {
-        "date": "2026-09-25",
-        "actual": 27.1,
-        "mean": 46.5,
-        "q10": 27.4,
-        "q90": 71.7
-      },
       {
         "date": "2026-09-28",
         "actual": 38.4,
@@ -7274,10 +7267,17 @@ const NZDUSD_DATA = {
       },
       {
         "date": "2026-12-18",
-        "actual": null,
+        "actual": 34.8,
         "mean": 44.6,
         "q10": 26.8,
         "q90": 67.0
+      },
+      {
+        "date": "2026-12-21",
+        "actual": null,
+        "mean": 43.4,
+        "q10": 26.1,
+        "q90": 65.2
       }
     ]
   }

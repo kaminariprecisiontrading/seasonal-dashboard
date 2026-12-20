@@ -103,8 +103,8 @@
       "Same_Day": 1
     },
     "Trend Week (Up)": {
-      "Spread": 45,
-      "Adjacent": 3,
+      "Spread": 46,
+      "Adjacent": 2,
       "Insufficient_History": 1
     },
     "Volatile Reversal Week": {
@@ -146,7 +146,7 @@
       "median": 1369.0
     },
     "Trend Week (Up)": {
-      "mean": 1776.5,
+      "mean": 1798.6,
       "median": 1595.0
     },
     "Volatile Reversal Week": {
@@ -221,12 +221,12 @@
           "pct": 0.36
         },
         "Thursday": {
-          "n": 13,
-          "pct": 1.56
+          "n": 12,
+          "pct": 1.44
         },
         "Friday": {
-          "n": 49,
-          "pct": 5.88
+          "n": 50,
+          "pct": 6.0
         }
       },
       "Thursday": {

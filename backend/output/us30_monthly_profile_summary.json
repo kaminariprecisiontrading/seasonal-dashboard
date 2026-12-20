@@ -46,9 +46,9 @@
       "Early_Resolution": 1
     },
     "Volatile Reversal Month": {
-      "Late_Push": 11,
+      "Late_Push": 10,
       "Early_Resolution": 2,
-      "Fade_Risk": 1
+      "Fade_Risk": 2
     },
     "Volatile Month": {
       "Late_Push": 9,

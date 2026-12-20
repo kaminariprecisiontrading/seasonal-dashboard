@@ -1,25 +1,25 @@
 {
  "asset": "EURUSD",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "model": "google/timesfm-2.5-200m-pytorch",
  "context_days": 1024,
  "calibration_window": 500,
  "trades_weekends": false,
- "adr20": 70.0,
+ "adr20": 71.9,
  "forecast": {
   "h1": {
-   "target_date": "2026-12-18",
-   "mean": 67.9,
-   "q10": 41.1,
-   "q90": 106.5,
-   "q10_raw": 39.3,
-   "q90_raw": 99.7
+   "target_date": "2026-12-21",
+   "mean": 72.2,
+   "q10": 45.1,
+   "q90": 111.2,
+   "q10_raw": 43.1,
+   "q90_raw": 104.1
   },
   "h5": {
-   "mean": 68.0
+   "mean": 69.2
   },
   "h20": {
-   "mean": 66.1
+   "mean": 67.4
   }
  },
  "track_record": {
@@ -47,21 +47,14 @@
    "h5": 500,
    "h20": 500
   },
-  "from": "2025-01-14",
-  "to": "2026-12-16",
+  "from": "2025-01-15",
+  "to": "2026-12-17",
   "band_n": 500,
   "band_coverage": 0.788,
   "above_q90": 0.116,
   "below_q10": 0.096
  },
  "recent": [
-  {
-   "date": "2026-09-25",
-   "actual": 42.6,
-   "mean": 50.4,
-   "q10": 28.0,
-   "q90": 79.5
-  },
   {
    "date": "2026-09-28",
    "actual": 38.0,
@@ -477,10 +470,17 @@
   },
   {
    "date": "2026-12-18",
-   "actual": null,
+   "actual": 82.1,
    "mean": 67.9,
    "q10": 41.1,
    "q90": 106.5
+  },
+  {
+   "date": "2026-12-21",
+   "actual": null,
+   "mean": 72.2,
+   "q10": 45.1,
+   "q90": 111.2
   }
  ]
 }

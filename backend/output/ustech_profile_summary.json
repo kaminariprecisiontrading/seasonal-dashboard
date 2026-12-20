@@ -1,11 +1,11 @@
 {
-  "n_labeled_days": 3964,
+  "n_labeled_days": 3965,
   "n_data_gap_days": 0,
   "n_insufficient_history_days": 59,
   "profile_distribution": {
     "Normal Day": {
       "n": 2287,
-      "pct": 57.69
+      "pct": 57.68
     },
     "Compression Day": {
       "n": 553,
@@ -13,11 +13,11 @@
     },
     "Volatile Day": {
       "n": 485,
-      "pct": 12.24
+      "pct": 12.23
     },
     "Trend Day (Up)": {
-      "n": 217,
-      "pct": 5.47
+      "n": 218,
+      "pct": 5.5
     },
     "Volatile Reversal Day": {
       "n": 154,
@@ -60,7 +60,7 @@
     },
     "Trend Day (Up)": {
       "Insufficient_History": 144,
-      "Late_Push": 45,
+      "Late_Push": 46,
       "Late_Resolution": 28
     },
     "Volatile Reversal Day": {
@@ -109,8 +109,8 @@
       "median": 3117.0
     },
     "Trend Day (Up)": {
-      "mean": 3133.1,
-      "median": 1890.0
+      "mean": 3154.5,
+      "median": 1947.5
     },
     "Volatile Day": {
       "mean": 3508.3,
@@ -123,7 +123,7 @@
   },
   "nfp": {
     "n_nfp_days": 179,
-    "n_other_fridays": 597,
+    "n_other_fridays": 598,
     "nfp_profile_distribution": {
       "Normal Day": {
         "n": 100,
@@ -171,43 +171,43 @@
     "other_friday_profile_distribution": {
       "Normal Day": {
         "n": 356,
-        "pct": 59.63,
+        "pct": 59.53,
         "mean_range_pips": 1471.4,
         "median_range_pips": 845.5
       },
       "Compression Day": {
         "n": 77,
-        "pct": 12.9,
+        "pct": 12.88,
         "mean_range_pips": 898.0,
         "median_range_pips": 587.0
       },
       "Volatile Day": {
         "n": 61,
-        "pct": 10.22,
+        "pct": 10.2,
         "mean_range_pips": 3808.1,
         "median_range_pips": 3131.0
       },
       "Trend Day (Up)": {
-        "n": 32,
-        "pct": 5.36,
-        "mean_range_pips": 2916.4,
-        "median_range_pips": 1544.0
+        "n": 33,
+        "pct": 5.52,
+        "mean_range_pips": 3064.7,
+        "median_range_pips": 1625.0
       },
       "Trend Day (Down)": {
         "n": 28,
-        "pct": 4.69,
+        "pct": 4.68,
         "mean_range_pips": 3566.1,
         "median_range_pips": 3444.0
       },
       "Quiet Drift Day (Up)": {
         "n": 25,
-        "pct": 4.19,
+        "pct": 4.18,
         "mean_range_pips": 867.3,
         "median_range_pips": 611.0
       },
       "Volatile Reversal Day": {
         "n": 18,
-        "pct": 3.02,
+        "pct": 3.01,
         "mean_range_pips": 3113.4,
         "median_range_pips": 2849.5
       }

@@ -4,23 +4,23 @@ const XAUUSD_DATA = {
   "stats": {
     "asset": "XAUUSD",
     "unit": "points",
-    "as_of": "2026-12-17",
-    "n_days": 7401,
+    "as_of": "2026-12-18",
+    "n_days": 7402,
     "n_weeks": 1492,
     "n_months": 345,
     "n_years": 29,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 7401,
-          "mean": 2109.8,
-          "median": 1412.0,
-          "std": 2823.9,
+          "n": 7402,
+          "mean": 2110.7,
+          "median": 1412.5,
+          "std": 2824.7,
           "min": 0.0,
           "max": 76375.0,
           "mode_binned": {
             "bin_low": 305.0,
-            "bin_high": 607.2,
+            "bin_high": 608.0,
             "count": 1136,
             "pct_of_n": 15.3
           },
@@ -33,27 +33,27 @@ const XAUUSD_DATA = {
           "p05": 305.0,
           "p10": 400.0,
           "p20": 600.0,
-          "p25": 714.0,
-          "p50": 1412.0,
-          "p75": 2402.0,
+          "p25": 714.2,
+          "p50": 1412.5,
+          "p75": 2404.2,
           "p80": 2760.0,
-          "p90": 4071.0,
-          "p95": 6350.0,
+          "p90": 4071.9,
+          "p95": 6364.2,
           "compression_threshold_pips": 600.0,
           "expansion_threshold_pips": 2760.0
         },
         "5y": {
           "n": 1290,
-          "mean": 5121.9,
-          "median": 3396.0,
+          "mean": 5127.0,
+          "median": 3397.5,
           "std": 5244.6,
           "min": 737.0,
           "max": 76375.0,
           "mode_binned": {
             "bin_low": 1339.9,
             "bin_high": 1958.3,
-            "count": 195,
-            "pct_of_n": 15.1
+            "count": 194,
+            "pct_of_n": 15.0
           },
           "mode_raw": {
             "value": 1567.0,
@@ -63,28 +63,28 @@ const XAUUSD_DATA = {
           },
           "p05": 1339.9,
           "p10": 1569.7,
-          "p20": 1953.6,
-          "p25": 2145.8,
-          "p50": 3396.0,
-          "p75": 6293.2,
-          "p80": 7474.6,
+          "p20": 1954.8,
+          "p25": 2148.8,
+          "p50": 3397.5,
+          "p75": 6313.8,
+          "p80": 7549.0,
           "p90": 10902.7,
           "p95": 13708.1,
-          "compression_threshold_pips": 1953.6,
-          "expansion_threshold_pips": 7474.6
+          "compression_threshold_pips": 1954.8,
+          "expansion_threshold_pips": 7549.0
         },
         "1y": {
           "n": 259,
-          "mean": 11599.0,
+          "mean": 11613.3,
           "median": 9732.0,
-          "std": 7754.6,
+          "std": 7745.3,
           "min": 3123.0,
           "max": 76375.0,
           "mode_binned": {
-            "bin_low": 7027.5,
-            "bin_high": 7957.7,
-            "count": 28,
-            "pct_of_n": 10.8
+            "bin_low": 7177.4,
+            "bin_high": 8099.3,
+            "count": 29,
+            "pct_of_n": 11.2
           },
           "mode_raw": {
             "value": 5158.0,
@@ -92,23 +92,23 @@ const XAUUSD_DATA = {
             "pct_of_n": 0.8,
             "n_values_tied": 5
           },
-          "p05": 5167.0,
-          "p10": 5760.8,
-          "p20": 6799.8,
-          "p25": 7376.0,
+          "p05": 5333.6,
+          "p10": 5793.0,
+          "p20": 6908.0,
+          "p25": 7383.0,
           "p50": 9732.0,
           "p75": 13443.5,
           "p80": 14470.0,
           "p90": 17835.6,
           "p95": 23771.8,
-          "compression_threshold_pips": 6799.8,
+          "compression_threshold_pips": 6908.0,
           "expansion_threshold_pips": 14470.0
         },
         "3mo": {
           "n": 66,
-          "mean": 9115.6,
+          "mean": 9056.5,
           "median": 8205.5,
-          "std": 3640.9,
+          "std": 3619.1,
           "min": 3717.0,
           "max": 16937.0,
           "mode_binned": {
@@ -128,7 +128,7 @@ const XAUUSD_DATA = {
           "p20": 5769.0,
           "p25": 6072.2,
           "p50": 8205.5,
-          "p75": 12347.8,
+          "p75": 11965.2,
           "p80": 13292.0,
           "p90": 14405.5,
           "p95": 15899.2,
@@ -137,12 +137,12 @@ const XAUUSD_DATA = {
         }
       },
       "latest_adr": {
-        "ADR_5": 8482.4,
-        "ADR_14": 10321.9,
-        "ADR_20": 10966.4,
+        "ADR_5": 8203.6,
+        "ADR_14": 10241.3,
+        "ADR_20": 10720.5,
         "fixed_multiple_thresholds": {
-          "compression_pips": 7676.5,
-          "expansion_pips": 14256.3,
+          "compression_pips": 7504.3,
+          "expansion_pips": 13936.6,
           "based_on": "ADR_20"
         }
       }
@@ -437,13 +437,13 @@ const XAUUSD_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2703,
+          "n": 2704,
           "mode_bucket_start_utc": "13:30",
           "mode_bucket_end_utc": "14:00",
           "mode_bucket_pct_of_days": 4.7,
           "circular_mean_utc": "17:13",
           "circular_median_utc": "16:35",
-          "concentration_R": 0.207,
+          "concentration_R": 0.206,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -462,8 +462,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 60,
-              "pct": 2.22
+              "count": 61,
+              "pct": 2.26
             },
             {
               "bucket_start_utc": "02:00",
@@ -638,7 +638,7 @@ const XAUUSD_DATA = {
             {
               "bucket_start_utc": "19:00",
               "count": 68,
-              "pct": 2.52
+              "pct": 2.51
             },
             {
               "bucket_start_utc": "19:30",
@@ -691,10 +691,10 @@ const XAUUSD_DATA = {
           "n": 1290,
           "mode_bucket_start_utc": "13:30",
           "mode_bucket_end_utc": "14:00",
-          "mode_bucket_pct_of_days": 5.7,
-          "circular_mean_utc": "17:28",
+          "mode_bucket_pct_of_days": 5.6,
+          "circular_mean_utc": "17:29",
           "circular_median_utc": "16:40",
-          "concentration_R": 0.207,
+          "concentration_R": 0.206,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -713,8 +713,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 31,
-              "pct": 2.4
+              "count": 32,
+              "pct": 2.48
             },
             {
               "bucket_start_utc": "02:00",
@@ -833,8 +833,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "13:30",
-              "count": 73,
-              "pct": 5.66
+              "count": 72,
+              "pct": 5.58
             },
             {
               "bucket_start_utc": "14:00",
@@ -943,9 +943,9 @@ const XAUUSD_DATA = {
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 6.2,
-          "circular_mean_utc": "20:53",
+          "circular_mean_utc": "20:59",
           "circular_median_utc": "21:55",
-          "concentration_R": 0.284,
+          "concentration_R": 0.285,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -964,8 +964,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 6,
-              "pct": 2.32
+              "count": 7,
+              "pct": 2.7
             },
             {
               "bucket_start_utc": "02:00",
@@ -1104,8 +1104,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:30",
-              "count": 7,
-              "pct": 2.7
+              "count": 6,
+              "pct": 2.32
             },
             {
               "bucket_start_utc": "16:00",
@@ -1194,9 +1194,9 @@ const XAUUSD_DATA = {
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 10.6,
-          "circular_mean_utc": "22:04",
-          "circular_median_utc": "22:00",
-          "concentration_R": 0.244,
+          "circular_mean_utc": "22:23",
+          "circular_median_utc": "23:00",
+          "concentration_R": 0.266,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1215,8 +1215,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "02:00",
@@ -1320,8 +1320,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "12:00",
-              "count": 1,
-              "pct": 1.52
+              "count": 0,
+              "pct": 0.0
             },
             {
               "bucket_start_utc": "12:30",
@@ -1447,7 +1447,7 @@ const XAUUSD_DATA = {
           "pct": 29.0
         },
         "Asian": {
-          "n": 742,
+          "n": 743,
           "pct": 27.5
         },
         "New_York": {
@@ -1471,13 +1471,13 @@ const XAUUSD_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 2703,
+          "n": 2704,
           "mode_bucket_start_utc": "23:00",
           "mode_bucket_end_utc": "23:30",
           "mode_bucket_pct_of_days": 5.5,
-          "circular_mean_utc": "17:23",
+          "circular_mean_utc": "17:22",
           "circular_median_utc": "16:10",
-          "concentration_R": 0.165,
+          "concentration_R": 0.166,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1631,8 +1631,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 107,
-              "pct": 3.96
+              "count": 108,
+              "pct": 3.99
             },
             {
               "bucket_start_utc": "15:30",
@@ -1702,7 +1702,7 @@ const XAUUSD_DATA = {
             {
               "bucket_start_utc": "22:00",
               "count": 138,
-              "pct": 5.11
+              "pct": 5.1
             },
             {
               "bucket_start_utc": "22:30",
@@ -1726,9 +1726,9 @@ const XAUUSD_DATA = {
           "mode_bucket_start_utc": "13:30",
           "mode_bucket_end_utc": "14:00",
           "mode_bucket_pct_of_days": 6.1,
-          "circular_mean_utc": "18:18",
-          "circular_median_utc": "18:25",
-          "concentration_R": 0.161,
+          "circular_mean_utc": "18:16",
+          "circular_median_utc": "18:20",
+          "concentration_R": 0.16,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1882,8 +1882,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 48,
-              "pct": 3.72
+              "count": 49,
+              "pct": 3.8
             },
             {
               "bucket_start_utc": "15:30",
@@ -1937,8 +1937,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 31,
-              "pct": 2.4
+              "count": 30,
+              "pct": 2.33
             },
             {
               "bucket_start_utc": "21:00",
@@ -1976,10 +1976,10 @@ const XAUUSD_DATA = {
           "n": 259,
           "mode_bucket_start_utc": "23:00",
           "mode_bucket_end_utc": "23:30",
-          "mode_bucket_pct_of_days": 9.7,
-          "circular_mean_utc": "20:43",
+          "mode_bucket_pct_of_days": 9.3,
+          "circular_mean_utc": "20:38",
           "circular_median_utc": "22:00",
-          "concentration_R": 0.295,
+          "concentration_R": 0.293,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2133,8 +2133,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 12,
-              "pct": 4.63
+              "count": 13,
+              "pct": 5.02
             },
             {
               "bucket_start_utc": "15:30",
@@ -2213,8 +2213,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "23:00",
-              "count": 25,
-              "pct": 9.65
+              "count": 24,
+              "pct": 9.27
             },
             {
               "bucket_start_utc": "23:30",
@@ -2228,9 +2228,9 @@ const XAUUSD_DATA = {
           "mode_bucket_start_utc": "01:00",
           "mode_bucket_end_utc": "01:30",
           "mode_bucket_pct_of_days": 7.6,
-          "circular_mean_utc": "19:47",
-          "circular_median_utc": "19:00",
-          "concentration_R": 0.331,
+          "circular_mean_utc": "19:30",
+          "circular_median_utc": "18:55",
+          "concentration_R": 0.325,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2384,8 +2384,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 4,
+              "pct": 6.06
             },
             {
               "bucket_start_utc": "15:30",
@@ -2454,8 +2454,8 @@ const XAUUSD_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 3,
-              "pct": 4.55
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "22:30",
@@ -2481,7 +2481,7 @@ const XAUUSD_DATA = {
           "pct": 30.3
         },
         "London_NY_Overlap": {
-          "n": 792,
+          "n": 793,
           "pct": 29.3
         },
         "New_York": {
@@ -2503,7 +2503,7 @@ const XAUUSD_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 2703,
+      "n_days": 2704,
       "same_session_n": 246,
       "same_session_pct": 9.1,
       "pairs": {
@@ -2522,11 +2522,11 @@ const XAUUSD_DATA = {
           },
           "London_NY_Overlap": {
             "n": 327,
-            "pct": 12.1
+            "pct": 12.09
           },
           "New_York": {
             "n": 297,
-            "pct": 10.99
+            "pct": 10.98
           },
           "Other": {
             "n": 36,
@@ -2562,7 +2562,7 @@ const XAUUSD_DATA = {
         "London": {
           "Asian": {
             "n": 78,
-            "pct": 2.89
+            "pct": 2.88
           },
           "Asian_London_Overlap": {
             "n": 4,
@@ -2587,8 +2587,8 @@ const XAUUSD_DATA = {
         },
         "London_NY_Overlap": {
           "Asian": {
-            "n": 326,
-            "pct": 12.06
+            "n": 327,
+            "pct": 12.09
           },
           "Asian_London_Overlap": {
             "n": 38,
@@ -2614,7 +2614,7 @@ const XAUUSD_DATA = {
         "New_York": {
           "Asian": {
             "n": 228,
-            "pct": 8.44
+            "pct": 8.43
           },
           "Asian_London_Overlap": {
             "n": 31,
@@ -2666,7 +2666,7 @@ const XAUUSD_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 2703,
+      "n_days": 2704,
       "same_hour_n": 19,
       "same_hour_pct": 0.7,
       "pairs": {
@@ -4146,8 +4146,8 @@ const XAUUSD_DATA = {
             "pct": 0.48
           },
           "1": {
-            "n": 18,
-            "pct": 0.67
+            "n": 19,
+            "pct": 0.7
           },
           "2": {
             "n": 10,
@@ -5032,12 +5032,12 @@ const XAUUSD_DATA = {
         "extreme_in_release_window_pct": 46.7
       },
       "other_fridays": {
-        "n": 410,
-        "mean_range_pips": 3483.1,
-        "median_range_pips": 2113.5,
-        "extreme_in_release_window_pct": 31.5
+        "n": 411,
+        "mean_range_pips": 3495.2,
+        "median_range_pips": 2114.0,
+        "extreme_in_release_window_pct": 31.4
       },
-      "all_days_mean_range_pips": 3423.4,
+      "all_days_mean_range_pips": 3425.2,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
@@ -5145,17 +5145,17 @@ const XAUUSD_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 7342,
+    "n_labeled_days": 7343,
     "n_data_gap_days": 20,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
-        "n": 4169,
-        "pct": 56.78
+        "n": 4170,
+        "pct": 56.79
       },
       "Compression Day": {
         "n": 1170,
-        "pct": 15.94
+        "pct": 15.93
       },
       "Volatile Day": {
         "n": 781,
@@ -5163,7 +5163,7 @@ const XAUUSD_DATA = {
       },
       "Trend Day (Up)": {
         "n": 438,
-        "pct": 5.97
+        "pct": 5.96
       },
       "Trend Day (Down)": {
         "n": 302,
@@ -5185,7 +5185,7 @@ const XAUUSD_DATA = {
     "extreme_timing_by_profile": {
       "Normal Day": {
         "Insufficient_History": 2607,
-        "Late_Push": 844,
+        "Late_Push": 845,
         "Late_Resolution": 384,
         "Fade_Risk": 222,
         "Early_Resolution": 112
@@ -5244,8 +5244,8 @@ const XAUUSD_DATA = {
         "median": 826.0
       },
       "Normal Day": {
-        "mean": 1805.6,
-        "median": 1488.0
+        "mean": 1807.2,
+        "median": 1488.5
       },
       "Quiet Drift Day (Down)": {
         "mean": 958.9,
@@ -5274,7 +5274,7 @@ const XAUUSD_DATA = {
     },
     "nfp": {
       "n_nfp_days": 326,
-      "n_other_fridays": 1121,
+      "n_other_fridays": 1122,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 165,
@@ -5327,14 +5327,14 @@ const XAUUSD_DATA = {
       },
       "other_friday_profile_distribution": {
         "Normal Day": {
-          "n": 647,
-          "pct": 57.72,
-          "mean_range_pips": 1790.8,
-          "median_range_pips": 1498.0
+          "n": 648,
+          "pct": 57.75,
+          "mean_range_pips": 1801.1,
+          "median_range_pips": 1499.0
         },
         "Compression Day": {
           "n": 172,
-          "pct": 15.34,
+          "pct": 15.33,
           "mean_range_pips": 960.9,
           "median_range_pips": 806.5
         },
@@ -5425,9 +5425,9 @@ const XAUUSD_DATA = {
         "Insufficient_History": 2
       },
       "Compression Week": {
-        "Late_Push": 111,
+        "Late_Push": 112,
         "Late_Resolution": 55,
-        "Fade_Risk": 51,
+        "Fade_Risk": 50,
         "Early_Resolution": 19
       },
       "Volatile Week": {
@@ -6640,114 +6640,114 @@ const XAUUSD_DATA = {
   "hourly_activity": {
     "hourly": {
       "0": {
-        "mean_range_pips": 626.25,
-        "mean_activity_pips": 2334.65,
-        "n_days": 2445
+        "mean_range_pips": 626.6,
+        "mean_activity_pips": 2335.78,
+        "n_days": 2446
       },
       "1": {
-        "mean_range_pips": 848.38,
-        "mean_activity_pips": 3093.71,
-        "n_days": 2445
+        "mean_range_pips": 848.83,
+        "mean_activity_pips": 3095.47,
+        "n_days": 2446
       },
       "2": {
-        "mean_range_pips": 623.31,
-        "mean_activity_pips": 2332.86,
-        "n_days": 2444
+        "mean_range_pips": 624.43,
+        "mean_activity_pips": 2335.05,
+        "n_days": 2445
       },
       "3": {
         "mean_range_pips": 486.93,
-        "mean_activity_pips": 1870.69,
-        "n_days": 2445
+        "mean_activity_pips": 1871.46,
+        "n_days": 2446
       },
       "4": {
-        "mean_range_pips": 406.1,
-        "mean_activity_pips": 1553.27,
-        "n_days": 2444
+        "mean_range_pips": 406.27,
+        "mean_activity_pips": 1554.32,
+        "n_days": 2445
       },
       "5": {
-        "mean_range_pips": 611.63,
-        "mean_activity_pips": 2161.61,
-        "n_days": 2442
+        "mean_range_pips": 611.79,
+        "mean_activity_pips": 2162.55,
+        "n_days": 2443
       },
       "6": {
         "mean_range_pips": 652.14,
-        "mean_activity_pips": 2453.48,
-        "n_days": 2443
+        "mean_activity_pips": 2454.04,
+        "n_days": 2444
       },
       "7": {
         "mean_range_pips": 667.36,
-        "mean_activity_pips": 2549.33,
-        "n_days": 2444
+        "mean_activity_pips": 2550.09,
+        "n_days": 2445
       },
       "8": {
-        "mean_range_pips": 664.44,
-        "mean_activity_pips": 2527.66,
-        "n_days": 2441
+        "mean_range_pips": 664.62,
+        "mean_activity_pips": 2528.6,
+        "n_days": 2442
       },
       "9": {
-        "mean_range_pips": 587.78,
-        "mean_activity_pips": 2266.93,
-        "n_days": 2441
+        "mean_range_pips": 588.28,
+        "mean_activity_pips": 2268.66,
+        "n_days": 2442
       },
       "10": {
-        "mean_range_pips": 570.76,
-        "mean_activity_pips": 2169.67,
-        "n_days": 2444
+        "mean_range_pips": 570.99,
+        "mean_activity_pips": 2170.5,
+        "n_days": 2445
       },
       "11": {
-        "mean_range_pips": 630.92,
-        "mean_activity_pips": 2349.24,
-        "n_days": 2443
+        "mean_range_pips": 630.99,
+        "mean_activity_pips": 2349.79,
+        "n_days": 2444
       },
       "12": {
-        "mean_range_pips": 935.55,
-        "mean_activity_pips": 3329.41,
-        "n_days": 2444
+        "mean_range_pips": 935.62,
+        "mean_activity_pips": 3330.1,
+        "n_days": 2445
       },
       "13": {
-        "mean_range_pips": 1146.61,
-        "mean_activity_pips": 4240.45,
-        "n_days": 2444
+        "mean_range_pips": 1147.16,
+        "mean_activity_pips": 4242.54,
+        "n_days": 2445
       },
       "14": {
-        "mean_range_pips": 1126.44,
-        "mean_activity_pips": 4229.18,
-        "n_days": 2444
+        "mean_range_pips": 1126.59,
+        "mean_activity_pips": 4231.18,
+        "n_days": 2445
       },
       "15": {
-        "mean_range_pips": 947.29,
-        "mean_activity_pips": 3579.1,
-        "n_days": 2444
+        "mean_range_pips": 947.39,
+        "mean_activity_pips": 3580.62,
+        "n_days": 2445
       },
       "16": {
-        "mean_range_pips": 724.9,
-        "mean_activity_pips": 2759.03,
-        "n_days": 2434
+        "mean_range_pips": 725.28,
+        "mean_activity_pips": 2761.03,
+        "n_days": 2435
       },
       "17": {
-        "mean_range_pips": 629.3,
-        "mean_activity_pips": 2431.89,
-        "n_days": 2421
+        "mean_range_pips": 629.58,
+        "mean_activity_pips": 2432.68,
+        "n_days": 2422
       },
       "18": {
-        "mean_range_pips": 627.83,
-        "mean_activity_pips": 2352.81,
-        "n_days": 2389
+        "mean_range_pips": 627.95,
+        "mean_activity_pips": 2353.84,
+        "n_days": 2390
       },
       "19": {
-        "mean_range_pips": 578.81,
-        "mean_activity_pips": 2190.73,
-        "n_days": 2365
+        "mean_range_pips": 578.95,
+        "mean_activity_pips": 2191.48,
+        "n_days": 2366
       },
       "20": {
-        "mean_range_pips": 489.69,
-        "mean_activity_pips": 1804.95,
-        "n_days": 2105
+        "mean_range_pips": 489.95,
+        "mean_activity_pips": 1806.03,
+        "n_days": 2106
       },
       "21": {
-        "mean_range_pips": 436.54,
-        "mean_activity_pips": 1591.66,
-        "n_days": 639
+        "mean_range_pips": 437.7,
+        "mean_activity_pips": 1594.41,
+        "n_days": 640
       },
       "22": {
         "mean_range_pips": 536.28,
@@ -6755,9 +6755,9 @@ const XAUUSD_DATA = {
         "n_days": 1518
       },
       "23": {
-        "mean_range_pips": 534.95,
-        "mean_activity_pips": 1932.75,
-        "n_days": 2442
+        "mean_range_pips": 535.2,
+        "mean_activity_pips": 1933.99,
+        "n_days": 2443
       }
     },
     "session_windows": {
@@ -6772,15 +6772,15 @@ const XAUUSD_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 598.71,
-        "mean_activity_pips": 2216.63
+        "mean_range_pips": 599.02,
+        "mean_activity_pips": 2217.83
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
         "mean_range_pips": 667.36,
-        "mean_activity_pips": 2549.33
+        "mean_activity_pips": 2550.09
       },
       "london_only": {
         "hours": [
@@ -6789,8 +6789,8 @@ const XAUUSD_DATA = {
           10,
           11
         ],
-        "mean_range_pips": 613.48,
-        "mean_activity_pips": 2328.38
+        "mean_range_pips": 613.72,
+        "mean_activity_pips": 2329.39
       },
       "london_ny_overlap": {
         "hours": [
@@ -6799,8 +6799,8 @@ const XAUUSD_DATA = {
           14,
           15
         ],
-        "mean_range_pips": 1038.97,
-        "mean_activity_pips": 3844.54
+        "mean_range_pips": 1039.19,
+        "mean_activity_pips": 3846.11
       },
       "ny_only": {
         "hours": [
@@ -6810,54 +6810,54 @@ const XAUUSD_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 610.11,
-        "mean_activity_pips": 2307.88
+        "mean_range_pips": 610.34,
+        "mean_activity_pips": 2309.01
       }
     },
     "asset": "XAUUSD"
   },
   "range_forecast": {
     "asset": "XAUUSD",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 10966.4,
+    "adr20": 10720.5,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-18",
-        "mean": 9386.8,
-        "q10": 5693.1,
-        "q90": 16159.8,
-        "q10_raw": 5507.8,
-        "q90_raw": 13865.7
+        "target_date": "2026-12-21",
+        "mean": 9364.9,
+        "q10": 5889.9,
+        "q90": 15884.3,
+        "q10_raw": 5698.2,
+        "q90_raw": 13629.4
       },
       "h5": {
-        "mean": 9325.5
+        "mean": 9030.4
       },
       "h20": {
-        "mean": 9152.1
+        "mean": 9055.7
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.87,
+        "h1": 0.869,
         "h5": 0.849,
-        "h20": 0.887
+        "h20": 0.888
       },
       "mae": {
         "h1": {
-          "timesfm": 2859.8,
-          "adr20": 3285.7
+          "timesfm": 2860.3,
+          "adr20": 3290.0
         },
         "h5": {
-          "timesfm": 2110.3,
-          "adr20": 2486.1
+          "timesfm": 2114.3,
+          "adr20": 2491.3
         },
         "h20": {
-          "timesfm": 2355.4,
-          "adr20": 2654.9
+          "timesfm": 2357.2,
+          "adr20": 2655.7
         }
       },
       "n": {
@@ -6865,21 +6865,14 @@ const XAUUSD_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2025-01-10",
-      "to": "2026-12-16",
+      "from": "2025-01-13",
+      "to": "2026-12-17",
       "band_n": 500,
       "band_coverage": 0.776,
       "above_q90": 0.118,
       "below_q10": 0.106
     },
     "recent": [
-      {
-        "date": "2026-09-25",
-        "actual": 6118.0,
-        "mean": 8771.2,
-        "q10": 5544.9,
-        "q90": 15016.2
-      },
       {
         "date": "2026-09-28",
         "actual": 16937.0,
@@ -7295,10 +7288,17 @@ const XAUUSD_DATA = {
       },
       {
         "date": "2026-12-18",
-        "actual": null,
+        "actual": 8459.0,
         "mean": 9386.8,
         "q10": 5693.1,
         "q90": 16159.8
+      },
+      {
+        "date": "2026-12-21",
+        "actual": null,
+        "mean": 9364.9,
+        "q10": 5889.9,
+        "q90": 15884.3
       }
     ]
   }

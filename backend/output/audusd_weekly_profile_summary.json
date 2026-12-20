@@ -63,8 +63,8 @@
       "Fade_Risk": 2
     },
     "Volatile Reversal Week": {
-      "Late_Push": 40,
-      "Fade_Risk": 15,
+      "Late_Push": 39,
+      "Fade_Risk": 16,
       "Early_Resolution": 6,
       "Late_Resolution": 6
     },

@@ -12,12 +12,12 @@
       "pct": 16.39
     },
     "Volatile Week": {
-      "n": 62,
-      "pct": 10.47
+      "n": 61,
+      "pct": 10.3
     },
     "Trend Week (Up)": {
-      "n": 39,
-      "pct": 6.59
+      "n": 40,
+      "pct": 6.76
     },
     "Trend Week (Down)": {
       "n": 26,
@@ -51,13 +51,13 @@
     },
     "Volatile Week": {
       "Late_Push": 46,
-      "Fade_Risk": 9,
+      "Fade_Risk": 8,
       "Late_Resolution": 5,
       "Early_Resolution": 2
     },
     "Trend Week (Up)": {
       "Late_Push": 34,
-      "Late_Resolution": 4,
+      "Late_Resolution": 5,
       "Fade_Risk": 1
     },
     "Trend Week (Down)": {
@@ -92,12 +92,12 @@
       "Same_Day": 6
     },
     "Volatile Week": {
-      "Spread": 57,
+      "Spread": 56,
       "Adjacent": 4,
       "Same_Day": 1
     },
     "Trend Week (Up)": {
-      "Spread": 39
+      "Spread": 40
     },
     "Trend Week (Down)": {
       "Spread": 22,
@@ -137,16 +137,16 @@
       "median": 1358.0
     },
     "Trend Week (Up)": {
-      "mean": 1406.5,
-      "median": 1386.0
+      "mean": 1430.7,
+      "median": 1402.5
     },
     "Volatile Reversal Week": {
       "mean": 1600.6,
       "median": 1386.0
     },
     "Volatile Week": {
-      "mean": 1682.8,
-      "median": 1668.5
+      "mean": 1678.1,
+      "median": 1668.0
     }
   },
   "weekday_pair_distribution": {
@@ -200,8 +200,8 @@
       },
       "Wednesday": {
         "Monday": {
-          "n": 18,
-          "pct": 2.97
+          "n": 17,
+          "pct": 2.81
         },
         "Tuesday": {
           "n": 11,
@@ -216,8 +216,8 @@
           "pct": 1.32
         },
         "Friday": {
-          "n": 29,
-          "pct": 4.79
+          "n": 30,
+          "pct": 4.95
         }
       },
       "Thursday": {

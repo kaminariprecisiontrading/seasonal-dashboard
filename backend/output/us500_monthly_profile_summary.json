@@ -7,17 +7,17 @@
       "n": 114,
       "pct": 60.96
     },
+    "Volatile Month": {
+      "n": 21,
+      "pct": 11.23
+    },
     "Compression Month": {
       "n": 21,
       "pct": 11.23
     },
-    "Volatile Month": {
-      "n": 20,
-      "pct": 10.7
-    },
     "Volatile Reversal Month": {
-      "n": 16,
-      "pct": 8.56
+      "n": 15,
+      "pct": 8.02
     },
     "Trend Month (Up)": {
       "n": 11,
@@ -43,21 +43,21 @@
       "Fade_Risk": 14,
       "Early_Resolution": 11
     },
+    "Volatile Month": {
+      "Late_Push": 12,
+      "Fade_Risk": 4,
+      "Late_Resolution": 4,
+      "Early_Resolution": 1
+    },
     "Compression Month": {
       "Late_Resolution": 8,
       "Late_Push": 7,
       "Fade_Risk": 4,
       "Early_Resolution": 2
     },
-    "Volatile Month": {
-      "Late_Push": 12,
-      "Late_Resolution": 4,
-      "Fade_Risk": 3,
-      "Early_Resolution": 1
-    },
     "Volatile Reversal Month": {
       "Late_Push": 8,
-      "Fade_Risk": 5,
+      "Fade_Risk": 4,
       "Early_Resolution": 3
     },
     "Trend Month (Up)": {
@@ -81,18 +81,18 @@
       "Adjacent": 19,
       "Same_Week": 4
     },
+    "Volatile Month": {
+      "Spread": 19,
+      "Adjacent": 1,
+      "Same_Week": 1
+    },
     "Compression Month": {
       "Spread": 14,
       "Adjacent": 6,
       "Same_Week": 1
     },
-    "Volatile Month": {
-      "Spread": 18,
-      "Adjacent": 1,
-      "Same_Week": 1
-    },
     "Volatile Reversal Month": {
-      "Spread": 13,
+      "Spread": 12,
       "Same_Week": 2,
       "Adjacent": 1
     },
@@ -136,12 +136,12 @@
       "median": 2361.0
     },
     "Volatile Month": {
-      "mean": 3046.6,
-      "median": 2145.0
+      "mean": 3172.4,
+      "median": 2194.0
     },
     "Volatile Reversal Month": {
-      "mean": 4629.2,
-      "median": 4822.0
+      "mean": 4558.6,
+      "median": 4758.0
     }
   },
   "week_of_month_pair_distribution": {

@@ -4,23 +4,23 @@ const US30_DATA = {
   "stats": {
     "asset": "US30",
     "unit": "points",
-    "as_of": "2026-12-17",
-    "n_days": 3002,
+    "as_of": "2026-12-18",
+    "n_days": 3003,
     "n_weeks": 606,
     "n_months": 140,
     "n_years": 12,
     "daily_range": {
       "windowed_distribution": {
         "full": {
-          "n": 3002,
-          "mean": 417.5,
+          "n": 3003,
+          "mean": 417.7,
           "median": 346.0,
-          "std": 311.8,
+          "std": 311.9,
           "min": 0.0,
           "max": 4114.0,
           "mode_binned": {
             "bin_low": 183.9,
-            "bin_high": 226.8,
+            "bin_high": 226.9,
             "count": 247,
             "pct_of_n": 8.2
           },
@@ -36,17 +36,17 @@ const US30_DATA = {
           "p25": 208.0,
           "p50": 346.0,
           "p75": 538.0,
-          "p80": 593.0,
-          "p90": 776.9,
-          "p95": 956.9,
+          "p80": 593.6,
+          "p90": 777.0,
+          "p95": 957.0,
           "compression_threshold_pips": 181.0,
-          "expansion_threshold_pips": 593.0
+          "expansion_threshold_pips": 593.6
         },
         "5y": {
           "n": 1292,
-          "mean": 537.4,
+          "mean": 537.7,
           "median": 476.5,
-          "std": 308.5,
+          "std": 308.7,
           "min": 47.0,
           "max": 4114.0,
           "mode_binned": {
@@ -67,24 +67,24 @@ const US30_DATA = {
           "p25": 341.0,
           "p50": 476.5,
           "p75": 650.0,
-          "p80": 710.8,
-          "p90": 877.0,
+          "p80": 712.6,
+          "p90": 882.4,
           "p95": 1056.4,
           "compression_threshold_pips": 319.2,
-          "expansion_threshold_pips": 710.8
+          "expansion_threshold_pips": 712.6
         },
         "1y": {
           "n": 260,
-          "mean": 673.3,
-          "median": 596.5,
-          "std": 335.7,
+          "mean": 675.2,
+          "median": 597.5,
+          "std": 336.2,
           "min": 195.0,
           "max": 2587.0,
           "mode_binned": {
             "bin_low": 519.5,
             "bin_high": 571.0,
-            "count": 31,
-            "pct_of_n": 11.9
+            "count": 30,
+            "pct_of_n": 11.5
           },
           "mode_raw": {
             "value": 379.0,
@@ -96,19 +96,19 @@ const US30_DATA = {
           "p10": 353.3,
           "p20": 424.6,
           "p25": 458.8,
-          "p50": 596.5,
-          "p75": 776.2,
-          "p80": 851.2,
+          "p50": 597.5,
+          "p75": 777.5,
+          "p80": 853.2,
           "p90": 1097.0,
           "p95": 1343.6,
           "compression_threshold_pips": 424.6,
-          "expansion_threshold_pips": 851.2
+          "expansion_threshold_pips": 853.2
         },
         "3mo": {
           "n": 66,
-          "mean": 785.4,
+          "mean": 790.1,
           "median": 649.0,
-          "std": 441.5,
+          "std": 442.4,
           "min": 267.0,
           "max": 2587.0,
           "mode_binned": {
@@ -128,21 +128,21 @@ const US30_DATA = {
           "p20": 495.0,
           "p25": 535.2,
           "p50": 649.0,
-          "p75": 877.2,
-          "p80": 940.0,
+          "p75": 905.5,
+          "p80": 975.0,
           "p90": 1411.5,
           "p95": 1594.2,
           "compression_threshold_pips": 495.0,
-          "expansion_threshold_pips": 940.0
+          "expansion_threshold_pips": 975.0
         }
       },
       "latest_adr": {
-        "ADR_5": 949.0,
-        "ADR_14": 800.5,
-        "ADR_20": 875.2,
+        "ADR_5": 1015.2,
+        "ADR_14": 849.9,
+        "ADR_20": 847.0,
         "fixed_multiple_thresholds": {
-          "compression_pips": 612.6,
-          "expansion_pips": 1137.8,
+          "compression_pips": 592.9,
+          "expansion_pips": 1101.1,
           "based_on": "ADR_20"
         }
       }
@@ -151,16 +151,16 @@ const US30_DATA = {
       "windowed_distribution": {
         "full": {
           "n": 606,
-          "mean": 947.3,
+          "mean": 947.9,
           "median": 832.5,
-          "std": 638.1,
+          "std": 639.4,
           "min": 139.0,
           "max": 4853.0,
           "mode_binned": {
-            "bin_low": 335.3,
-            "bin_high": 425.7,
-            "count": 50,
-            "pct_of_n": 8.3
+            "bin_low": 336.1,
+            "bin_high": 427.2,
+            "count": 52,
+            "pct_of_n": 8.6
           },
           "mode_raw": {
             "value": 383.0,
@@ -176,22 +176,22 @@ const US30_DATA = {
           "p75": 1241.0,
           "p80": 1327.0,
           "p90": 1713.0,
-          "p95": 2051.8,
+          "p95": 2067.5,
           "compression_threshold_pips": 430.0,
           "expansion_threshold_pips": 1327.0
         },
         "5y": {
           "n": 261,
-          "mean": 1206.8,
+          "mean": 1208.4,
           "median": 1091.0,
-          "std": 588.2,
+          "std": 590.8,
           "min": 334.0,
           "max": 4494.0,
           "mode_binned": {
-            "bin_low": 797.1,
-            "bin_high": 874.8,
-            "count": 28,
-            "pct_of_n": 10.7
+            "bin_low": 798.1,
+            "bin_high": 876.2,
+            "count": 27,
+            "pct_of_n": 10.3
           },
           "mode_raw": {
             "value": 649.0,
@@ -207,15 +207,15 @@ const US30_DATA = {
           "p75": 1438.0,
           "p80": 1574.0,
           "p90": 1912.0,
-          "p95": 2118.0,
+          "p95": 2125.0,
           "compression_threshold_pips": 787.0,
           "expansion_threshold_pips": 1574.0
         },
         "1y": {
           "n": 53,
-          "mean": 1455.1,
+          "mean": 1462.8,
           "median": 1302.0,
-          "std": 678.5,
+          "std": 686.7,
           "min": 612.0,
           "max": 4494.0,
           "mode_binned": {
@@ -236,17 +236,17 @@ const US30_DATA = {
           "p25": 987.0,
           "p50": 1302.0,
           "p75": 1786.0,
-          "p80": 1948.2,
-          "p90": 2160.2,
+          "p80": 1963.8,
+          "p90": 2185.4,
           "p95": 2466.4,
           "compression_threshold_pips": 938.2,
-          "expansion_threshold_pips": 1948.2
+          "expansion_threshold_pips": 1963.8
         },
         "3mo": {
           "n": 14,
-          "mean": 1817.1,
+          "mean": 1846.2,
           "median": 1400.5,
-          "std": 980.0,
+          "std": 990.8,
           "min": 820.0,
           "max": 4494.0,
           "mode_binned": {
@@ -266,12 +266,12 @@ const US30_DATA = {
           "p20": 1195.4,
           "p25": 1245.0,
           "p50": 1400.5,
-          "p75": 2123.0,
-          "p80": 2333.8,
+          "p75": 2324.2,
+          "p80": 2453.2,
           "p90": 2854.8,
           "p95": 3507.3,
           "compression_threshold_pips": 1195.4,
-          "expansion_threshold_pips": 2333.8
+          "expansion_threshold_pips": 2453.2
         }
       }
     },
@@ -437,13 +437,13 @@ const US30_DATA = {
     "daily_high_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 1342,
+          "n": 1343,
           "mode_bucket_start_utc": "13:30",
           "mode_bucket_end_utc": "14:00",
           "mode_bucket_pct_of_days": 6.9,
           "circular_mean_utc": "17:12",
           "circular_median_utc": "17:00",
-          "concentration_R": 0.435,
+          "concentration_R": 0.436,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -533,7 +533,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "08:30",
               "count": 10,
-              "pct": 0.75
+              "pct": 0.74
             },
             {
               "bucket_start_utc": "09:00",
@@ -583,7 +583,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "13:30",
               "count": 92,
-              "pct": 6.86
+              "pct": 6.85
             },
             {
               "bucket_start_utc": "14:00",
@@ -612,8 +612,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 35,
-              "pct": 2.61
+              "count": 36,
+              "pct": 2.68
             },
             {
               "bucket_start_utc": "17:00",
@@ -638,7 +638,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "19:00",
               "count": 66,
-              "pct": 4.92
+              "pct": 4.91
             },
             {
               "bucket_start_utc": "19:30",
@@ -653,7 +653,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "20:30",
               "count": 57,
-              "pct": 4.25
+              "pct": 4.24
             },
             {
               "bucket_start_utc": "21:00",
@@ -668,7 +668,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "22:00",
               "count": 57,
-              "pct": 4.25
+              "pct": 4.24
             },
             {
               "bucket_start_utc": "22:30",
@@ -678,7 +678,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "23:00",
               "count": 41,
-              "pct": 3.06
+              "pct": 3.05
             },
             {
               "bucket_start_utc": "23:30",
@@ -694,7 +694,7 @@ const US30_DATA = {
           "mode_bucket_pct_of_days": 7.1,
           "circular_mean_utc": "17:13",
           "circular_median_utc": "17:00",
-          "concentration_R": 0.436,
+          "concentration_R": 0.437,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -778,8 +778,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "08:00",
-              "count": 24,
-              "pct": 1.86
+              "count": 23,
+              "pct": 1.78
             },
             {
               "bucket_start_utc": "08:30",
@@ -863,8 +863,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 35,
-              "pct": 2.71
+              "count": 36,
+              "pct": 2.79
             },
             {
               "bucket_start_utc": "17:00",
@@ -943,8 +943,8 @@ const US30_DATA = {
           "mode_bucket_start_utc": "14:30",
           "mode_bucket_end_utc": "15:00",
           "mode_bucket_pct_of_days": 10.0,
-          "circular_mean_utc": "16:36",
-          "circular_median_utc": "15:30",
+          "circular_mean_utc": "16:37",
+          "circular_median_utc": "15:35",
           "concentration_R": 0.428,
           "histogram": [
             {
@@ -1099,8 +1099,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 12,
-              "pct": 4.62
+              "count": 11,
+              "pct": 4.23
             },
             {
               "bucket_start_utc": "15:30",
@@ -1114,8 +1114,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 6,
-              "pct": 2.31
+              "count": 7,
+              "pct": 2.69
             },
             {
               "bucket_start_utc": "17:00",
@@ -1194,9 +1194,9 @@ const US30_DATA = {
           "mode_bucket_start_utc": "14:30",
           "mode_bucket_end_utc": "15:00",
           "mode_bucket_pct_of_days": 7.6,
-          "circular_mean_utc": "16:07",
+          "circular_mean_utc": "16:16",
           "circular_median_utc": "15:25",
-          "concentration_R": 0.365,
+          "concentration_R": 0.371,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1325,8 +1325,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "12:30",
-              "count": 4,
-              "pct": 6.06
+              "count": 3,
+              "pct": 4.55
             },
             {
               "bucket_start_utc": "13:00",
@@ -1365,8 +1365,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "16:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "17:00",
@@ -1443,12 +1443,12 @@ const US30_DATA = {
       },
       "session_distribution": {
         "New_York": {
-          "n": 493,
-          "pct": 36.7
+          "n": 494,
+          "pct": 36.8
         },
         "London_NY_Overlap": {
           "n": 417,
-          "pct": 31.1
+          "pct": 31.0
         },
         "Asian": {
           "n": 169,
@@ -1471,13 +1471,13 @@ const US30_DATA = {
     "daily_low_time": {
       "windowed_circular_stats": {
         "full": {
-          "n": 1342,
+          "n": 1343,
           "mode_bucket_start_utc": "13:30",
           "mode_bucket_end_utc": "14:00",
           "mode_bucket_pct_of_days": 5.8,
           "circular_mean_utc": "17:16",
           "circular_median_utc": "17:00",
-          "concentration_R": 0.391,
+          "concentration_R": 0.39,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1496,8 +1496,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 15,
-              "pct": 1.12
+              "count": 16,
+              "pct": 1.19
             },
             {
               "bucket_start_utc": "02:00",
@@ -1612,7 +1612,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "13:00",
               "count": 30,
-              "pct": 2.24
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "13:30",
@@ -1627,12 +1627,12 @@ const US30_DATA = {
             {
               "bucket_start_utc": "14:30",
               "count": 66,
-              "pct": 4.92
+              "pct": 4.91
             },
             {
               "bucket_start_utc": "15:00",
               "count": 61,
-              "pct": 4.55
+              "pct": 4.54
             },
             {
               "bucket_start_utc": "15:30",
@@ -1642,7 +1642,7 @@ const US30_DATA = {
             {
               "bucket_start_utc": "16:00",
               "count": 39,
-              "pct": 2.91
+              "pct": 2.9
             },
             {
               "bucket_start_utc": "16:30",
@@ -1687,12 +1687,12 @@ const US30_DATA = {
             {
               "bucket_start_utc": "20:30",
               "count": 48,
-              "pct": 3.58
+              "pct": 3.57
             },
             {
               "bucket_start_utc": "21:00",
               "count": 30,
-              "pct": 2.24
+              "pct": 2.23
             },
             {
               "bucket_start_utc": "21:30",
@@ -1728,7 +1728,7 @@ const US30_DATA = {
           "mode_bucket_pct_of_days": 6.0,
           "circular_mean_utc": "17:13",
           "circular_median_utc": "17:00",
-          "concentration_R": 0.392,
+          "concentration_R": 0.391,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1747,8 +1747,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 15,
-              "pct": 1.16
+              "count": 16,
+              "pct": 1.24
             },
             {
               "bucket_start_utc": "02:00",
@@ -1882,8 +1882,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "15:00",
-              "count": 57,
-              "pct": 4.41
+              "count": 56,
+              "pct": 4.33
             },
             {
               "bucket_start_utc": "15:30",
@@ -1979,7 +1979,7 @@ const US30_DATA = {
           "mode_bucket_pct_of_days": 6.9,
           "circular_mean_utc": "17:34",
           "circular_median_utc": "16:40",
-          "concentration_R": 0.375,
+          "concentration_R": 0.37,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -1998,8 +1998,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 4,
-              "pct": 1.54
+              "count": 5,
+              "pct": 1.92
             },
             {
               "bucket_start_utc": "02:00",
@@ -2188,8 +2188,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "20:30",
-              "count": 14,
-              "pct": 5.38
+              "count": 13,
+              "pct": 5.0
             },
             {
               "bucket_start_utc": "21:00",
@@ -2228,9 +2228,9 @@ const US30_DATA = {
           "mode_bucket_start_utc": "15:00",
           "mode_bucket_end_utc": "15:30",
           "mode_bucket_pct_of_days": 10.6,
-          "circular_mean_utc": "17:28",
+          "circular_mean_utc": "17:27",
           "circular_median_utc": "16:25",
-          "concentration_R": 0.378,
+          "concentration_R": 0.365,
           "histogram": [
             {
               "bucket_start_utc": "00:00",
@@ -2249,8 +2249,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "01:30",
-              "count": 1,
-              "pct": 1.52
+              "count": 2,
+              "pct": 3.03
             },
             {
               "bucket_start_utc": "02:00",
@@ -2454,8 +2454,8 @@ const US30_DATA = {
             },
             {
               "bucket_start_utc": "22:00",
-              "count": 2,
-              "pct": 3.03
+              "count": 1,
+              "pct": 1.52
             },
             {
               "bucket_start_utc": "22:30",
@@ -2485,8 +2485,8 @@ const US30_DATA = {
           "pct": 29.2
         },
         "Asian": {
-          "n": 204,
-          "pct": 15.2
+          "n": 205,
+          "pct": 15.3
         },
         "London": {
           "n": 113,
@@ -2503,9 +2503,9 @@ const US30_DATA = {
       }
     },
     "daily_session_pair_distribution": {
-      "n_days": 1342,
+      "n_days": 1343,
       "same_session_n": 130,
-      "same_session_pct": 9.69,
+      "same_session_pct": 9.68,
       "pairs": {
         "Asian": {
           "Asian": {
@@ -2525,8 +2525,8 @@ const US30_DATA = {
             "pct": 4.47
           },
           "New_York": {
-            "n": 121,
-            "pct": 9.02
+            "n": 122,
+            "pct": 9.08
           },
           "Other": {
             "n": 14,
@@ -2548,7 +2548,7 @@ const US30_DATA = {
           },
           "London_NY_Overlap": {
             "n": 19,
-            "pct": 1.42
+            "pct": 1.41
           },
           "New_York": {
             "n": 26,
@@ -2588,7 +2588,7 @@ const US30_DATA = {
         "London_NY_Overlap": {
           "Asian": {
             "n": 50,
-            "pct": 3.73
+            "pct": 3.72
           },
           "Asian_London_Overlap": {
             "n": 13,
@@ -2604,7 +2604,7 @@ const US30_DATA = {
           },
           "New_York": {
             "n": 176,
-            "pct": 13.11
+            "pct": 13.1
           },
           "Other": {
             "n": 40,
@@ -2614,7 +2614,7 @@ const US30_DATA = {
         "New_York": {
           "Asian": {
             "n": 106,
-            "pct": 7.9
+            "pct": 7.89
           },
           "Asian_London_Overlap": {
             "n": 21,
@@ -2622,11 +2622,11 @@ const US30_DATA = {
           },
           "London": {
             "n": 61,
-            "pct": 4.55
+            "pct": 4.54
           },
           "London_NY_Overlap": {
             "n": 193,
-            "pct": 14.38
+            "pct": 14.37
           },
           "New_York": {
             "n": 46,
@@ -2652,11 +2652,11 @@ const US30_DATA = {
           },
           "London_NY_Overlap": {
             "n": 48,
-            "pct": 3.58
+            "pct": 3.57
           },
           "New_York": {
             "n": 50,
-            "pct": 3.73
+            "pct": 3.72
           },
           "Other": {
             "n": 1,
@@ -2666,7 +2666,7 @@ const US30_DATA = {
       }
     },
     "daily_hour_pair_distribution": {
-      "n_days": 1342,
+      "n_days": 1343,
       "same_hour_n": 8,
       "same_hour_pct": 0.6,
       "pairs": {
@@ -2749,7 +2749,7 @@ const US30_DATA = {
           },
           "19": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "20": {
             "n": 5,
@@ -2834,8 +2834,8 @@ const US30_DATA = {
             "pct": 0.22
           },
           "16": {
-            "n": 3,
-            "pct": 0.22
+            "n": 4,
+            "pct": 0.3
           },
           "17": {
             "n": 3,
@@ -3435,7 +3435,7 @@ const US30_DATA = {
           },
           "19": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "20": {
             "n": 4,
@@ -3929,7 +3929,7 @@ const US30_DATA = {
           },
           "20": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "21": {
             "n": 1,
@@ -4023,11 +4023,11 @@ const US30_DATA = {
           },
           "19": {
             "n": 19,
-            "pct": 1.42
+            "pct": 1.41
           },
           "20": {
             "n": 19,
-            "pct": 1.42
+            "pct": 1.41
           },
           "21": {
             "n": 1,
@@ -4097,7 +4097,7 @@ const US30_DATA = {
           },
           "13": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "14": {
             "n": 3,
@@ -4595,7 +4595,7 @@ const US30_DATA = {
           },
           "15": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "16": {
             "n": 0,
@@ -4685,7 +4685,7 @@ const US30_DATA = {
           },
           "13": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "14": {
             "n": 24,
@@ -4721,11 +4721,11 @@ const US30_DATA = {
           },
           "22": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "23": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           }
         },
         "21": {
@@ -4787,7 +4787,7 @@ const US30_DATA = {
           },
           "14": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "15": {
             "n": 4,
@@ -4893,7 +4893,7 @@ const US30_DATA = {
           },
           "16": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "17": {
             "n": 5,
@@ -5003,7 +5003,7 @@ const US30_DATA = {
           },
           "19": {
             "n": 10,
-            "pct": 0.75
+            "pct": 0.74
           },
           "20": {
             "n": 12,
@@ -5032,18 +5032,18 @@ const US30_DATA = {
         "extreme_in_release_window_pct": 45.9
       },
       "other_fridays": {
-        "n": 205,
-        "mean_range_pips": 534.5,
+        "n": 206,
+        "mean_range_pips": 536.8,
         "median_range_pips": 482.0,
-        "extreme_in_release_window_pct": 31.7
+        "extreme_in_release_window_pct": 31.6
       },
-      "all_days_mean_range_pips": 532.0,
+      "all_days_mean_range_pips": 532.3,
       "release_window_minutes_before": 15,
       "release_window_minutes_after": 90
     },
     "weekly_high_day": {
-      "Friday": 205,
-      "Monday": 140,
+      "Friday": 206,
+      "Monday": 139,
       "Thursday": 94,
       "Tuesday": 91,
       "Wednesday": 76
@@ -5111,21 +5111,21 @@ const US30_DATA = {
     }
   },
   "profiles": {
-    "n_labeled_days": 2943,
+    "n_labeled_days": 2944,
     "n_data_gap_days": 0,
     "n_insufficient_history_days": 59,
     "profile_distribution": {
       "Normal Day": {
         "n": 1731,
-        "pct": 58.82
+        "pct": 58.8
       },
       "Compression Day": {
         "n": 468,
         "pct": 15.9
       },
       "Volatile Day": {
-        "n": 301,
-        "pct": 10.23
+        "n": 302,
+        "pct": 10.26
       },
       "Trend Day (Up)": {
         "n": 150,
@@ -5165,7 +5165,7 @@ const US30_DATA = {
       },
       "Volatile Day": {
         "Insufficient_History": 157,
-        "Late_Push": 81,
+        "Late_Push": 82,
         "Late_Resolution": 58,
         "Fade_Risk": 5
       },
@@ -5223,7 +5223,7 @@ const US30_DATA = {
         "median": 619.5
       },
       "Volatile Day": {
-        "mean": 747.7,
+        "mean": 748.6,
         "median": 735.0
       },
       "Volatile Reversal Day": {
@@ -5233,7 +5233,7 @@ const US30_DATA = {
     },
     "nfp": {
       "n_nfp_days": 134,
-      "n_other_fridays": 447,
+      "n_other_fridays": 448,
       "nfp_profile_distribution": {
         "Normal Day": {
           "n": 76,
@@ -5275,31 +5275,31 @@ const US30_DATA = {
       "other_friday_profile_distribution": {
         "Normal Day": {
           "n": 267,
-          "pct": 59.73,
+          "pct": 59.6,
           "mean_range_pips": 356.3,
           "median_range_pips": 333.0
         },
         "Compression Day": {
           "n": 67,
-          "pct": 14.99,
+          "pct": 14.96,
           "mean_range_pips": 189.7,
           "median_range_pips": 191.0
         },
         "Volatile Day": {
-          "n": 41,
-          "pct": 9.17,
-          "mean_range_pips": 808.7,
-          "median_range_pips": 775.0
+          "n": 42,
+          "pct": 9.38,
+          "mean_range_pips": 813.8,
+          "median_range_pips": 776.0
         },
         "Trend Day (Down)": {
           "n": 27,
-          "pct": 6.04,
+          "pct": 6.03,
           "mean_range_pips": 806.0,
           "median_range_pips": 811.0
         },
         "Trend Day (Up)": {
           "n": 17,
-          "pct": 3.8,
+          "pct": 3.79,
           "mean_range_pips": 657.9,
           "median_range_pips": 635.0
         },
@@ -5339,12 +5339,12 @@ const US30_DATA = {
         "pct": 16.39
       },
       "Volatile Week": {
-        "n": 62,
-        "pct": 10.47
+        "n": 61,
+        "pct": 10.3
       },
       "Trend Week (Up)": {
-        "n": 39,
-        "pct": 6.59
+        "n": 40,
+        "pct": 6.76
       },
       "Trend Week (Down)": {
         "n": 26,
@@ -5378,13 +5378,13 @@ const US30_DATA = {
       },
       "Volatile Week": {
         "Late_Push": 46,
-        "Fade_Risk": 9,
+        "Fade_Risk": 8,
         "Late_Resolution": 5,
         "Early_Resolution": 2
       },
       "Trend Week (Up)": {
         "Late_Push": 34,
-        "Late_Resolution": 4,
+        "Late_Resolution": 5,
         "Fade_Risk": 1
       },
       "Trend Week (Down)": {
@@ -5419,12 +5419,12 @@ const US30_DATA = {
         "Same_Day": 6
       },
       "Volatile Week": {
-        "Spread": 57,
+        "Spread": 56,
         "Adjacent": 4,
         "Same_Day": 1
       },
       "Trend Week (Up)": {
-        "Spread": 39
+        "Spread": 40
       },
       "Trend Week (Down)": {
         "Spread": 22,
@@ -5464,16 +5464,16 @@ const US30_DATA = {
         "median": 1358.0
       },
       "Trend Week (Up)": {
-        "mean": 1406.5,
-        "median": 1386.0
+        "mean": 1430.7,
+        "median": 1402.5
       },
       "Volatile Reversal Week": {
         "mean": 1600.6,
         "median": 1386.0
       },
       "Volatile Week": {
-        "mean": 1682.8,
-        "median": 1668.5
+        "mean": 1678.1,
+        "median": 1668.0
       }
     },
     "weekday_pair_distribution": {
@@ -5527,8 +5527,8 @@ const US30_DATA = {
         },
         "Wednesday": {
           "Monday": {
-            "n": 18,
-            "pct": 2.97
+            "n": 17,
+            "pct": 2.81
           },
           "Tuesday": {
             "n": 11,
@@ -5543,8 +5543,8 @@ const US30_DATA = {
             "pct": 1.32
           },
           "Friday": {
-            "n": 29,
-            "pct": 4.79
+            "n": 30,
+            "pct": 4.95
           }
         },
         "Thursday": {
@@ -5645,9 +5645,9 @@ const US30_DATA = {
         "Early_Resolution": 1
       },
       "Volatile Reversal Month": {
-        "Late_Push": 11,
+        "Late_Push": 10,
         "Early_Resolution": 2,
-        "Fade_Risk": 1
+        "Fade_Risk": 2
       },
       "Volatile Month": {
         "Late_Push": 9,
@@ -6513,114 +6513,114 @@ const US30_DATA = {
   "hourly_activity": {
     "hourly": {
       "0": {
-        "mean_range_pips": 60.36,
-        "mean_activity_pips": 221.28,
-        "n_days": 1140
+        "mean_range_pips": 60.37,
+        "mean_activity_pips": 221.37,
+        "n_days": 1141
       },
       "1": {
-        "mean_range_pips": 56.66,
-        "mean_activity_pips": 207.17,
-        "n_days": 1140
+        "mean_range_pips": 56.75,
+        "mean_activity_pips": 207.34,
+        "n_days": 1141
       },
       "2": {
         "mean_range_pips": 44.18,
-        "mean_activity_pips": 163.9,
-        "n_days": 1138
+        "mean_activity_pips": 163.99,
+        "n_days": 1139
       },
       "3": {
-        "mean_range_pips": 39.79,
-        "mean_activity_pips": 144.17,
-        "n_days": 1139
+        "mean_range_pips": 39.83,
+        "mean_activity_pips": 144.28,
+        "n_days": 1140
       },
       "4": {
         "mean_range_pips": 34.79,
-        "mean_activity_pips": 127.48,
-        "n_days": 1138
+        "mean_activity_pips": 127.55,
+        "n_days": 1139
       },
       "5": {
-        "mean_range_pips": 44.0,
-        "mean_activity_pips": 160.7,
-        "n_days": 1138
+        "mean_range_pips": 44.02,
+        "mean_activity_pips": 160.77,
+        "n_days": 1139
       },
       "6": {
-        "mean_range_pips": 56.69,
-        "mean_activity_pips": 205.29,
-        "n_days": 1139
+        "mean_range_pips": 56.68,
+        "mean_activity_pips": 205.31,
+        "n_days": 1140
       },
       "7": {
-        "mean_range_pips": 76.56,
-        "mean_activity_pips": 288.57,
-        "n_days": 1140
+        "mean_range_pips": 76.57,
+        "mean_activity_pips": 288.6,
+        "n_days": 1141
       },
       "8": {
-        "mean_range_pips": 80.93,
-        "mean_activity_pips": 308.58,
-        "n_days": 1138
+        "mean_range_pips": 80.97,
+        "mean_activity_pips": 308.68,
+        "n_days": 1139
       },
       "9": {
-        "mean_range_pips": 70.75,
-        "mean_activity_pips": 261.3,
-        "n_days": 1139
+        "mean_range_pips": 70.81,
+        "mean_activity_pips": 261.51,
+        "n_days": 1140
       },
       "10": {
-        "mean_range_pips": 72.96,
-        "mean_activity_pips": 262.23,
-        "n_days": 1140
+        "mean_range_pips": 72.95,
+        "mean_activity_pips": 262.31,
+        "n_days": 1141
       },
       "11": {
-        "mean_range_pips": 79.03,
-        "mean_activity_pips": 281.99,
-        "n_days": 1140
+        "mean_range_pips": 79.04,
+        "mean_activity_pips": 281.97,
+        "n_days": 1141
       },
       "12": {
-        "mean_range_pips": 103.3,
-        "mean_activity_pips": 349.07,
-        "n_days": 1140
+        "mean_range_pips": 103.27,
+        "mean_activity_pips": 349.06,
+        "n_days": 1141
       },
       "13": {
-        "mean_range_pips": 176.04,
-        "mean_activity_pips": 599.46,
-        "n_days": 1138
+        "mean_range_pips": 175.97,
+        "mean_activity_pips": 599.35,
+        "n_days": 1139
       },
       "14": {
-        "mean_range_pips": 196.45,
-        "mean_activity_pips": 715.04,
-        "n_days": 1139
+        "mean_range_pips": 196.54,
+        "mean_activity_pips": 715.34,
+        "n_days": 1140
       },
       "15": {
-        "mean_range_pips": 165.92,
-        "mean_activity_pips": 624.99,
-        "n_days": 1139
+        "mean_range_pips": 166.21,
+        "mean_activity_pips": 625.16,
+        "n_days": 1140
       },
       "16": {
-        "mean_range_pips": 135.39,
-        "mean_activity_pips": 520.22,
-        "n_days": 1138
+        "mean_range_pips": 135.45,
+        "mean_activity_pips": 520.25,
+        "n_days": 1139
       },
       "17": {
-        "mean_range_pips": 131.82,
-        "mean_activity_pips": 494.26,
-        "n_days": 1118
+        "mean_range_pips": 131.9,
+        "mean_activity_pips": 494.34,
+        "n_days": 1119
       },
       "18": {
-        "mean_range_pips": 131.1,
+        "mean_range_pips": 131.07,
         "mean_activity_pips": 495.96,
-        "n_days": 1098
-      },
-      "19": {
-        "mean_range_pips": 139.67,
-        "mean_activity_pips": 531.71,
         "n_days": 1099
       },
+      "19": {
+        "mean_range_pips": 139.65,
+        "mean_activity_pips": 531.59,
+        "n_days": 1100
+      },
       "20": {
-        "mean_range_pips": 99.18,
-        "mean_activity_pips": 353.23,
-        "n_days": 1025
+        "mean_range_pips": 99.2,
+        "mean_activity_pips": 353.35,
+        "n_days": 1026
       },
       "21": {
-        "mean_range_pips": 69.49,
-        "mean_activity_pips": 238.91,
-        "n_days": 348
+        "mean_range_pips": 69.4,
+        "mean_activity_pips": 238.89,
+        "n_days": 349
       },
       "22": {
         "mean_range_pips": 65.96,
@@ -6628,9 +6628,9 @@ const US30_DATA = {
         "n_days": 738
       },
       "23": {
-        "mean_range_pips": 53.81,
-        "mean_activity_pips": 191.49,
-        "n_days": 1139
+        "mean_range_pips": 53.83,
+        "mean_activity_pips": 191.57,
+        "n_days": 1140
       }
     },
     "session_windows": {
@@ -6645,15 +6645,15 @@ const US30_DATA = {
           5,
           6
         ],
-        "mean_range_pips": 48.78,
-        "mean_activity_pips": 177.69
+        "mean_range_pips": 48.81,
+        "mean_activity_pips": 177.77
       },
       "asian_london_overlap": {
         "hours": [
           7
         ],
-        "mean_range_pips": 76.56,
-        "mean_activity_pips": 288.57
+        "mean_range_pips": 76.57,
+        "mean_activity_pips": 288.6
       },
       "london_only": {
         "hours": [
@@ -6662,8 +6662,8 @@ const US30_DATA = {
           10,
           11
         ],
-        "mean_range_pips": 75.92,
-        "mean_activity_pips": 278.52
+        "mean_range_pips": 75.94,
+        "mean_activity_pips": 278.62
       },
       "london_ny_overlap": {
         "hours": [
@@ -6672,8 +6672,8 @@ const US30_DATA = {
           14,
           15
         ],
-        "mean_range_pips": 160.43,
-        "mean_activity_pips": 572.14
+        "mean_range_pips": 160.5,
+        "mean_activity_pips": 572.23
       },
       "ny_only": {
         "hours": [
@@ -6683,54 +6683,54 @@ const US30_DATA = {
           19,
           20
         ],
-        "mean_range_pips": 127.43,
-        "mean_activity_pips": 479.08
+        "mean_range_pips": 127.45,
+        "mean_activity_pips": 479.1
       }
     },
     "asset": "US30"
   },
   "range_forecast": {
     "asset": "US30",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "model": "google/timesfm-2.5-200m-pytorch",
     "context_days": 1024,
     "calibration_window": 500,
     "trades_weekends": false,
-    "adr20": 875.2,
+    "adr20": 847.0,
     "forecast": {
       "h1": {
-        "target_date": "2026-12-18",
-        "mean": 863.8,
-        "q10": 492.8,
-        "q90": 1430.2,
-        "q10_raw": 479.0,
-        "q90_raw": 1295.2
+        "target_date": "2026-12-21",
+        "mean": 846.7,
+        "q10": 494.1,
+        "q90": 1387.7,
+        "q10_raw": 480.3,
+        "q90_raw": 1256.7
       },
       "h5": {
-        "mean": 828.5
+        "mean": 832.5
       },
       "h20": {
-        "mean": 785.1
+        "mean": 799.1
       }
     },
     "track_record": {
       "rel_mae_vs_adr20": {
-        "h1": 0.894,
-        "h5": 0.883,
-        "h20": 0.829
+        "h1": 0.895,
+        "h5": 0.886,
+        "h20": 0.827
       },
       "mae": {
         "h1": {
-          "timesfm": 205.8,
-          "adr20": 230.1
+          "timesfm": 206.0,
+          "adr20": 230.2
         },
         "h5": {
-          "timesfm": 147.4,
-          "adr20": 167.0
+          "timesfm": 148.0,
+          "adr20": 167.1
         },
         "h20": {
-          "timesfm": 125.4,
-          "adr20": 151.3
+          "timesfm": 125.0,
+          "adr20": 151.1
         }
       },
       "n": {
@@ -6738,21 +6738,14 @@ const US30_DATA = {
         "h5": 500,
         "h20": 500
       },
-      "from": "2025-01-13",
-      "to": "2026-12-16",
+      "from": "2025-01-14",
+      "to": "2026-12-17",
       "band_n": 500,
       "band_coverage": 0.784,
       "above_q90": 0.116,
       "below_q10": 0.1
     },
     "recent": [
-      {
-        "date": "2026-09-25",
-        "actual": 616.0,
-        "mean": 548.8,
-        "q10": 326.9,
-        "q90": 887.7
-      },
       {
         "date": "2026-09-28",
         "actual": 414.0,
@@ -7168,10 +7161,17 @@ const US30_DATA = {
       },
       {
         "date": "2026-12-18",
-        "actual": null,
+        "actual": 1022.0,
         "mean": 863.8,
         "q10": 492.8,
         "q90": 1430.2
+      },
+      {
+        "date": "2026-12-21",
+        "actual": null,
+        "mean": 846.7,
+        "q10": 494.1,
+        "q90": 1387.7
       }
     ]
   }
